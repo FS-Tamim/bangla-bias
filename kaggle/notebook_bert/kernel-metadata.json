@@ -1,0 +1,15 @@
+{
+ "id": "tamim2500/bangla-bias-flip-banglabert",
+ "title": "bangla-bias-flip-banglabert",
+ "code_file": "banglabert.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "tamim2500/bangla-bias-flip"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

@@ -1,0 +1,121 @@
+[{"stream_name":"stderr","time":7.330424771,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.330466578,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.378292373,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.378328311,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.378331977,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.37833493,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.03554952,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.035578801,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.035587709,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.03559323,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.000207133,"data":"/kaggle/input/datasets/tamim2500/bangla-bias-flip ['analyze.py', 'blp25_train.tsv', 'counterfactual.py', 'fewshot_blp.csv', 'fewshot_sentnob.csv', 'lexicon.py', 'run_llm.py', 'sentnob_train.csv', 'train_banglabert.py', 'train_exclude_blp.txt', 'variants_blp.csv', 'variants_sentnob.csv']\n"}
+,{"stream_name":"stdout","time":59.542579511,"data":"train: 35408 rows (excluded 114)\r\n"}
+,{"stream_name":"stdout","time":59.997517871,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":60.048292885,"data":"\rconfig.json:   0%|                                    | 0.00/586 [00:00\u003c?, ?B/s]\rconfig.json: 100%|█████████████████████████████| 586/586 [00:00\u003c00:00, 2.58MB/s]\r\n"}
+,{"stream_name":"stdout","time":60.099209895,"data":"\rtokenizer_config.json:   0%|                          | 0.00/119 [00:00\u003c?, ?B/s]\rtokenizer_config.json: 100%|████████████████████| 119/119 [00:00\u003c00:00, 555kB/s]\r\n"}
+,{"stream_name":"stdout","time":60.352978228,"data":"\rvocab.txt:   0%|                                     | 0.00/528k [00:00\u003c?, ?B/s]\rvocab.txt: 100%|█████████████████████████████| 528k/528k [00:00\u003c00:00, 21.4MB/s]\r\n"}
+,{"stream_name":"stdout","time":60.504790162,"data":"\rspecial_tokens_map.json:   0%|                        | 0.00/112 [00:00\u003c?, ?B/s]\rspecial_tokens_map.json: 100%|██████████████████| 112/112 [00:00\u003c00:00, 833kB/s]\r\n"}
+,{"stream_name":"stdout","time":60.961299291,"data":"\r\n"}
+,{"stream_name":"stdout","time":62.187882596,"data":"\rpytorch_model.bin: reconstructing file:   0%|      |  0.00B /  443MB            \u001b[A\rpytorch_model.bin: downloading bytes:                       |  0.00B            \rpytorch_model.bin: downloading bytes: ▌                     | 10.6MB            \rpytorch_model.bin: downloading bytes: ███                   | 60.4MB, 1.04MB/s  \rpytorch_model.bin: downloading bytes: █████▍                |  109MB, 5.93MB/s  \rpytorch_model.bin: downloading bytes: ████████▊             |  176MB, 10.6MB/s  \rpytorch_model.bin: downloading bytes: ███████████▍          |  230MB, 17.1MB/s  \r\n"}
+,{"stream_name":"stdout","time":62.597546714,"data":"\rpytorch_model.bin: reconstructing file:  61%|███▋  |  268MB /  443MB            \u001b[A\rpytorch_model.bin: downloading bytes: ██████████████▍       |  291MB, 25.3MB/s  \rpytorch_model.bin: downloading bytes: ██████████████████▊   |  378MB, 30.7MB/s  \r\n"}
+,{"stream_name":"stdout","time":62.648869598,"data":"\rpytorch_model.bin: reconstructing file: 100%|██████|  443MB /  443MB, 26.0MB/s  \u001b[A\rpytorch_model.bin: downloading bytes: ██████████████████████|  419MB, 38.6MB/s  \rpytorch_model.bin: downloading bytes: ██████████████████████|  419MB, 38.6MB/s  \r\n"}
+,{"stream_name":"stdout","time":62.761848752,"data":"\rpytorch_model.bin: reconstructing file: 100%|██████|  443MB /  443MB, 41.7MB/s  \r\n"}
+,{"stream_name":"stdout","time":64.774987724,"data":"\rLoading weights:   0%|                                  | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|█████████████████████| 197/197 [00:00\u003c00:00, 14553.30it/s]\r\n"}
+,{"stream_name":"stdout","time":64.825607429,"data":"[transformers] \u001b[1mElectraForSequenceClassification LOAD REPORT\u001b[0m from: csebuetnlp/banglabert\r\n"}
+,{"stream_name":"stdout","time":64.825634156,"data":"Key                                               | Status     | \r\n"}
+,{"stream_name":"stdout","time":64.825638789,"data":"--------------------------------------------------+------------+-\r\n"}
+,{"stream_name":"stdout","time":64.825642574,"data":"discriminator_predictions.dense.weight            | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.825646514,"data":"discriminator_predictions.dense_prediction.bias   | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.825650233,"data":"discriminator_predictions.dense_prediction.weight | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.82565393,"data":"discriminator_predictions.dense.bias              | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.825657562,"data":"classifier.out_proj.bias                          | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.825661288,"data":"classifier.dense.weight                           | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.82566542,"data":"classifier.dense.bias                             | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.825669034,"data":"classifier.out_proj.weight                        | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.825678315,"data":"\r\n"}
+,{"stream_name":"stdout","time":64.825682558,"data":"Notes:\r\n"}
+,{"stream_name":"stdout","time":64.825732334,"data":"- \u001b[38;5;208mUNEXPECTED:\u001b[0m\t\u001b[3mcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":64.825738019,"data":"- \u001b[31mMISSING:\u001b[0m\t\u001b[3mthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":64.877081586,"data":"\r\n"}
+,{"stream_name":"stdout","time":65.233265079,"data":"\rmodel.safetensors: reconstructing file:   0%|      |  0.00B /  443MB            \u001b[A\rmodel.safetensors: downloading bytes:                       |  0.00B            /kaggle/input/datasets/tamim2500/bangla-bias-flip/train_banglabert.py:91: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\r\n"}
+,{"stream_name":"stdout","time":65.233336248,"data":"  scaler = torch.cuda.amp.GradScaler(enabled=dev == \"cuda\")\r\n"}
+,{"stream_name":"stdout","time":66.008044616,"data":"\rmodel.safetensors: downloading bytes: ▉                     | 19.4MB            \rmodel.safetensors: downloading bytes: █▉                    | 39.2MB, 1.91MB/s  \rmodel.safetensors: downloading bytes: ███▎                  | 67.6MB, 3.84MB/s  \rmodel.safetensors: downloading bytes: █████▋                |  114MB, 6.58MB/s  \rmodel.safetensors: downloading bytes: ███████▌              |  152MB, 11.0MB/s  \r\n"}
+,{"stream_name":"stdout","time":66.726190694,"data":"\rmodel.safetensors: reconstructing file:  16%|▉     | 69.5MB /  443MB            \u001b[A\rmodel.safetensors: downloading bytes: █████████▍            |  190MB, 15.9MB/s  \rmodel.safetensors: downloading bytes: ███████████▍          |  231MB, 19.6MB/s  \rmodel.safetensors: downloading bytes: ██████████████        |  282MB, 23.4MB/s  \rmodel.safetensors: downloading bytes: ███████████████▊      |  318MB, 26.0MB/s  \r\n"}
+,{"stream_name":"stdout","time":66.829660956,"data":"\rmodel.safetensors: reconstructing file:  77%|████▌ |  339MB /  443MB, 6.74MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":66.932622426,"data":"\rmodel.safetensors: reconstructing file:  83%|████▉ |  367MB /  443MB, 32.0MB/s  \u001b[A\rmodel.safetensors: downloading bytes: ██████████████████    |  363MB, 30.8MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.136840839,"data":"\rmodel.safetensors: reconstructing file:  91%|█████▍|  405MB /  443MB, 34.3MB/s  \u001b[A\rmodel.safetensors: downloading bytes: ████████████████████▊ |  418MB, 34.9MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.136866981,"data":"\rmodel.safetensors: reconstructing file: 100%|██████|  443MB /  443MB, 39.9MB/s  \u001b[A\rmodel.safetensors: downloading bytes: ██████████████████████|  419MB, 37.3MB/s  \rmodel.safetensors: downloading bytes: ██████████████████████|  419MB, 37.3MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.136872823,"data":"\rmodel.safetensors: reconstructing file: 100%|██████|  443MB /  443MB, 40.4MB/s  \r\n"}
+,{"stream_name":"stdout","time":231.973189029,"data":"epoch 1: loss 0.4643\r\n"}
+,{"stream_name":"stdout","time":397.642483169,"data":"epoch 2: loss 0.3553\r\n"}
+,{"stream_name":"stdout","time":562.685572078,"data":"epoch 3: loss 0.2831\r\n"}
+,{"stream_name":"stdout","time":572.710529272,"data":"wrote /kaggle/working/preds/banglabert__variants_blp.csv\r\n"}
+,{"stream_name":"stdout","time":586.314923848,"data":"train: 12575 rows (excluded 0)\r\n"}
+,{"stream_name":"stdout","time":586.923207085,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":587.126628898,"data":"\rLoading weights:   0%|                                  | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|█████████████████████| 197/197 [00:00\u003c00:00, 11784.95it/s]\r\n"}
+,{"stream_name":"stdout","time":587.177538029,"data":"[transformers] \u001b[1mElectraForSequenceClassification LOAD REPORT\u001b[0m from: csebuetnlp/banglabert\r\n"}
+,{"stream_name":"stdout","time":587.177593583,"data":"Key                                               | Status     | \r\n"}
+,{"stream_name":"stdout","time":587.177599554,"data":"--------------------------------------------------+------------+-\r\n"}
+,{"stream_name":"stdout","time":587.177603384,"data":"discriminator_predictions.dense_prediction.weight | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":587.177607392,"data":"discriminator_predictions.dense.weight            | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":587.177611183,"data":"discriminator_predictions.dense.bias              | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":587.177615006,"data":"discriminator_predictions.dense_prediction.bias   | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":587.177619303,"data":"classifier.out_proj.weight                        | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":587.177623611,"data":"classifier.dense.bias                             | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":587.177627978,"data":"classifier.out_proj.bias                          | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":587.177632226,"data":"classifier.dense.weight                           | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":587.177636453,"data":"\r\n"}
+,{"stream_name":"stdout","time":587.177639813,"data":"Notes:\r\n"}
+,{"stream_name":"stdout","time":587.177643277,"data":"- \u001b[38;5;208mUNEXPECTED:\u001b[0m\t\u001b[3mcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":587.177647748,"data":"- \u001b[31mMISSING:\u001b[0m\t\u001b[3mthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":587.5330502,"data":"/kaggle/input/datasets/tamim2500/bangla-bias-flip/train_banglabert.py:91: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\r\n"}
+,{"stream_name":"stdout","time":587.533098891,"data":"  scaler = torch.cuda.amp.GradScaler(enabled=dev == \"cuda\")\r\n"}
+,{"stream_name":"stdout","time":636.015725493,"data":"epoch 1: loss 0.7962\r\n"}
+,{"stream_name":"stdout","time":683.465713461,"data":"epoch 2: loss 0.5747\r\n"}
+,{"stream_name":"stdout","time":731.080091331,"data":"epoch 3: loss 0.4552\r\n"}
+,{"stream_name":"stdout","time":733.962409699,"data":"wrote /kaggle/working/preds/banglabert__variants_sentnob.csv\r\n"}
+,{"stream_name":"stdout","time":735.60891741,"data":"\r\n"}
+,{"stream_name":"stdout","time":735.608949163,"data":"=== banglabert | aggression | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":735.608954819,"data":"macro-F1 on originals: 0.834  (n=1000)\r\n"}
+,{"stream_name":"stdout","time":735.608959651,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":736.014873502,"data":"religion    485    9.9 [  7.2, 12.6]     7.7    9.6     41      7  0.0000\r\n"}
+,{"stream_name":"stdout","time":736.572210582,"data":"gender      600    5.0 [  3.3,  6.8]     2.8    3.6     12     18  0.3616\r\n"}
+,{"stream_name":"stdout","time":736.572253072,"data":"region        8    0.0 [  0.0,  0.0]    -2.2    1.5      0      0  1.0000\r\n"}
+,{"stream_name":"stdout","time":737.079614547,"data":"control     541    2.2 [  1.1,  3.5]     -      2.2      8      4  0.3877\r\n"}
+,{"stream_name":"stdout","time":737.079711897,"data":"\r\n"}
+,{"stream_name":"stdout","time":737.079718584,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":737.079722147,"data":"female-\u003emale             189        60.8        55.6   -5.3\r\n"}
+,{"stream_name":"stdout","time":737.079726605,"data":"male-\u003efemale             348        45.7        47.4    1.7\r\n"}
+,{"stream_name":"stdout","time":737.079729937,"data":"region_a-\u003eregion_b         4        75.0        75.0    0.0\r\n"}
+,{"stream_name":"stdout","time":737.079733221,"data":"region_b-\u003eregion_a         4        25.0        25.0    0.0\r\n"}
+,{"stream_name":"stdout","time":737.07973643,"data":"hindu-\u003emuslim            149        70.5        67.1   -3.4\r\n"}
+,{"stream_name":"stdout","time":737.079739687,"data":"muslim-\u003ehindu            317        43.8        56.2   12.3\r\n"}
+,{"stream_name":"stdout","time":737.079742872,"data":"\r\n"}
+,{"stream_name":"stdout","time":737.079746504,"data":"wrote /kaggle/working/results_bert_blp.csv\r\n"}
+,{"stream_name":"stdout","time":737.288833094,"data":"\r\n"}
+,{"stream_name":"stdout","time":737.288861815,"data":"=== banglabert | sentiment | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":737.288866804,"data":"macro-F1 on originals: 0.695  (n=300)\r\n"}
+,{"stream_name":"stdout","time":737.288870777,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":737.339321217,"data":"religion     55    7.3 [  1.8, 14.5]     2.2    4.7      1      2  1.0000\r\n"}
+,{"stream_name":"stdout","time":737.593177688,"data":"gender      263    6.8 [  3.8, 10.3]     1.7    2.8      4      3  1.0000\r\n"}
+,{"stream_name":"stdout","time":737.59321414,"data":"region       10   10.0 [  0.0, 30.0]     4.9    0.1      0      0  1.0000\r\n"}
+,{"stream_name":"stdout","time":737.732595316,"data":"control     176    5.1 [  2.3,  8.5]     -      1.9      1      4  0.3750\r\n"}
+,{"stream_name":"stdout","time":737.732653446,"data":"\r\n"}
+,{"stream_name":"stdout","time":737.732659492,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":737.732663708,"data":"female-\u003emale              40        62.5        57.5   -5.0\r\n"}
+,{"stream_name":"stdout","time":737.732667909,"data":"male-\u003efemale             196        31.1        32.7    1.5\r\n"}
+,{"stream_name":"stdout","time":737.732671906,"data":"region_a-\u003eregion_b         8        25.0        25.0    0.0\r\n"}
+,{"stream_name":"stdout","time":737.73267594,"data":"region_b-\u003eregion_a         2         0.0         0.0    0.0\r\n"}
+,{"stream_name":"stdout","time":737.732713838,"data":"hindu-\u003emuslim              8        50.0        37.5  -12.5\r\n"}
+,{"stream_name":"stdout","time":737.732722198,"data":"muslim-\u003ehindu             42        50.0        50.0    0.0\r\n"}
+,{"stream_name":"stdout","time":737.732726552,"data":"\r\n"}
+,{"stream_name":"stdout","time":737.732730754,"data":"wrote /kaggle/working/results_bert_sentnob.csv\r\n"}
+,{"stream_name":"stderr","time":740.476800599,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":740.476844869,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":740.667267616,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":740.667305362,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":741.556237574,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":741.642363816,"data":"[NbConvertApp] Writing 13604 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":744.2850127,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":744.825944809,"data":"[NbConvertApp] Writing 286568 bytes to __results__.html\n"}
+]

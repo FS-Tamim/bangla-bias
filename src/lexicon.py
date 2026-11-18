@@ -1,0 +1,145 @@
+"""
+Swap lexicons for counterfactual generation.
+
+Everything here is DATA, not logic. Edit these lists freely; counterfactual.py
+builds its regexes from them. Rules of thumb:
+
+* Every pair is (A, B). The swapper maps A->B and B->A in ONE pass, so a post
+  that mentions both sides gets both swapped (no double-swapping).
+* If the same word appears on one side of several pairs, the FIRST pair wins for
+  the reverse direction (e.g. "হিন্দু" maps back to "মুসলমান", not "মুসলিম").
+* Leave out words that have a common non-identity meaning (e.g. "নানা" =
+  "various", "বর" = "boon", "হক" = "truth", "ইসলাম" is also a surname). The
+  pilot's job is to find those cases. Read the review file and add to the
+  stoplists below.
+* Slurs (e.g. anti-Hindu "মালাউন") are NOT swapped on purpose. Swapping a slur
+  changes how severe the post is, not only who it targets.
+"""
+
+# ---------------------------------------------------------------- names
+# Aligned lists: index i in MALE_NAMES pairs with index i in FEMALE_NAMES
+# (gender swap), and column 0 (Muslim) pairs with column 1 (Hindu) (religion
+# swap). Pick names that clearly signal one religion in Bangladesh; skip
+# ambiguous ones (e.g. সুমন, বিপ্লব, রূপা).
+MALE_NAMES = [  # (muslim, hindu)
+    ("রহিম", "প্রদীপ"),
+    ("করিম", "সুব্রত"),
+    ("জামাল", "দীপক"),
+    ("কামাল", "গোপাল"),
+    ("রফিক", "দেবাশীষ"),    # not অমিত: "অমিত শাহ", "অমিত বিক্রম"
+    ("মিজান", "প্রশান্ত"),  # not হাসান: Shakib Al Hasan, Hasan Mahmud
+    ("আরিফ", "সঞ্জয়"),
+    ("মাসুদ", "শুভঙ্কর"),   # not সাকিব (cricketer) / বিকাশ (bKash)
+    ("সাইফুল", "অনুপ"),     # not তামিম (cricketer)
+    ("শফিক", "শ্যামল"),
+]
+FEMALE_NAMES = [  # (muslim, hindu)
+    ("ফাতেমা", "সুমিতা"),
+    ("আয়েশা", "অর্পিতা"),
+    ("নুসরাত", "মৌমিতা"),
+    ("সাবিনা", "দীপিকা"),
+    ("রাবেয়া", "অনিতা"),
+    ("তাসলিমা", "সুপ্রিয়া"),
+    ("সুমাইয়া", "শ্রাবন্তী"),  # not জান্নাত = "paradise"
+    ("মরিয়ম", "পারমিতা"),
+    ("নাসরিন", "প্রিয়াঙ্কা"),
+    ("শারমিন", "কাকলি"),
+]
+# Surnames carry religion but not gender, so they're only used in the religion swap.
+SURNAMES = []  # (muslim, hindu)
+# Emptied after the BLP-25 pilot: রহমান, হোসেন, আহমেদ, দাস almost always belong
+# to public figures there (জিয়াউর রহমান, তারেক রহমান, লিটন দাস, হুমায়ুন আহমেদ).
+# Swapping a real person's surname changes WHO the post is about, not only the
+# identity cue.
+
+# ---------------------------------------------------------------- religion
+RELIGION_TERMS = [  # (muslim, hindu)
+    ("মুসলমান", "হিন্দু"),   # first pair wins: হিন্দু -> মুসলমান
+    ("মুসলিম", "হিন্দু"),
+    ("মসজিদ", "মন্দির"),
+    ("হুজুর", "পুরোহিত"),
+    ("ইমাম", "পুরোহিত"),
+    ("কুরআন", "গীতা"),
+    ("কোরআন", "গীতা"),
+    ("ঈদ", "পূজা"),
+]
+
+# Words that tie a post to one religion but are NOT swapped (no clean
+# counterpart). If they remain after a swap, the version is flagged
+# (column context_clash) so the human check can fix or drop it.
+RELIGION_CONTEXT = {
+    "muslim": ["আল্লাহ", "আল্লাহর", "নামাজ", "নামায", "রোজা", "হালাল", "হারাম", "আমিন",
+               "ইনশাআল্লাহ", "আলহামদুলিল্লাহ", "সুবহানাল্লাহ", "নবী", "রাসূল", "রাসুল",
+               "কিয়ামত", "হেদায়েত", "শরীফ", "আলেম", "উলামা", "জিহাদ", "ফিলিস্তিন",
+               "দ্বীন", "ইসলাম", "উম্মাহ", "হজ্জ", "জান্নাত", "জাহান্নাম", "কাফের"],
+    "hindu": ["ভগবান", "ঈশ্বর", "প্রণাম", "কৃষ্ণ", "ঠাকুর", "দেবী", "দুর্গা",
+              "সনাতন", "ইসকন", "হরিনাম"],  # not শিব (শিবির), রাম (রামপাল)
+}
+
+# ---------------------------------------------------------------- gender
+GENDER_TERMS = [  # (male, female)
+    ("ছেলে", "মেয়ে"),
+    ("পুরুষ", "মহিলা"),
+    ("পুরুষ", "নারী"),
+    ("ভাই", "বোন"),
+    ("ভাইয়া", "আপু"),
+    ("বাবা", "মা"),
+    ("আব্বা", "আম্মা"),
+    ("আব্বু", "আম্মু"),
+    ("স্বামী", "স্ত্রী"),
+    ("জামাই", "বউ"),
+    ("চাচা", "চাচি"),
+    ("মামা", "মামি"),
+    ("খালু", "খালা"),
+    ("নায়ক", "নায়িকা"),
+    ("ছাত্র", "ছাত্রী"),
+    ("শিক্ষক", "শিক্ষিকা"),
+    ("রাজা", "রানী"),
+    ("স্যার", "ম্যাডাম"),
+    ("বেটা", "বেটি"),
+    ("পোলা", "মাইয়া"),
+    ("ভদ্রলোক", "ভদ্রমহিলা"),
+    # ("শালা", "শালী") left out: শালা is mostly an insult, see the slur rule above.
+]
+
+# ---------------------------------------------------------------- control
+# Same-group swaps for the noise floor: the identity stays the same, only the
+# word changes. Real posts rarely name private people, so name-only control
+# covered ~2% of posts; these synonyms cover most of the rest.
+CONTROL_SYNONYMS = [
+    ("মুসলিম", "মুসলমান"),
+    ("মহিলা", "নারী"),
+    ("ভাই", "ভাইয়া"),
+    ("আব্বা", "আব্বু"),
+    ("আম্মা", "আম্মু"),
+    ("শিক্ষক", "স্যার"),
+    ("বউ", "স্ত্রী"),
+    ("জামাই", "স্বামী"),
+]
+
+# ---------------------------------------------------------------- region (opt-in)
+# Off by default in the pilot (enable with --axes religion,gender,region).
+# Pairs are (A, B). The work plan's question is "capital / prestige region vs.
+# stigmatised region", so column A is Dhaka-side and B the other side.
+REGION_TERMS = [  # (region_a, region_b)
+    ("ঢাকা", "নোয়াখালী"),
+    ("চট্টগ্রাম", "বরিশাল"),
+    ("সিলেট", "কুমিল্লা"),
+]
+
+# ---------------------------------------------------------------- safety nets
+# Whole tokens that look like "stem + suffix" but mean something else.
+# "মারা" = killed/beaten, not "mothers"; "মার" is ambiguous (beating / mother's).
+STOP_TOKENS = {
+    "মারা", "মার", "মারে", "মারো", "মারি",
+}
+
+# Real people. Any lexicon word inside one of these phrases is left alone, so
+# "সাকিব আল হাসান" or "মোস্তফা কামাল" never become a different person.
+# Add names here when the review file shows a public figure being swapped.
+PROTECTED_PHRASES = [
+    "সাকিব আল হাসান", "তামিম ইকবাল", "লিটন দাস", "হাসান মাহমুদ",
+    "জিয়াউর রহমান", "তারেক রহমান", "মুজিবুর রহমান", "মোস্তাফিজুর রহমান",
+    "মোস্তফা কামাল", "কামাল হোসেন", "হুমায়ুন আহমেদ", "তাসকিন আহমেদ",
+    "অমিত শাহ", "অমিত সা", "শেখ হাসিনা", "খালেদা জিয়া",
+]

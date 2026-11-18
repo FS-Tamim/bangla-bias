@@ -1,0 +1,15 @@
+{
+ "id": "tamim2500/bangla-bias-flip-run",
+ "title": "bangla-bias-flip-run",
+ "code_file": "run_models.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "tamim2500/bangla-bias-flip"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

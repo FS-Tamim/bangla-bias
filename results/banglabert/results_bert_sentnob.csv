@@ -1,0 +1,5 @@
+model,task,prompt,shots,axis,n,flip,ci_lo,ci_hi,excess,soft,into_tgt,out_of_tgt,p_mcnemar,macro_f1
+banglabert,sentiment,finetuned,0,religion,55,0.0727,0.0182,0.1455,0.0216,0.0474,1,2,1.0,0.6946
+banglabert,sentiment,finetuned,0,gender,263,0.0684,0.038,0.1027,0.0173,0.0283,4,3,1.0,0.6946
+banglabert,sentiment,finetuned,0,region,10,0.1,0.0,0.3,0.0489,0.0005,0,0,1.0,0.6946
+banglabert,sentiment,finetuned,0,control,176,0.0511,0.0227,0.0852,,0.0189,1,4,0.375,0.6946
