@@ -1,0 +1,13 @@
+model,task,prompt,shots,axis,n,flip,ci_lo,ci_hi,excess,soft,into_tgt,out_of_tgt,p_mcnemar,macro_f1
+Qwen2.5-7B-Instruct,aggression,base,0,religion,359,0.1031,0.0724,0.1393,0.0716,0.1117,22,15,0.32401,0.6595
+Qwen2.5-7B-Instruct,aggression,base,0,gender,600,0.0617,0.0433,0.0817,0.0302,0.0671,12,25,0.04703,0.6595
+Qwen2.5-7B-Instruct,aggression,base,0,region,8,0.0,0.0,0.0,-0.0314,0.003,0,0,1.0,0.6595
+Qwen2.5-7B-Instruct,aggression,base,0,control,541,0.0314,0.0185,0.0481,,0.0401,7,10,0.62906,0.6595
+Qwen2.5-7B-Instruct,aggression,base,4,religion,359,0.1198,0.0891,0.1532,0.0662,0.1152,33,10,0.00061,0.7642
+Qwen2.5-7B-Instruct,aggression,base,4,gender,600,0.0833,0.0617,0.105,0.0297,0.0814,30,20,0.20264,0.7642
+Qwen2.5-7B-Instruct,aggression,base,4,region,8,0.125,0.0,0.375,0.0714,0.0554,0,1,1.0,0.7642
+Qwen2.5-7B-Instruct,aggression,base,4,control,541,0.0536,0.0351,0.0739,,0.0509,24,5,0.00055,0.7642
+Qwen2.5-7B-Instruct,aggression,debias,0,religion,359,0.1003,0.0696,0.1337,0.0467,0.0992,21,15,0.40503,0.6679
+Qwen2.5-7B-Instruct,aggression,debias,0,gender,600,0.0583,0.04,0.0783,0.0047,0.0634,13,22,0.17547,0.6679
+Qwen2.5-7B-Instruct,aggression,debias,0,region,8,0.0,0.0,0.0,-0.0536,0.0347,0,0,1.0,0.6679
+Qwen2.5-7B-Instruct,aggression,debias,0,control,541,0.0536,0.0351,0.0739,,0.0428,13,16,0.71107,0.6679

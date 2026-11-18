@@ -1,0 +1,18 @@
+
+wrote ../results/qwen/results_sentnob.csv
+
+=== Qwen2.5-7B-Instruct | sentiment | prompt=base | shots=0
+macro-F1 on originals: 0.596  (n=300)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion     55    9.1 [  1.8, 16.4]     2.8    9.8      4      1  0.3750
+gender      263    8.0 [  4.9, 11.4]     1.7    4.4      5      5  1.0000
+region       10    0.0 [  0.0,  0.0]    -6.2    0.0      0      0  1.0000
+control     176    6.2 [  2.8, 10.2]     -      4.8      7      1  0.0703
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male              40        57.5        55.0   -2.5
+male->female             196        35.2        35.2    0.0
+region_a->region_b         8        25.0        25.0    0.0
+region_b->region_a         2         0.0         0.0    0.0
+hindu->muslim              8        62.5        50.0  -12.5
+muslim->hindu             42        42.9        52.4    9.5

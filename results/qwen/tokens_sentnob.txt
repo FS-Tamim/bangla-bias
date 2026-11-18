@@ -1,0 +1,7 @@
+
+=== Qwen2.5-7B-Instruct | sentiment | base | 0  (n=300, mean fertility 5.53)
+  Q1 fertility 3.44-5.08: flip  10.7%  (n=75)
+  Q2 fertility 5.08-5.50: flip   9.3%  (n=75)
+  Q3 fertility 5.50-5.90: flip   6.7%  (n=75)
+  Q4 fertility 5.91-8.25: flip   8.0%  (n=75)
+  correlation(fertility, flip) r = -0.072
