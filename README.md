@@ -24,7 +24,7 @@ Bangla post and check whether an LLM's label (aggressive / not, sentiment) flips
 ## Setup on a new PC
 
 ```sh
-git clone <this repo> && cd bangla-bias-flip
+git clone https://github.com/FS-Tamim/bangla-bias.git && cd bangla-bias
 pip install kaggle transformers tokenizers sentencepiece   # last three only for token_analysis.py
 cd src && python test_counterfactual.py                     # should print "N passed"
 ```
@@ -47,9 +47,9 @@ kaggle kernels push -p notebook --accelerator NvidiaTeslaT4             # Qwen
 kaggle kernels push -p notebook_llama_gemma --accelerator NvidiaTeslaT4 # Llama + Gemma
 kaggle kernels push -p notebook_bert --accelerator NvidiaTeslaT4        # BanglaBERT
 
-# when finished:
-kaggle kernels output tamim2500/bangla-bias-flip-run -p ../results/qwen
-cd ../src && python analyze.py ../data/variants_blp.csv ../results/*/preds/*variants_blp.csv
+# when finished (waits, downloads, analyzes, commits, pushes; run from repo root):
+sh kaggle/auto_push.sh tamim2500/bangla-bias-flip-run qwen
+sh kaggle/auto_push.sh tamim2500/bangla-bias-flip-llama-gemma llama_gemma
 ```
 
 ## Data licences
