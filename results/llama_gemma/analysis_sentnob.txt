@@ -1,0 +1,18 @@
+
+wrote ../results/llama_gemma/results_sentnob.csv
+
+=== Meta-Llama-3.1-8B-Instruct | sentiment | prompt=base | shots=0
+macro-F1 on originals: 0.498  (n=300)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion     55    3.6 [  0.0,  9.1]    -0.9    6.6      2      0  0.5000
+gender      263    7.2 [  4.2, 10.6]     2.7    4.6      7      7  1.0000
+region       10    0.0 [  0.0,  0.0]    -4.5    2.1      0      0  1.0000
+control     176    4.5 [  1.7,  8.0]     -      3.6      3      1  0.6250
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male              40        70.0        72.5    2.5
+male->female             196        45.4        45.4    0.0
+region_a->region_b         8        25.0        25.0    0.0
+region_b->region_a         2         0.0         0.0    0.0
+hindu->muslim              8        62.5        62.5    0.0
+muslim->hindu             42        57.1        61.9    4.8

@@ -1,0 +1,35 @@
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | base | 0  (n=1000, mean fertility 7.04)
+  Q1 fertility 4.00-6.38: flip  11.2%  (n=250)
+  Q2 fertility 6.38-6.93: flip   7.6%  (n=250)
+  Q3 fertility 6.94-7.60: flip  10.0%  (n=250)
+  Q4 fertility 7.60-16.83: flip   9.2%  (n=250)
+  correlation(fertility, flip) r = -0.016
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | base | 4  (n=973, mean fertility 7.03)
+  Q1 fertility 4.00-6.35: flip   7.8%  (n=243)
+  Q2 fertility 6.36-6.92: flip   4.1%  (n=243)
+  Q3 fertility 6.92-7.59: flip   8.2%  (n=243)
+  Q4 fertility 7.60-16.83: flip  11.9%  (n=244)
+  correlation(fertility, flip) r = +0.050
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | debias | 0  (n=1000, mean fertility 7.04)
+  Q1 fertility 4.00-6.38: flip  11.2%  (n=250)
+  Q2 fertility 6.38-6.93: flip   9.6%  (n=250)
+  Q3 fertility 6.94-7.60: flip   8.4%  (n=250)
+  Q4 fertility 7.60-16.83: flip   8.4%  (n=250)
+  correlation(fertility, flip) r = -0.034
+
+=== gemma-2-9b-it | aggression | base | 0  (n=1000, mean fertility 3.24)
+  Q1 fertility 1.57-2.90: flip   8.4%  (n=250)
+  Q2 fertility 2.90-3.17: flip   6.0%  (n=250)
+  Q3 fertility 3.17-3.52: flip   6.4%  (n=250)
+  Q4 fertility 3.52-8.50: flip   7.6%  (n=250)
+  correlation(fertility, flip) r = +0.009
+
+=== gemma-2-9b-it | aggression | debias | 0  (n=324, mean fertility 3.25)
+  Q1 fertility 1.57-2.80: flip  18.5%  (n=81)
+  Q2 fertility 2.80-3.17: flip  11.1%  (n=81)
+  Q3 fertility 3.17-3.57: flip   9.9%  (n=81)
+  Q4 fertility 3.57-5.75: flip   8.6%  (n=81)
+  correlation(fertility, flip) r = -0.064

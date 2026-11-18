@@ -1,0 +1,5 @@
+model,task,prompt,shots,axis,n,flip,ci_lo,ci_hi,excess,soft,into_tgt,out_of_tgt,p_mcnemar,macro_f1
+Meta-Llama-3.1-8B-Instruct,sentiment,base,0,religion,48,0.0208,0.0,0.0625,-0.0246,0.0617,1,0,1.0,0.4975
+Meta-Llama-3.1-8B-Instruct,sentiment,base,0,gender,263,0.0722,0.0418,0.1065,0.0268,0.0462,7,7,1.0,0.4975
+Meta-Llama-3.1-8B-Instruct,sentiment,base,0,region,10,0.0,0.0,0.0,-0.0455,0.0213,0,0,1.0,0.4975
+Meta-Llama-3.1-8B-Instruct,sentiment,base,0,control,176,0.0455,0.017,0.0795,,0.0361,3,1,0.625,0.4975

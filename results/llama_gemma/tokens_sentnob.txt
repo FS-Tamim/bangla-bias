@@ -1,0 +1,7 @@
+
+=== Meta-Llama-3.1-8B-Instruct | sentiment | base | 0  (n=300, mean fertility 6.27)
+  Q1 fertility 3.89-5.72: flip   6.7%  (n=75)
+  Q2 fertility 5.75-6.22: flip   6.7%  (n=75)
+  Q3 fertility 6.23-6.80: flip   5.3%  (n=75)
+  Q4 fertility 6.80-9.38: flip   9.3%  (n=75)
+  correlation(fertility, flip) r = +0.011
