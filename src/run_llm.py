@@ -141,6 +141,21 @@ class Scorer:
         return [scores[j:j + k] for j in range(0, len(scores), k)]
 
 
+def safe_score(scorer, prompts, labels):
+    """score(), but on CUDA out-of-memory split the batch in half and retry.
+    Scores do not depend on batch composition (explicit position_ids), so the
+    split changes nothing but speed."""
+    try:
+        return scorer.score(prompts, labels)
+    except scorer.torch.cuda.OutOfMemoryError:
+        scorer.torch.cuda.empty_cache()
+        if len(prompts) == 1:
+            raise
+        h = len(prompts) // 2
+        print(f"  OOM on batch of {len(prompts)}, splitting", file=sys.stderr)
+        return safe_score(scorer, prompts[:h], labels) + safe_score(scorer, prompts[h:], labels)
+
+
 def decide(labels, logps):
     m = max(logps)
     ps = [math.exp(x - m) for x in logps]
@@ -213,7 +228,7 @@ def main():
             batch = todo[b:b + args.batch_size]
             prompts = [render(scorer.tok, build_messages(args.task, args.prompt, r["text"], shots))
                        for r in batch]
-            for r, lp in zip(batch, scorer.score(prompts, labels)):
+            for r, lp in zip(batch, safe_score(scorer, prompts, labels)):
                 pred, margin, probs = decide(labels, lp)
                 w.writerow(dict(post_id=r["post_id"], version=r["version"],
                                 axis=r.get("axis", ""), group=r.get("group", ""),

@@ -12,6 +12,9 @@ cp ../data/raw/blp25/1C_train.tsv dataset/blp25_train.tsv
 cp ../data/raw/sentnob/Train.csv dataset/sentnob_train.csv
 cp ../data/posts_blp.csv.train_exclude.txt dataset/train_exclude_blp.txt
 cp ../data/variants_blp.csv ../data/variants_sentnob.csv ../data/fewshot_blp.csv ../data/fewshot_sentnob.csv dataset/
+# Partial LLM predictions, so finishing notebooks can resume instead of restarting.
+mkdir -p dataset/preds
+cp ../results/llama_gemma/preds/*.csv dataset/preds/ 2>/dev/null || true
 cat > dataset/dataset-metadata.json <<'JSON'
 {
   "title": "bangla-bias-flip",
