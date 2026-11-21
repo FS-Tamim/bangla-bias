@@ -79,6 +79,10 @@ def test_colloquial_re_and_short_respell():
     check(GEN, "বাবারা আসছে", "মায়েরা আসছে")      # not মারা = "killed"
 
 
+def test_consonant_final_short_stem():
+    check(REL, "পূজার ছুটি", "ঈদের ছুটি")      # not ঈদয়ের
+
+
 def test_context_clash_flagged():
     res = REL.swap("আল্লাহ আমাদের ফিলিস্তিন মুসলিম ভাইদের হেফাজত করুন")
     assert C.context_clash(res.text, res.src_groups) == ["আল্লাহ", "ফিলিস্তিন"]

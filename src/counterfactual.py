@@ -67,7 +67,8 @@ def _adapt_suffix(new_stem: str, suffix_chain: str) -> str:
     if not suffix_chain:
         return ""
     # One-syllable stems take য়-forms: মায়ের, মায়ে, মায়েরা (not মার, মায়).
-    short = len(new_stem) <= SHORT_STEM_LEN
+    # Only vowel-final ones: ঈদ (consonant-final) takes ঈদের, not ঈদয়ের.
+    short = len(new_stem) <= SHORT_STEM_LEN and _stem_end(new_stem) != "cons"
     for s in SUFFIXES:                      # longest first
         if suffix_chain.startswith(s):
             group = SUFFIX_GROUP.get(s)

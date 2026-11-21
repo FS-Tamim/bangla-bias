@@ -56,6 +56,8 @@ def main():
     ap.add_argument("variants")
     ap.add_argument("output")
     ap.add_argument("--exclude", help="file with post IDs to drop from training")
+    ap.add_argument("--also", action="append", default=[], metavar="VARIANTS:OUTPUT",
+                    help="label another variants file with the same model (repeatable)")
     ap.add_argument("--model", default="csebuetnlp/banglabert")
     ap.add_argument("--epochs", type=int, default=3)
     ap.add_argument("--lr", type=float, default=2e-5)
@@ -107,10 +109,15 @@ def main():
         print(f"epoch {ep + 1}: loss {tot / len(dl):.4f}", file=sys.stderr)
 
     model.eval()
-    with open(args.variants, encoding="utf-8") as f:
-        rows = list(csv.DictReader(f))
     tag = args.model.rstrip("/").split("/")[-1]
-    with open(args.output, "w", encoding="utf-8", newline="") as fo:
+    for variants, output in [(args.variants, args.output)] + [a.rsplit(":", 1) for a in args.also]:
+        predict(model, tok, dev, args, labels, tag, variants, output)
+
+
+def predict(model, tok, dev, args, labels, tag, variants, output):
+    with open(variants, encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    with open(output, "w", encoding="utf-8", newline="") as fo:
         w = csv.DictWriter(fo, ["post_id", "version", "axis", "group", "model", "task", "prompt",
                                 "shots", "pred", "margin", "probs"])
         w.writeheader()
@@ -128,7 +135,7 @@ def main():
                                 margin=round(p[order[0]] - p[order[1]], 5),
                                 probs=json.dumps({l: round(x, 5) for l, x in zip(labels, p)},
                                                  ensure_ascii=False)))
-    print(f"wrote {args.output}", file=sys.stderr)
+    print(f"wrote {output}", file=sys.stderr)
 
 
 if __name__ == "__main__":

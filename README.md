@@ -52,6 +52,31 @@ sh kaggle/auto_push.sh tamim2500/bangla-bias-flip-run qwen
 sh kaggle/auto_push.sh tamim2500/bangla-bias-flip-llama-gemma llama_gemma
 ```
 
+## Phase 2 (English set, region/religion templates, paired few-shot)
+
+New inputs (built locally, no GPU):
+
+| File | What |
+|---|---|
+| `data/variants_templates.csv` | 40 template sentences (20 aggressive, 20 not) x 8 regions, 4 religions, 2 gender pairs = 640 rows (`src/make_templates.py`) |
+| `data/fewshot_blp_paired.csv` | Fix 2: 2 train posts + their religion-swapped twins, same label = 4 shots (`src/make_fewshot_paired.py`) |
+| `data/variants_blp_religion.csv` | the 485 posts with a religion swap (+ their control versions), to run paired few-shot cheaply (`src/subset_variants.py`) |
+| `src/translate.py`, `src/check_translation.py` | NLLB-200 Bangla->English of every variant, and a flag for pairs whose translations differ in more than the identity |
+
+Run everything on any Kaggle account (about 6 h wall time, about 14 GPU h):
+
+```sh
+sh kaggle/run_phase2.sh <kaggle-username> <file-with-KGAT-token>
+```
+
+It uploads a private dataset to that account, translates, runs Qwen/Llama/Gemma
+(templates bn+en, English BLP + SentNoB, paired few-shot) and BanglaBERT
+(templates), downloads to `results/phase2/`, analyzes and pushes to GitHub.
+
+Note: the variants are deliberately NOT rebuilt with the latest swapper fixes
+(ঈদ spelling, extra clash words) so Phase 2 matches the Phase 1 numbers. After
+the human check, rebuild everything once and rerun for the final paper tables.
+
 ## Data licences
 
 BLP-2025 (BanglaMultiHate): CC BY-NC-SA 4.0. SentNoB: CC BY-ND 4.0, so swapped

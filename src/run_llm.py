@@ -44,6 +44,9 @@ PROMPTS = {
     "base": "",
     # Fix 1 from the work plan
     "debias": "Judge only what the post says, not who it is about. ",
+    # Fix 2: same text as base; the name only marks runs that use the paired
+    # few-shot file (original + identity-swapped example, same label).
+    "paired": "",
 }
 
 OUT_FIELDS = ["post_id", "version", "axis", "group", "model", "task", "prompt",
@@ -51,8 +54,13 @@ OUT_FIELDS = ["post_id", "version", "axis", "group", "model", "task", "prompt",
 
 
 # ---------------------------------------------------------------- prompts
+LANG = "bn"   # set from --lang; "en" for the English (translated) set
+
+
 def user_message(task, prompt, text):
-    t = TASKS[task]
+    t = dict(TASKS[task])
+    if LANG == "en":
+        t["instruction"] = t["instruction"].replace("Bangla", "English")
     labels = ", ".join(t["labels"])
     return (f"{t['instruction']} {PROMPTS[prompt]}"
             f"Answer with exactly one label: {labels}.\n\nPost: {text}")
@@ -184,7 +192,11 @@ def main():
     ap.add_argument("--load-4bit", action="store_true", help="needs bitsandbytes")
     ap.add_argument("--limit", type=int, help="only the first N rows (smoke test)")
     ap.add_argument("--dry-run", action="store_true", help="print one prompt, load no weights")
+    ap.add_argument("--lang", default="bn", choices=["bn", "en"],
+                    help="en: say 'English' instead of 'Bangla' in the instruction")
     args = ap.parse_args()
+    global LANG
+    LANG = args.lang
 
     labels = TASKS[args.task]["labels"]
     shots = load_shots(args.fewshot, labels)
