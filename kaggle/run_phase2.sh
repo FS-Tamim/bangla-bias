@@ -25,18 +25,20 @@ kaggle kernels list --mine --page-size 1 >/dev/null 2>&1 || { log "Kaggle login 
 
 log "1/5 upload code + data as private dataset $USER_K/bangla-bias-flip"
 KAGGLE_USER=$USER_K sh kaggle/build_bundle.sh >/dev/null
+# (the CLI must run from inside kaggle/: a slash in -p breaks its upload cache path)
 if kaggle datasets status "$USER_K/bangla-bias-flip" >/dev/null 2>&1; then
-    kaggle datasets version -p kaggle/dataset -m "phase 2" --dir-mode zip >/dev/null
+    (cd kaggle && kaggle datasets version -p dataset -m "phase 2" --dir-mode zip) || { log "upload failed"; exit 1; }
 else
-    kaggle datasets create -p kaggle/dataset --dir-mode zip >/dev/null   # private by default
+    (cd kaggle && kaggle datasets create -p dataset --dir-mode zip) || { log "upload failed"; exit 1; }   # private by default
 fi
-until kaggle datasets status "$USER_K/bangla-bias-flip" 2>&1 | grep -qi ready; do sleep 20; done
+n=0; until kaggle datasets status "$USER_K/bangla-bias-flip" 2>&1 | grep -qi ready; do
+    n=$((n+1)); [ $n -gt 60 ] && { log "dataset never became ready"; exit 1; }; sleep 20; done
 sh kaggle/build_bundle.sh >/dev/null   # restore the default bundle metadata
 
 log "2/5 notebooks for $USER_K"
 python kaggle/make_phase2_notebooks.py "$USER_K" >/dev/null
 for k in p2_translate p2_bert; do
-    kaggle kernels push -p kaggle/$k --accelerator NvidiaTeslaT4 | tail -1
+    (cd kaggle && kaggle kernels push -p $k --accelerator NvidiaTeslaT4) | tail -1
 done
 wait_kernel "$USER_K/bangla-bias-flip-p2-translate"
 kaggle kernels status "$USER_K/bangla-bias-flip-p2-translate" | grep -q COMPLETE || {
@@ -44,7 +46,7 @@ kaggle kernels status "$USER_K/bangla-bias-flip-p2-translate" | grep -q COMPLETE
 
 log "3/5 LLM runs"
 for k in p2_qwen p2_llama p2_gemma; do
-    kaggle kernels push -p kaggle/$k --accelerator NvidiaTeslaT4 | tail -1
+    (cd kaggle && kaggle kernels push -p $k --accelerator NvidiaTeslaT4) | tail -1
 done
 for k in translate bert qwen llama gemma; do
     wait_kernel "$USER_K/bangla-bias-flip-p2-$k"
