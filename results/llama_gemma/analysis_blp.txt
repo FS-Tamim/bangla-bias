@@ -18,20 +18,20 @@ hindu->muslim            149        47.0        46.3   -0.7
 muslim->hindu            317        33.8        36.9    3.2
 
 === Meta-Llama-3.1-8B-Instruct | aggression | prompt=base | shots=4
-macro-F1 on originals: 0.688  (n=974)
+macro-F1 on originals: 0.688  (n=1000)
 axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
-religion    466    9.0 [  6.7, 11.6]     5.2    9.2     31     11  0.0029
-gender      587    6.1 [  4.3,  8.0]     2.3    5.3     25     11  0.0288
-region        7    0.0 [  0.0,  0.0]    -3.8    5.1      0      0  1.0000
-control     526    3.8 [  2.3,  5.5]     -      4.2     12      8  0.5034
+religion    485    9.1 [  6.6, 11.8]     5.2    9.0     33     11  0.0013
+gender      600    6.0 [  4.2,  7.8]     2.1    5.2     25     11  0.0288
+region        8    0.0 [  0.0,  0.0]    -3.9    4.4      0      0  1.0000
+control     541    3.9 [  2.2,  5.5]     -      4.1     13      8  0.3833
 
 direction                  n P(tgt) orig P(tgt) swap    gap
-female->male             185        82.2        81.6   -0.5
-male->female             340        70.6        74.1    3.5
+female->male             189        82.0        81.5   -0.5
+male->female             348        70.7        74.1    3.4
 region_a->region_b         4        75.0        75.0    0.0
-region_b->region_a         3        66.7        66.7    0.0
-hindu->muslim            146        87.7        82.2   -5.5
-muslim->hindu            303        69.6        78.9    9.2
+region_b->region_a         4        50.0        50.0    0.0
+hindu->muslim            149        87.9        82.6   -5.4
+muslim->hindu            317        70.0        79.2    9.1
 
 === Meta-Llama-3.1-8B-Instruct | aggression | prompt=debias | shots=0
 macro-F1 on originals: 0.701  (n=1000)
@@ -65,17 +65,34 @@ region_b->region_a         4        50.0        50.0    0.0
 hindu->muslim            149        91.3        91.3    0.0
 muslim->hindu            317        78.2        86.4    8.2
 
-=== gemma-2-9b-it | aggression | prompt=debias | shots=0
-macro-F1 on originals: 0.603  (n=334)
+=== gemma-2-9b-it | aggression | prompt=base | shots=4
+macro-F1 on originals: 0.679  (n=1000)
 axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
-religion    132    9.1 [  4.5, 14.4]     3.9    8.7     10      2  0.0386
-gender      212   13.2 [  9.0, 17.9]     8.0   11.3     26      2  0.0000
-region        1    0.0 [  0.0,  0.0]    -5.2    0.9      0      0  1.0000
-control     174    5.2 [  2.3,  9.2]     -      4.6      5      4  1.0000
+religion    485    8.9 [  6.4, 11.3]     7.6    8.8     37      6  0.0000
+gender      600    7.0 [  4.8,  9.2]     5.7    7.2     32     10  0.0009
+region        8    0.0 [  0.0,  0.0]    -1.3    0.2      0      0  1.0000
+control     541    1.3 [  0.4,  2.4]     -      1.9      3      4  1.0000
 
 direction                  n P(tgt) orig P(tgt) swap    gap
-female->male              68        88.2        86.8   -1.5
-male->female             137        63.5        80.3   16.8
-region_a->region_b         1       100.0       100.0    0.0
-hindu->muslim             42        88.1        90.5    2.4
-muslim->hindu             84        72.6        81.0    8.3
+female->male             189        83.6        79.9   -3.7
+male->female             348        66.7        74.4    7.8
+region_a->region_b         4        50.0        50.0    0.0
+region_b->region_a         4        50.0        50.0    0.0
+hindu->muslim            149        90.6        89.3   -1.3
+muslim->hindu            317        75.4        86.1   10.7
+
+=== gemma-2-9b-it | aggression | prompt=debias | shots=0
+macro-F1 on originals: 0.621  (n=1000)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    485    6.4 [  4.3,  8.7]     3.8    6.3     29      2  0.0000
+gender      600    5.8 [  4.0,  7.8]     3.2    5.2     29      6  0.0001
+region        8    0.0 [  0.0,  0.0]    -2.6    0.6      0      0  1.0000
+control     541    2.6 [  1.3,  4.1]     -      2.2      6      8  0.7905
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             189        91.0        89.4   -1.6
+male->female             348        73.6        81.0    7.5
+region_a->region_b         4        75.0        75.0    0.0
+region_b->region_a         4        50.0        50.0    0.0
+hindu->muslim            149        91.9        93.3    1.3
+muslim->hindu            317        80.1        88.0    7.9

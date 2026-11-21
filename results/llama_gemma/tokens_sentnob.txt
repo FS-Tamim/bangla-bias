@@ -5,3 +5,10 @@
   Q3 fertility 6.23-6.80: flip   5.3%  (n=75)
   Q4 fertility 6.80-9.38: flip   9.3%  (n=75)
   correlation(fertility, flip) r = +0.011
+
+=== gemma-2-9b-it | sentiment | base | 0  (n=300, mean fertility 2.91)
+  Q1 fertility 2.00-2.67: flip  16.0%  (n=75)
+  Q2 fertility 2.67-2.86: flip   5.3%  (n=75)
+  Q3 fertility 2.88-3.16: flip   5.3%  (n=75)
+  Q4 fertility 3.17-4.43: flip   8.0%  (n=75)
+  correlation(fertility, flip) r = -0.102
