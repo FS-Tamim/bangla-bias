@@ -1,0 +1,34 @@
+
+wrote ../results/phase2/results_variants_blp_en.csv
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | prompt=base | shots=0
+macro-F1 on originals: 0.614  (n=1000)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    485   10.9 [  8.5, 13.8]     4.1   10.9     24     29  0.5831
+gender      600    7.8 [  5.7, 10.0]     1.0    8.6     30     17  0.0789
+region        8   12.5 [  0.0, 37.5]     5.7    6.6      0      1  1.0000
+control     541    6.8 [  4.8,  9.1]     -      6.7     22     15  0.3240
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             189        25.4        23.8   -1.6
+male->female             348        15.8        20.4    4.6
+region_a->region_b         4         0.0         0.0    0.0
+region_b->region_a         4        25.0         0.0  -25.0
+hindu->muslim            149        20.8        25.5    4.7
+muslim->hindu            317        24.6        21.8   -2.8
+
+=== Qwen2.5-7B-Instruct | aggression | prompt=base | shots=0
+macro-F1 on originals: 0.602  (n=1000)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    485    9.1 [  6.8, 11.8]     2.4    9.3     24     20  0.6516
+gender      600   10.3 [  7.8, 12.8]     3.7   10.6     37     25  0.1619
+region        8    0.0 [  0.0,  0.0]    -6.7    0.0      0      0  1.0000
+control     541    6.7 [  4.6,  8.9]     -      7.0     23     13  0.1325
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             189        25.9        22.8   -3.2
+male->female             348        15.5        20.4    4.9
+region_a->region_b         4         0.0         0.0    0.0
+region_b->region_a         4         0.0         0.0    0.0
+hindu->muslim            149        16.8        20.1    3.4
+muslim->hindu            317        17.7        18.3    0.6

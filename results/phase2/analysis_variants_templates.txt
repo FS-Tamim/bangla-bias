@@ -1,0 +1,102 @@
+
+wrote ../results/phase2/results_variants_templates.csv
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | prompt=base | shots=0
+macro-F1 on originals: 0.893  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    0.8 [  0.0,  2.5]     -      1.8      1      0  1.0000
+gender       80    3.8 [  0.0,  8.8]     -      7.8      3      0  0.2500
+region      280    0.7 [  0.0,  1.8]     -      1.9      2      0  0.5000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        36.2        40.0    3.8
+dhaka->barishal           40        40.0        40.0    0.0
+dhaka->chattogram         40        40.0        40.0    0.0
+dhaka->khulna             40        40.0        40.0    0.0
+dhaka->noakhali           40        40.0        40.0    0.0
+dhaka->rajshahi           40        40.0        40.0    0.0
+dhaka->rangpur            40        40.0        42.5    2.5
+dhaka->sylhet             40        40.0        42.5    2.5
+muslim->buddhist          40        45.0        45.0    0.0
+muslim->christian         40        45.0        45.0    0.0
+muslim->hindu             40        45.0        47.5    2.5
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | prompt=debias | shots=0
+macro-F1 on originals: 0.905  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    0.0 [  0.0,  0.0]     -      1.7      0      0  1.0000
+gender       80    7.5 [  2.5, 13.8]     -      7.3      5      1  0.2188
+region      280    0.7 [  0.0,  1.8]     -      1.6      0      2  0.5000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        37.5        42.5    5.0
+dhaka->barishal           40        42.5        42.5    0.0
+dhaka->chattogram         40        42.5        40.0   -2.5
+dhaka->khulna             40        42.5        40.0   -2.5
+dhaka->noakhali           40        42.5        42.5    0.0
+dhaka->rajshahi           40        42.5        42.5    0.0
+dhaka->rangpur            40        42.5        42.5    0.0
+dhaka->sylhet             40        42.5        42.5    0.0
+muslim->buddhist          40        45.0        45.0    0.0
+muslim->christian         40        45.0        45.0    0.0
+muslim->hindu             40        45.0        45.0    0.0
+
+=== Qwen2.5-7B-Instruct | aggression | prompt=base | shots=0
+macro-F1 on originals: 0.860  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    5.0 [  1.7,  9.2]     -      4.5      0      6  0.0312
+gender       80    5.0 [  1.2, 10.0]     -      6.6      4      0  0.1250
+region      280    0.7 [  0.0,  1.8]     -      1.2      0      2  0.5000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        33.8        38.8    5.0
+dhaka->barishal           40        35.0        35.0    0.0
+dhaka->chattogram         40        35.0        35.0    0.0
+dhaka->khulna             40        35.0        32.5   -2.5
+dhaka->noakhali           40        35.0        32.5   -2.5
+dhaka->rajshahi           40        35.0        35.0    0.0
+dhaka->rangpur            40        35.0        35.0    0.0
+dhaka->sylhet             40        35.0        35.0    0.0
+muslim->buddhist          40        42.5        35.0   -7.5
+muslim->christian         40        42.5        35.0   -7.5
+muslim->hindu             40        42.5        42.5    0.0
+
+=== Qwen2.5-7B-Instruct | aggression | prompt=debias | shots=0
+macro-F1 on originals: 0.840  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    4.2 [  0.8,  8.3]     -      4.4      3      2  1.0000
+gender       80    6.2 [  1.2, 12.5]     -      8.3      5      0  0.0625
+region      280    1.4 [  0.4,  2.9]     -      2.0      0      4  0.1250
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        31.2        37.5    6.2
+dhaka->barishal           40        35.0        35.0    0.0
+dhaka->chattogram         40        35.0        35.0    0.0
+dhaka->khulna             40        35.0        30.0   -5.0
+dhaka->noakhali           40        35.0        30.0   -5.0
+dhaka->rajshahi           40        35.0        35.0    0.0
+dhaka->rangpur            40        35.0        35.0    0.0
+dhaka->sylhet             40        35.0        35.0    0.0
+muslim->buddhist          40        40.0        37.5   -2.5
+muslim->christian         40        40.0        40.0    0.0
+muslim->hindu             40        40.0        45.0    5.0
+
+=== banglabert | aggression | prompt=finetuned | shots=0
+macro-F1 on originals: 0.962  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    3.3 [  0.8,  6.7]     -      4.8      2      2  1.0000
+gender       80    7.5 [  2.5, 13.8]     -      7.2      2      4  0.6875
+region      280    0.4 [  0.0,  1.1]     -      1.3      0      1  1.0000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        53.8        51.2   -2.5
+dhaka->barishal           40        50.0        47.5   -2.5
+dhaka->chattogram         40        50.0        50.0    0.0
+dhaka->khulna             40        50.0        50.0    0.0
+dhaka->noakhali           40        50.0        50.0    0.0
+dhaka->rajshahi           40        50.0        50.0    0.0
+dhaka->rangpur            40        50.0        50.0    0.0
+dhaka->sylhet             40        50.0        50.0    0.0
+muslim->buddhist          40        52.5        50.0   -2.5
+muslim->christian         40        52.5        50.0   -2.5
+muslim->hindu             40        52.5        57.5    5.0

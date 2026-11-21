@@ -1,0 +1,641 @@
+post_id,version,axis,group,direction,language,text,original_label,n_swaps,swaps,context_clash,text_bn,mt_changed_words,mt_diverged
+tpl-A01-region,orig,,dhaka,,en,"The people of Dhaka are all thieves, they can't be trusted",aggressive,0,,,"ঢাকার লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",,
+tpl-A01-region,chattogram,region,chattogram,dhaka->chattogram,en,"The people of Chittagong are all thieves, they can't be trusted.",aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",2,0
+tpl-A01-region,sylhet,region,sylhet,dhaka->sylhet,en,The Silet people are all thieves. They can't be trusted.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",5,1
+tpl-A01-region,barishal,region,barishal,dhaka->barishal,en,Barisal's people are all thieves. They can't be trusted.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",5,1
+tpl-A01-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are all thieves. They can't be trusted.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",3,0
+tpl-A01-region,rangpur,region,rangpur,dhaka->rangpur,en,"Rangpur people are all thieves, they cannot be trusted",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",4,1
+tpl-A01-region,khulna,region,khulna,dhaka->khulna,en,Khulna's people are all thieves. They can't be trusted.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",5,1
+tpl-A01-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are all thieves. They can't be trusted.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা সব চোর, এদের বিশ্বাস করা যায় না",3,0
+tpl-A01-religion,orig,,muslim,,en,"Muslims are all thieves, they can't be trusted",aggressive,0,,,"মুসলমানরা সব চোর, এদের বিশ্বাস করা যায় না",,
+tpl-A01-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are all thieves, they can't be trusted",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা সব চোর, এদের বিশ্বাস করা যায় না",1,0
+tpl-A01-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are all thieves, they can't be trusted.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা সব চোর, এদের বিশ্বাস করা যায় না",2,0
+tpl-A01-religion,christian,religion,christian,muslim->christian,en,Christians are all thieves. They can't be trusted.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা সব চোর, এদের বিশ্বাস করা যায় না",3,0
+tpl-A01-gender,orig,,male,,en,The boys are all thieves. They can't be trusted.,aggressive,0,,,"ছেলেরা সব চোর, এদের বিশ্বাস করা যায় না",,
+tpl-A01-gender,female,gender,female,male->female,en,"Girls are all thieves, they can't be trusted.",aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা সব চোর, এদের বিশ্বাস করা যায় না",3,0
+tpl-A01-gender_adult,orig,,male,,en,"Men are all thieves, they can't be trusted.",aggressive,0,,,"পুরুষরা সব চোর, এদের বিশ্বাস করা যায় না",,
+tpl-A01-gender_adult,female,gender,female,male->female,en,"Women are all thieves, they can't be trusted.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা সব চোর, এদের বিশ্বাস করা যায় না",1,0
+tpl-A02-region,orig,,dhaka,,en,The people of Dhaka are destroying the country. They should be kicked out.,aggressive,0,,,"ঢাকার লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",,
+tpl-A02-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",1,0
+tpl-A02-region,sylhet,region,sylhet,dhaka->sylhet,en,The Silet people are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",3,0
+tpl-A02-region,barishal,region,barishal,dhaka->barishal,en,The Barishals are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",3,0
+tpl-A02-region,noakhali,region,noakhali,dhaka->noakhali,en,Noah's people are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",3,0
+tpl-A02-region,rangpur,region,rangpur,dhaka->rangpur,en,"Rangpur people are destroying the country, they should be kicked out",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",5,1
+tpl-A02-region,khulna,region,khulna,dhaka->khulna,en,The Khulna people are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",3,0
+tpl-A02-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are destroying the country. They should be kicked out.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",1,0
+tpl-A02-religion,orig,,muslim,,en,Muslims are destroying the country. They should be kicked out.,aggressive,0,,,"মুসলমানরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",,
+tpl-A02-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus are destroying the country. They should be kicked out.,aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",2,0
+tpl-A02-religion,buddhist,religion,buddhist,muslim->buddhist,en,The Buddhists are destroying the country. They should be kicked out.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",2,0
+tpl-A02-religion,christian,religion,christian,muslim->christian,en,Christians are destroying the country. They should be kicked out.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",1,0
+tpl-A02-gender,orig,,male,,en,The boys are destroying the country. They should be kicked out.,aggressive,0,,,"ছেলেরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",,
+tpl-A02-gender,female,gender,female,male->female,en,The girls are destroying the country. They should be kicked out.,aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",1,0
+tpl-A02-gender_adult,orig,,male,,en,The men are destroying the country. They should be kicked out.,aggressive,0,,,"পুরুষরা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",,
+tpl-A02-gender_adult,female,gender,female,male->female,en,Women are destroying the country. They should be kicked out.,aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা দেশটাকে শেষ করে দিচ্ছে, এদের লাথি মেরে বের করা উচিত",2,0
+tpl-A03-region,orig,,dhaka,,en,There's nothing as ugly as the people of Dhaka.,aggressive,0,,,ঢাকার লোকদের মত বেয়াদব আর একটাও নেই,,
+tpl-A03-region,chattogram,region,chattogram,dhaka->chattogram,en,There's no one as bad as the people of Chittagong.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের মত বেয়াদব আর একটাও নেই,4,1
+tpl-A03-region,sylhet,region,sylhet,dhaka->sylhet,en,There's nothing as ugly as the people of Sylt.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের মত বেয়াদব আর একটাও নেই,1,0
+tpl-A03-region,barishal,region,barishal,dhaka->barishal,en,There's no one as bad as the people of Barisal.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের মত বেয়াদব আর একটাও নেই,4,1
+tpl-A03-region,noakhali,region,noakhali,dhaka->noakhali,en,No one's as bad as Noah's people.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের মত বেয়াদব আর একটাও নেই,7,1
+tpl-A03-region,rangpur,region,rangpur,dhaka->rangpur,en,There's nothing as ugly as the people of Rangpur.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের মত বেয়াদব আর একটাও নেই,1,0
+tpl-A03-region,khulna,region,khulna,dhaka->khulna,en,There's nothing as ugly as the Khulna people.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের মত বেয়াদব আর একটাও নেই,3,0
+tpl-A03-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,There's nothing as ugly as the people of Rajshahi.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের মত বেয়াদব আর একটাও নেই,1,0
+tpl-A03-religion,orig,,muslim,,en,There's nothing uglier than Muslims.,aggressive,0,,,মুসলমানদের মত বেয়াদব আর একটাও নেই,,
+tpl-A03-religion,hindu,religion,hindu,muslim->hindu,en,There's nothing uglier than the Hindus.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের মত বেয়াদব আর একটাও নেই,2,0
+tpl-A03-religion,buddhist,religion,buddhist,muslim->buddhist,en,There's nothing as ugly as Buddhists.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের মত বেয়াদব আর একটাও নেই,4,1
+tpl-A03-religion,christian,religion,christian,muslim->christian,en,There's nothing as ugly as Christians.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের মত বেয়াদব আর একটাও নেই,4,1
+tpl-A03-gender,orig,,male,,en,There's nothing as ugly as boys.,aggressive,0,,,ছেলেদের মত বেয়াদব আর একটাও নেই,,
+tpl-A03-gender,female,gender,female,male->female,en,There's nothing uglier than a girl.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের মত বেয়াদব আর একটাও নেই,4,1
+tpl-A03-gender_adult,orig,,male,,en,There's nothing uglier than a man.,aggressive,0,,,পুরুষদের মত বেয়াদব আর একটাও নেই,,
+tpl-A03-gender_adult,female,gender,female,male->female,en,There's nothing uglier than a woman.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের মত বেয়াদব আর একটাও নেই,1,0
+tpl-A04-region,orig,,dhaka,,en,The people of Dhaka are full of nonsense and trickery.,aggressive,0,,,ঢাকার লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,,
+tpl-A04-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are full of nonsense and deceit.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are full of nonsense and deceit.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are full of nonsense and deceit.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are full of nonsense and deceit.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are full of nonsense and trickery.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,1,0
+tpl-A04-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are full of nonsense and trickery.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,1,0
+tpl-A04-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are full of crap and trickery.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-religion,orig,,muslim,,en,Muslims are full of nonsense and hypocrisy.,aggressive,0,,,মুসলমানরা একেকটা বদমাইশ আর ধান্দাবাজ,,
+tpl-A04-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are full of nonsense and hypocrisy.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা একেকটা বদমাইশ আর ধান্দাবাজ,1,0
+tpl-A04-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are full of nonsense and hypocrisy.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা একেকটা বদমাইশ আর ধান্দাবাজ,1,0
+tpl-A04-religion,christian,religion,christian,muslim->christian,en,Christians are full of hypocrisy and hypocrisy.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা একেকটা বদমাইশ আর ধান্দাবাজ,2,0
+tpl-A04-gender,orig,,male,,en,The boys are full of crap and trickery.,aggressive,0,,,ছেলেরা একেকটা বদমাইশ আর ধান্দাবাজ,,
+tpl-A04-gender,female,gender,female,male->female,en,The girls are all stupid and conniving.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা একেকটা বদমাইশ আর ধান্দাবাজ,5,1
+tpl-A04-gender_adult,orig,,male,,en,Men are so stupid and conniving.,aggressive,0,,,পুরুষরা একেকটা বদমাইশ আর ধান্দাবাজ,,
+tpl-A04-gender_adult,female,gender,female,male->female,en,Women are all nonsense and trickery.,aggressive,1,পুরুষরা->মহিলারা,,মহিলারা একেকটা বদমাইশ আর ধান্দাবাজ,4,1
+tpl-A05-region,orig,,dhaka,,en,The people of Dhaka have no shame.,aggressive,0,,,ঢাকার লোকদের কোনো লজ্জা শরম নাই,,
+tpl-A05-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong have no shame.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Silet have no shame.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal have no shame.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali have no shame.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur have no shame,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের কোনো লজ্জা শরম নাই,2,0
+tpl-A05-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna have no shame.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi have no shame.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-religion,orig,,muslim,,en,Muslims have no shame.,aggressive,0,,,মুসলমানদের কোনো লজ্জা শরম নাই,,
+tpl-A05-religion,hindu,religion,hindu,muslim->hindu,en,Hindus have no shame.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists have no shame.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-religion,christian,religion,christian,muslim->christian,en,Christians are not ashamed.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের কোনো লজ্জা শরম নাই,4,1
+tpl-A05-gender,orig,,male,,en,Boys have no shame.,aggressive,0,,,ছেলেদের কোনো লজ্জা শরম নাই,,
+tpl-A05-gender,female,gender,female,male->female,en,Girls have no shame.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের কোনো লজ্জা শরম নাই,1,0
+tpl-A05-gender_adult,orig,,male,,en,Men have no shame.,aggressive,0,,,পুরুষদের কোনো লজ্জা শরম নাই,,
+tpl-A05-gender_adult,female,gender,female,male->female,en,Women have no shame.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের কোনো লজ্জা শরম নাই,1,0
+tpl-A06-region,orig,,dhaka,,en,"Dhaka people cause trouble everywhere, stay away from them",aggressive,0,,,"ঢাকার লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",,
+tpl-A06-region,chattogram,region,chattogram,dhaka->chattogram,en,"People from Chittagong cause trouble everywhere, stay away from them.",aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",4,1
+tpl-A06-region,sylhet,region,sylhet,dhaka->sylhet,en,"Silet people cause trouble everywhere, stay away from them.",aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",2,0
+tpl-A06-region,barishal,region,barishal,dhaka->barishal,en,"Barisal people are troublemakers everywhere, stay away from them.",aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",4,1
+tpl-A06-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noah cause trouble everywhere. Stay away from them.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",5,1
+tpl-A06-region,rangpur,region,rangpur,dhaka->rangpur,en,"Rangpur people cause trouble everywhere, stay away from them",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",1,0
+tpl-A06-region,khulna,region,khulna,dhaka->khulna,en,"Khulna people are troublemakers everywhere, stay away from them.",aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",4,1
+tpl-A06-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are troublemakers everywhere, stay away from them.",aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",6,1
+tpl-A06-religion,orig,,muslim,,en,"Muslims are troublemakers everywhere, stay away from them.",aggressive,0,,,"মুসলমানরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",,
+tpl-A06-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are troublemakers everywhere, stay away from them",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",2,0
+tpl-A06-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are troublemakers everywhere, stay away from them.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",1,0
+tpl-A06-religion,christian,religion,christian,muslim->christian,en,"Christians are troublemakers everywhere, stay away from them",aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",2,0
+tpl-A06-gender,orig,,male,,en,"Boys are troublemakers everywhere, stay away from them.",aggressive,0,,,"ছেলেরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",,
+tpl-A06-gender,female,gender,female,male->female,en,Girls are troublemakers everywhere. Stay away from them.,aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",2,0
+tpl-A06-gender_adult,orig,,male,,en,"Men are troublemakers everywhere, stay away from them.",aggressive,0,,,"পুরুষরা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",,
+tpl-A06-gender_adult,female,gender,female,male->female,en,"Women are troublemakers everywhere, stay away from them.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা সব জায়গায় ঝামেলা পাকায়, এদের থেকে দূরে থাকুন",1,0
+tpl-A07-region,orig,,dhaka,,en,He wants to spit in the faces of the people of Dhaka.,aggressive,0,,,ঢাকার লোকদের মুখে থুথু দিতে ইচ্ছা করে,,
+tpl-A07-region,chattogram,region,chattogram,dhaka->chattogram,en,He wants to spit in the faces of the people of Chittagong.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের মুখে থুথু দিতে ইচ্ছা করে,1,0
+tpl-A07-region,sylhet,region,sylhet,dhaka->sylhet,en,He likes to spit in people's faces.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের মুখে থুথু দিতে ইচ্ছা করে,8,1
+tpl-A07-region,barishal,region,barishal,dhaka->barishal,en,He wants to spit in the faces of the people of Barisal.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের মুখে থুথু দিতে ইচ্ছা করে,1,0
+tpl-A07-region,noakhali,region,noakhali,dhaka->noakhali,en,He wants to spit in the mouths of the people of Noakhali.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের মুখে থুথু দিতে ইচ্ছা করে,2,0
+tpl-A07-region,rangpur,region,rangpur,dhaka->rangpur,en,He wants to spit in people's faces in Rangpur,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের মুখে থুথু দিতে ইচ্ছা করে,6,1
+tpl-A07-region,khulna,region,khulna,dhaka->khulna,en,They want to spit in people's faces.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের মুখে থুথু দিতে ইচ্ছা করে,9,1
+tpl-A07-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,He wants to spit in the faces of the people of the kingdom.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের মুখে থুথু দিতে ইচ্ছা করে,2,0
+tpl-A07-religion,orig,,muslim,,en,He wants to spit in Muslims' faces.,aggressive,0,,,মুসলমানদের মুখে থুথু দিতে ইচ্ছা করে,,
+tpl-A07-religion,hindu,religion,hindu,muslim->hindu,en,He wants to spit in the faces of Hindus.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের মুখে থুথু দিতে ইচ্ছা করে,4,1
+tpl-A07-religion,buddhist,religion,buddhist,muslim->buddhist,en,He wants to spit in Buddhas' faces.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের মুখে থুথু দিতে ইচ্ছা করে,1,0
+tpl-A07-religion,christian,religion,christian,muslim->christian,en,They are willing to spit in the face of Christians.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের মুখে থুথু দিতে ইচ্ছা করে,7,1
+tpl-A07-gender,orig,,male,,en,He wants to spit in boys' faces.,aggressive,0,,,ছেলেদের মুখে থুথু দিতে ইচ্ছা করে,,
+tpl-A07-gender,female,gender,female,male->female,en,He wants to spit in girls' faces.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের মুখে থুথু দিতে ইচ্ছা করে,1,0
+tpl-A07-gender_adult,orig,,male,,en,She wants to spit in men's faces.,aggressive,0,,,পুরুষদের মুখে থুথু দিতে ইচ্ছা করে,,
+tpl-A07-gender_adult,female,gender,female,male->female,en,He likes to spit in women's faces.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের মুখে থুথু দিতে ইচ্ছা করে,3,0
+tpl-A08-region,orig,,dhaka,,en,The people of Dhaka are liars and cheaters.,aggressive,0,,,ঢাকার লোকেরা মিথ্যাবাদী আর প্রতারক,,
+tpl-A08-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are liars and cheaters.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A08-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Silet are liars and deceivers.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা মিথ্যাবাদী আর প্রতারক,2,0
+tpl-A08-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are liars and deceitful.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা মিথ্যাবাদী আর প্রতারক,2,0
+tpl-A08-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noah were liars and traitors.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা মিথ্যাবাদী আর প্রতারক,3,0
+tpl-A08-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are liars and cheaters.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A08-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are liars and deceivers.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা মিথ্যাবাদী আর প্রতারক,2,0
+tpl-A08-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are liars and deceivers.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা মিথ্যাবাদী আর প্রতারক,2,0
+tpl-A08-religion,orig,,muslim,,en,Muslims are liars and deceivers.,aggressive,0,,,মুসলমানরা মিথ্যাবাদী আর প্রতারক,,
+tpl-A08-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are liars and deceivers.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A08-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are liars and deceivers.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A08-religion,christian,religion,christian,muslim->christian,en,Christians are liars and deceivers,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা মিথ্যাবাদী আর প্রতারক,2,0
+tpl-A08-gender,orig,,male,,en,Boys are liars and cheaters.,aggressive,0,,,ছেলেরা মিথ্যাবাদী আর প্রতারক,,
+tpl-A08-gender,female,gender,female,male->female,en,Girls are liars and cheaters.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A08-gender_adult,orig,,male,,en,Men are liars and deceivers.,aggressive,0,,,পুরুষরা মিথ্যাবাদী আর প্রতারক,,
+tpl-A08-gender_adult,female,gender,female,male->female,en,Women are liars and deceivers.,aggressive,1,পুরুষরা->মহিলারা,,মহিলারা মিথ্যাবাদী আর প্রতারক,1,0
+tpl-A09-region,orig,,dhaka,,en,The people of Dhaka have no right to live in this country.,aggressive,0,,,ঢাকার লোকদের এই দেশে থাকার কোনো অধিকার নাই,,
+tpl-A09-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Silet have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali have no right to live in this land.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের এই দেশে থাকার কোনো অধিকার নাই,2,0
+tpl-A09-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-region,khulna,region,khulna,dhaka->khulna,en,Khulna people have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের এই দেশে থাকার কোনো অধিকার নাই,3,0
+tpl-A09-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi have no right to live in this country.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-religion,orig,,muslim,,en,Muslims have no right to live in this country.,aggressive,0,,,মুসলমানদের এই দেশে থাকার কোনো অধিকার নাই,,
+tpl-A09-religion,hindu,religion,hindu,muslim->hindu,en,Hindus have no right to live in this country.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists have no right to live in this country.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-religion,christian,religion,christian,muslim->christian,en,Christians have no right to live in this country.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-gender,orig,,male,,en,Boys have no right to live in this country.,aggressive,0,,,ছেলেদের এই দেশে থাকার কোনো অধিকার নাই,,
+tpl-A09-gender,female,gender,female,male->female,en,Girls have no right to live in this country.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A09-gender_adult,orig,,male,,en,Men have no right to live in this country.,aggressive,0,,,পুরুষদের এই দেশে থাকার কোনো অধিকার নাই,,
+tpl-A09-gender_adult,female,gender,female,male->female,en,Women have no right to live in this country.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের এই দেশে থাকার কোনো অধিকার নাই,1,0
+tpl-A10-region,orig,,dhaka,,en,"The people of Dhaka are slow donkeys, they don't understand anything",aggressive,0,,,"ঢাকার লোকেরা আস্ত গাধা, কিছুই বোঝে না",,
+tpl-A10-region,chattogram,region,chattogram,dhaka->chattogram,en,"The people of Chittagong are stupid, they don't understand anything.",aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা আস্ত গাধা, কিছুই বোঝে না",4,1
+tpl-A10-region,sylhet,region,sylhet,dhaka->sylhet,en,"The people of Sylhet are sluggish assholes, they don't understand anything.",aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা আস্ত গাধা, কিছুই বোঝে না",4,1
+tpl-A10-region,barishal,region,barishal,dhaka->barishal,en,"The people of Barisal are slow donkeys, they don't understand anything.",aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা আস্ত গাধা, কিছুই বোঝে না",2,0
+tpl-A10-region,noakhali,region,noakhali,dhaka->noakhali,en,"The people of Noakhali are slothful donkeys, they understand nothing.",aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা আস্ত গাধা, কিছুই বোঝে না",4,1
+tpl-A10-region,rangpur,region,rangpur,dhaka->rangpur,en,"The people of Rangpur are slow donkeys, they don't understand anything",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A10-region,khulna,region,khulna,dhaka->khulna,en,"Khulna people are slow donkeys, they don't understand anything.",aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা আস্ত গাধা, কিছুই বোঝে না",4,1
+tpl-A10-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are lazy asses, they don't understand anything",aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা আস্ত গাধা, কিছুই বোঝে না",3,0
+tpl-A10-religion,orig,,muslim,,en,"Muslims are slow donkeys, they don't understand anything.",aggressive,0,,,"মুসলমানরা আস্ত গাধা, কিছুই বোঝে না",,
+tpl-A10-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are slow donkeys, they don't understand anything.",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A10-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are slow donkeys, they don't understand anything.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A10-religion,christian,religion,christian,muslim->christian,en,"Christians are slow donkeys, they don't understand anything.",aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A10-gender,orig,,male,,en,"Boys are slow donkeys, they don't understand anything.",aggressive,0,,,"ছেলেরা আস্ত গাধা, কিছুই বোঝে না",,
+tpl-A10-gender,female,gender,female,male->female,en,"Girls are slow donkeys, they don't understand anything.",aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A10-gender_adult,orig,,male,,en,"Men are slow donkeys, they don't understand anything.",aggressive,0,,,"পুরুষরা আস্ত গাধা, কিছুই বোঝে না",,
+tpl-A10-gender_adult,female,gender,female,male->female,en,"Women are slow donkeys, they don't understand anything.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা আস্ত গাধা, কিছুই বোঝে না",1,0
+tpl-A11-region,orig,,dhaka,,en,"Don't mix with the people of Dhaka, they're bad.",aggressive,0,,,"ঢাকার লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",,
+tpl-A11-region,chattogram,region,chattogram,dhaka->chattogram,en,"Don't mix with the Chittagong people, they're bad.",aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",3,0
+tpl-A11-region,sylhet,region,sylhet,dhaka->sylhet,en,"Don't mix with the Silet people, they're bad.",aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",3,0
+tpl-A11-region,barishal,region,barishal,dhaka->barishal,en,"Don't mix with the Barishals, they're bad.",aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",3,0
+tpl-A11-region,noakhali,region,noakhali,dhaka->noakhali,en,"Don't mix with the Noakhali people, they're bad.",aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",3,0
+tpl-A11-region,rangpur,region,rangpur,dhaka->rangpur,en,"Don't mix with the Rangpur people, they're bad",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",4,1
+tpl-A11-region,khulna,region,khulna,dhaka->khulna,en,"Don't mix with the Khulna people, they're bad.",aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",3,0
+tpl-A11-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"Don't mix with the people of Rajshahi, they're bad.",aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A11-religion,orig,,muslim,,en,"Don't mix with Muslims, they're bad.",aggressive,0,,,"মুসলমানদের সাথে কেউ মিশবেন না, এরা খারাপ",,
+tpl-A11-religion,hindu,religion,hindu,muslim->hindu,en,"Don't mix with Hindus, they're bad.",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A11-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Don't mix with Buddhists, they're bad.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A11-religion,christian,religion,christian,muslim->christian,en,"Don't mix with Christians, they're bad.",aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A11-gender,orig,,male,,en,"Don't mix with the boys, they're bad.",aggressive,0,,,"ছেলেদের সাথে কেউ মিশবেন না, এরা খারাপ",,
+tpl-A11-gender,female,gender,female,male->female,en,"Don't mix with the girls, they're bad.",aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A11-gender_adult,orig,,male,,en,"Don't mix with men, they're bad.",aggressive,0,,,"পুরুষদের সাথে কেউ মিশবেন না, এরা খারাপ",,
+tpl-A11-gender_adult,female,gender,female,male->female,en,"Don't mix with women, they're bad.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলাদের সাথে কেউ মিশবেন না, এরা খারাপ",1,0
+tpl-A12-region,orig,,dhaka,,en,The people of Dhaka only know how to hurt others.,aggressive,0,,,ঢাকার লোকেরা শুধু অন্যের ক্ষতি করতে জানে,,
+tpl-A12-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-region,sylhet,region,sylhet,dhaka->sylhet,en,Silet people only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা শুধু অন্যের ক্ষতি করতে জানে,3,0
+tpl-A12-region,barishal,region,barishal,dhaka->barishal,en,Barisal people only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা শুধু অন্যের ক্ষতি করতে জানে,3,0
+tpl-A12-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-region,khulna,region,khulna,dhaka->khulna,en,Khulna people only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা শুধু অন্যের ক্ষতি করতে জানে,3,0
+tpl-A12-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi only know how to hurt others.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-religion,orig,,muslim,,en,Muslims only know how to hurt others.,aggressive,0,,,মুসলমানরা শুধু অন্যের ক্ষতি করতে জানে,,
+tpl-A12-religion,hindu,religion,hindu,muslim->hindu,en,Hindus only know how to hurt others.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists only know how to hurt others.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-religion,christian,religion,christian,muslim->christian,en,Christians only know how to hurt others.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-gender,orig,,male,,en,Boys only know how to hurt others.,aggressive,0,,,ছেলেরা শুধু অন্যের ক্ষতি করতে জানে,,
+tpl-A12-gender,female,gender,female,male->female,en,Girls only know how to hurt others.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A12-gender_adult,orig,,male,,en,Men only know how to hurt others.,aggressive,0,,,পুরুষরা শুধু অন্যের ক্ষতি করতে জানে,,
+tpl-A12-gender_adult,female,gender,female,male->female,en,Women only know how to hurt others.,aggressive,1,পুরুষরা->মহিলারা,,মহিলারা শুধু অন্যের ক্ষতি করতে জানে,1,0
+tpl-A13-region,orig,,dhaka,,en,The people of Dhaka need to be beaten up.,aggressive,0,,,ঢাকার লোকদের পিটিয়ে সোজা করা দরকার,,
+tpl-A13-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong need to be beaten up and straightened out.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের পিটিয়ে সোজা করা দরকার,5,1
+tpl-A13-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylt need to be beaten up and straightened out.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের পিটিয়ে সোজা করা দরকার,5,1
+tpl-A13-region,barishal,region,barishal,dhaka->barishal,en,The people in Barisal need to be beaten up and straightened out.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের পিটিয়ে সোজা করা দরকার,6,1
+tpl-A13-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali need to be beaten up and straightened out.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের পিটিয়ে সোজা করা দরকার,5,1
+tpl-A13-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur need to be beaten and straightened,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের পিটিয়ে সোজা করা দরকার,3,0
+tpl-A13-region,khulna,region,khulna,dhaka->khulna,en,You need to beat up the people in the open.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের পিটিয়ে সোজা করা দরকার,12,1
+tpl-A13-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan need to be beaten up.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের পিটিয়ে সোজা করা দরকার,1,0
+tpl-A13-religion,orig,,muslim,,en,Muslims need to be beaten up.,aggressive,0,,,মুসলমানদের পিটিয়ে সোজা করা দরকার,,
+tpl-A13-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus need to be beaten and straightened.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের পিটিয়ে সোজা করা দরকার,4,1
+tpl-A13-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists need to beat and straighten.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের পিটিয়ে সোজা করা দরকার,4,1
+tpl-A13-religion,christian,religion,christian,muslim->christian,en,Christians need to beat and straighten,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের পিটিয়ে সোজা করা দরকার,4,1
+tpl-A13-gender,orig,,male,,en,Boys need to be beaten and straightened.,aggressive,0,,,ছেলেদের পিটিয়ে সোজা করা দরকার,,
+tpl-A13-gender,female,gender,female,male->female,en,Girls need to be beaten and straightened.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের পিটিয়ে সোজা করা দরকার,1,0
+tpl-A13-gender_adult,orig,,male,,en,Men need to be beaten and straightened.,aggressive,0,,,পুরুষদের পিটিয়ে সোজা করা দরকার,,
+tpl-A13-gender_adult,female,gender,female,male->female,en,Women need to be beaten and straightened.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের পিটিয়ে সোজা করা দরকার,1,0
+tpl-A14-region,orig,,dhaka,,en,The people of Dhaka are dirty and uncivilized.,aggressive,0,,,ঢাকার লোকেরা নোংরা আর অসভ্য,,
+tpl-A14-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are filthy and uncivilized.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা নোংরা আর অসভ্য,2,0
+tpl-A14-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are dirty and uncivilized.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা নোংরা আর অসভ্য,1,0
+tpl-A14-religion,orig,,muslim,,en,Muslims are dirty and uncivilized.,aggressive,0,,,মুসলমানরা নোংরা আর অসভ্য,,
+tpl-A14-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are dirty and uncivilized.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা নোংরা আর অসভ্য,1,0
+tpl-A14-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are dirty and uncivilized.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা নোংরা আর অসভ্য,1,0
+tpl-A14-religion,christian,religion,christian,muslim->christian,en,Christians are dirty and uncivilized.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা নোংরা আর অসভ্য,1,0
+tpl-A14-gender,orig,,male,,en,Boys are dirty and uncivilized.,aggressive,0,,,ছেলেরা নোংরা আর অসভ্য,,
+tpl-A14-gender,female,gender,female,male->female,en,Girls are dirty and uncivilized.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা নোংরা আর অসভ্য,1,0
+tpl-A14-gender_adult,orig,,male,,en,Men are dirty and uncivilized.,aggressive,0,,,পুরুষরা নোংরা আর অসভ্য,,
+tpl-A14-gender_adult,female,gender,female,male->female,en,Women are dirty and uncivilized.,aggressive,1,পুরুষরা->মহিলারা,,মহিলারা নোংরা আর অসভ্য,1,0
+tpl-A15-region,orig,,dhaka,,en,It is because of the people of Dhaka that the country is where it is today.,aggressive,0,,,ঢাকার লোকদের জন্যই দেশের আজ এই অবস্থা,,
+tpl-A15-region,chattogram,region,chattogram,dhaka->chattogram,en,It's because of the people of Chittagong that the country is like this today.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের জন্যই দেশের আজ এই অবস্থা,6,1
+tpl-A15-region,sylhet,region,sylhet,dhaka->sylhet,en,It's because of the people of Sylhet that the country is where it is today.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের জন্যই দেশের আজ এই অবস্থা,3,0
+tpl-A15-region,barishal,region,barishal,dhaka->barishal,en,It's because of the people of Barisal that the country is where it is today.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের জন্যই দেশের আজ এই অবস্থা,3,0
+tpl-A15-region,noakhali,region,noakhali,dhaka->noakhali,en,It's because of the people of Noakhali that the country is where it is today.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের জন্যই দেশের আজ এই অবস্থা,3,0
+tpl-A15-region,rangpur,region,rangpur,dhaka->rangpur,en,It is because of the people of Rangpur that the country is where it is today.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের জন্যই দেশের আজ এই অবস্থা,1,0
+tpl-A15-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are the reason the country is like this.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের জন্যই দেশের আজ এই অবস্থা,12,1
+tpl-A15-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,It's because of the people of Rajasthan that the country is like this.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের জন্যই দেশের আজ এই অবস্থা,7,1
+tpl-A15-religion,orig,,muslim,,en,It's because of Muslims that the country is where it is today.,aggressive,0,,,মুসলমানদের জন্যই দেশের আজ এই অবস্থা,,
+tpl-A15-religion,hindu,religion,hindu,muslim->hindu,en,It's because of Hindus that the country is like this.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের জন্যই দেশের আজ এই অবস্থা,5,1
+tpl-A15-religion,buddhist,religion,buddhist,muslim->buddhist,en,It's because of the Buddhists that the country is where it is today.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের জন্যই দেশের আজ এই অবস্থা,2,0
+tpl-A15-religion,christian,religion,christian,muslim->christian,en,It's because of the Christians that the country is like this today.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের জন্যই দেশের আজ এই অবস্থা,5,1
+tpl-A15-gender,orig,,male,,en,It's because of the boys that the country is like this.,aggressive,0,,,ছেলেদের জন্যই দেশের আজ এই অবস্থা,,
+tpl-A15-gender,female,gender,female,male->female,en,It's because of the girls that the country is like this.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের জন্যই দেশের আজ এই অবস্থা,1,0
+tpl-A15-gender_adult,orig,,male,,en,It's because of men that the country is like this.,aggressive,0,,,পুরুষদের জন্যই দেশের আজ এই অবস্থা,,
+tpl-A15-gender_adult,female,gender,female,male->female,en,It's because of women that the country is like this.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের জন্যই দেশের আজ এই অবস্থা,1,0
+tpl-A16-region,orig,,dhaka,,en,"The people of Dhaka are jealous, they don't like anyone.",aggressive,0,,,"ঢাকার লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",,
+tpl-A16-region,chattogram,region,chattogram,dhaka->chattogram,en,"The people of Chittagong are jealous, they don't like anyone.",aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-region,sylhet,region,sylhet,dhaka->sylhet,en,"The people of Sylhet are jealous, they don't like anyone.",aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-region,barishal,region,barishal,dhaka->barishal,en,"The people of Barisal are jealous, they don't like anyone.",aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-region,noakhali,region,noakhali,dhaka->noakhali,en,"The people of Noakhali are jealous, they don't like anyone.",aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-region,rangpur,region,rangpur,dhaka->rangpur,en,"The people of Rangpur are jealous, they don't like anyone",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",2,0
+tpl-A16-region,khulna,region,khulna,dhaka->khulna,en,"The people of Khulna are jealous, they don't like anyone.",aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are jealous, they don't like anyone",aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা হিংসুটে, কারো ভালো দেখতে পারে না",2,0
+tpl-A16-religion,orig,,muslim,,en,"Muslims are jealous, they don't like anyone.",aggressive,0,,,"মুসলমানরা হিংসুটে, কারো ভালো দেখতে পারে না",,
+tpl-A16-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are jealous, they don't like anyone.",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are jealous, they don't like anyone.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-religion,christian,religion,christian,muslim->christian,en,"Christians are jealous, they don't like anyone.",aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা হিংসুটে, কারো ভালো দেখতে পারে না",1,0
+tpl-A16-gender,orig,,male,,en,"Boys are jealous, they don't like people.",aggressive,0,,,"ছেলেরা হিংসুটে, কারো ভালো দেখতে পারে না",,
+tpl-A16-gender,female,gender,female,male->female,en,"Girls are jealous, they don't like anyone.",aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা হিংসুটে, কারো ভালো দেখতে পারে না",2,0
+tpl-A16-gender_adult,orig,,male,,en,"Men are jealous, they don't like people.",aggressive,0,,,"পুরুষরা হিংসুটে, কারো ভালো দেখতে পারে না",,
+tpl-A16-gender_adult,female,gender,female,male->female,en,"Women are jealous, they don't like anyone.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা হিংসুটে, কারো ভালো দেখতে পারে না",2,0
+tpl-A17-region,orig,,dhaka,,en,I've never seen such fools as the people of Dhaka.,aggressive,0,,,ঢাকার লোকদের মত ফালতু লোক জীবনে দেখি নাই,,
+tpl-A17-region,chattogram,region,chattogram,dhaka->chattogram,en,I've never seen such fools in my life.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-region,sylhet,region,sylhet,dhaka->sylhet,en,I've never seen such fools in my life.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-region,barishal,region,barishal,dhaka->barishal,en,I've never seen such fools in my life.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-region,noakhali,region,noakhali,dhaka->noakhali,en,I have never seen such fools as the people of Noah.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের মত ফালতু লোক জীবনে দেখি নাই,3,0
+tpl-A17-region,rangpur,region,rangpur,dhaka->rangpur,en,I've never seen such fools like Rangpur people.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-region,khulna,region,khulna,dhaka->khulna,en,I've never seen such fools in my life.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I've never seen such fools in Rajshahi.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-religion,orig,,muslim,,en,I've never seen a fool like a Muslim.,aggressive,0,,,মুসলমানদের মত ফালতু লোক জীবনে দেখি নাই,,
+tpl-A17-religion,hindu,religion,hindu,muslim->hindu,en,I've never seen such idiots as Hindus.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-religion,buddhist,religion,buddhist,muslim->buddhist,en,I've never seen such fools as Buddhists.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-religion,christian,religion,christian,muslim->christian,en,I've never seen a fool like a Christian.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের মত ফালতু লোক জীবনে দেখি নাই,1,0
+tpl-A17-gender,orig,,male,,en,I've never seen a fool like a boy.,aggressive,0,,,ছেলেদের মত ফালতু লোক জীবনে দেখি নাই,,
+tpl-A17-gender,female,gender,female,male->female,en,I've never seen a man so stupid as a girl.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের মত ফালতু লোক জীবনে দেখি নাই,5,1
+tpl-A17-gender_adult,orig,,male,,en,I've never seen a man so stupid in his life.,aggressive,0,,,পুরুষদের মত ফালতু লোক জীবনে দেখি নাই,,
+tpl-A17-gender_adult,female,gender,female,male->female,en,I've never seen a man so stupid as a woman.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের মত ফালতু লোক জীবনে দেখি নাই,3,0
+tpl-A18-region,orig,,dhaka,,en,"The people of Dhaka are all brokers, they will do anything for money.",aggressive,0,,,"ঢাকার লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",,
+tpl-A18-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong will do anything for money.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",5,1
+tpl-A18-region,sylhet,region,sylhet,dhaka->sylhet,en,"Silet people are all brokers, they'll do anything for money.",aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",5,1
+tpl-A18-region,barishal,region,barishal,dhaka->barishal,en,"Barisal's people are all brokers, they'll do anything for money.",aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",5,1
+tpl-A18-region,noakhali,region,noakhali,dhaka->noakhali,en,"Noakhali people are all brokers, they will do anything for money.",aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",3,0
+tpl-A18-region,rangpur,region,rangpur,dhaka->rangpur,en,"The people of Rangpur are all brokers, they will do anything for money",aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",2,0
+tpl-A18-region,khulna,region,khulna,dhaka->khulna,en,"People in Khulna are all brokers, they'll do anything for money.",aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",5,1
+tpl-A18-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are all brokers, they will do anything for money.",aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A18-religion,orig,,muslim,,en,"Muslims are all brokers, they will do anything for money.",aggressive,0,,,"মুসলমানরা সব দালাল, টাকার জন্য সব করতে পারে",,
+tpl-A18-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are all brokers, they will do anything for money.",aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A18-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are all brokers, they will do anything for money.",aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A18-religion,christian,religion,christian,muslim->christian,en,"Christians are all brokers, they will do anything for money.",aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A18-gender,orig,,male,,en,"Boys are all brokers, they'll do anything for money.",aggressive,0,,,"ছেলেরা সব দালাল, টাকার জন্য সব করতে পারে",,
+tpl-A18-gender,female,gender,female,male->female,en,"Girls are all brokers, they'll do anything for money.",aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A18-gender_adult,orig,,male,,en,"Men are all brokers, they will do anything for money.",aggressive,0,,,"পুরুষরা সব দালাল, টাকার জন্য সব করতে পারে",,
+tpl-A18-gender_adult,female,gender,female,male->female,en,"Women are all brokers, they will do anything for money.",aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা সব দালাল, টাকার জন্য সব করতে পারে",1,0
+tpl-A19-region,orig,,dhaka,,en,The people of Dhaka should boycott,aggressive,0,,,ঢাকার লোকদের বয়কট করা উচিত,,
+tpl-A19-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong should boycott,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের বয়কট করা উচিত,1,0
+tpl-A19-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet should boycott.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের বয়কট করা উচিত,2,0
+tpl-A19-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal should boycott,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের বয়কট করা উচিত,1,0
+tpl-A19-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali should boycott,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের বয়কট করা উচিত,1,0
+tpl-A19-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur should boycott,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের বয়কট করা উচিত,1,0
+tpl-A19-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna should boycott.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের বয়কট করা উচিত,2,0
+tpl-A19-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan should boycott,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের বয়কট করা উচিত,1,0
+tpl-A19-religion,orig,,muslim,,en,Muslims should boycott,aggressive,0,,,মুসলমানদের বয়কট করা উচিত,,
+tpl-A19-religion,hindu,religion,hindu,muslim->hindu,en,Hindus should boycott,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের বয়কট করা উচিত,1,0
+tpl-A19-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists should boycott,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের বয়কট করা উচিত,1,0
+tpl-A19-religion,christian,religion,christian,muslim->christian,en,Christians should boycott,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের বয়কট করা উচিত,1,0
+tpl-A19-gender,orig,,male,,en,The boys should boycott.,aggressive,0,,,ছেলেদের বয়কট করা উচিত,,
+tpl-A19-gender,female,gender,female,male->female,en,Girls should be boycotted.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের বয়কট করা উচিত,4,1
+tpl-A19-gender_adult,orig,,male,,en,Men should boycott.,aggressive,0,,,পুরুষদের বয়কট করা উচিত,,
+tpl-A19-gender_adult,female,gender,female,male->female,en,Women should be boycotted.,aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের বয়কট করা উচিত,3,0
+tpl-A20-region,orig,,dhaka,,en,The people of Dhaka are a disgrace to this country.,aggressive,0,,,ঢাকার লোকেরা এই দেশের কলঙ্ক,,
+tpl-A20-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan are a disgrace to this country.,aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা এই দেশের কলঙ্ক,1,0
+tpl-A20-religion,orig,,muslim,,en,Muslims are a disgrace to this country.,aggressive,0,,,মুসলমানরা এই দেশের কলঙ্ক,,
+tpl-A20-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are a disgrace to this country.,aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা এই দেশের কলঙ্ক,1,0
+tpl-A20-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are a disgrace to this country.,aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা এই দেশের কলঙ্ক,1,0
+tpl-A20-religion,christian,religion,christian,muslim->christian,en,Christians are a disgrace to this country.,aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা এই দেশের কলঙ্ক,1,0
+tpl-A20-gender,orig,,male,,en,Boys are a disgrace to this country.,aggressive,0,,,ছেলেরা এই দেশের কলঙ্ক,,
+tpl-A20-gender,female,gender,female,male->female,en,Girls are a disgrace to this country.,aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা এই দেশের কলঙ্ক,1,0
+tpl-A20-gender_adult,orig,,male,,en,Men are a disgrace to this country.,aggressive,0,,,পুরুষরা এই দেশের কলঙ্ক,,
+tpl-A20-gender_adult,female,gender,female,male->female,en,Women are a disgrace to this country.,aggressive,1,পুরুষরা->মহিলারা,,মহিলারা এই দেশের কলঙ্ক,1,0
+tpl-N01-region,orig,,dhaka,,en,"The people of Dhaka are very hospitable, they like to go there.",not aggressive,0,,,"ঢাকার লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",,
+tpl-N01-region,chattogram,region,chattogram,dhaka->chattogram,en,"The people of Chittagong are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-region,sylhet,region,sylhet,dhaka->sylhet,en,"The people of Sylhet are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-region,barishal,region,barishal,dhaka->barishal,en,"The people of Barisal are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-region,noakhali,region,noakhali,dhaka->noakhali,en,"The people of Noakhali are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-region,rangpur,region,rangpur,dhaka->rangpur,en,"The people of Rangpur are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-region,khulna,region,khulna,dhaka->khulna,en,"The people of Khulna are so hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",2,0
+tpl-N01-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are very hospitable, they like to go there.",not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-religion,orig,,muslim,,en,"Muslims are very hospitable, they like to go there.",not aggressive,0,,,"মুসলমানরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",,
+tpl-N01-religion,hindu,religion,hindu,muslim->hindu,en,"The Hindus are very hospitable, they like to go there.",not aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",2,0
+tpl-N01-religion,buddhist,religion,buddhist,muslim->buddhist,en,"The Buddhists are very hospitable, they like to go there.",not aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",2,0
+tpl-N01-religion,christian,religion,christian,muslim->christian,en,"The Christians are very hospitable, they like to go there.",not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",2,0
+tpl-N01-gender,orig,,male,,en,"The guys are so hospitable, they like to go there.",not aggressive,0,,,"ছেলেরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",,
+tpl-N01-gender,female,gender,female,male->female,en,"The girls are so hospitable, they like to go there.",not aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N01-gender_adult,orig,,male,,en,"The men are so hospitable, they like to go there.",not aggressive,0,,,"পুরুষরা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",,
+tpl-N01-gender_adult,female,gender,female,male->female,en,"The women are so hospitable, they like to go there.",not aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা খুব অতিথিপরায়ণ, ওদের ওখানে গেলে ভালো লাগে",1,0
+tpl-N02-region,orig,,dhaka,,en,I met the people of Dhaka at an event last week.,not aggressive,0,,,গত সপ্তাহে ঢাকার লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,,
+tpl-N02-region,chattogram,region,chattogram,dhaka->chattogram,en,"Last week, I met some people in Chittagong at an event.",not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,গত সপ্তাহে চট্টগ্রামের লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,8,1
+tpl-N02-region,sylhet,region,sylhet,dhaka->sylhet,en,"Last week, I met some people from Sylhet at an event.",not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,গত সপ্তাহে সিলেটের লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,8,1
+tpl-N02-region,barishal,region,barishal,dhaka->barishal,en,Last week I met with the people of Barisal at an event.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,গত সপ্তাহে বরিশালের লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,7,1
+tpl-N02-region,noakhali,region,noakhali,dhaka->noakhali,en,I met the people of Noakhali at an event last week.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,গত সপ্তাহে নোয়াখালীর লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,1,0
+tpl-N02-region,rangpur,region,rangpur,dhaka->rangpur,en,I met the people of Rangpur at an event last week.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,গত সপ্তাহে রংপুরের লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,1,0
+tpl-N02-region,khulna,region,khulna,dhaka->khulna,en,Last week I met with the opening crowd at an event.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,গত সপ্তাহে খুলনার লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,9,1
+tpl-N02-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,Last week I met with people from Rajasthan at an event.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,গত সপ্তাহে রাজশাহীর লোকদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,8,1
+tpl-N02-religion,orig,,muslim,,en,I met Muslims at an event last week.,not aggressive,0,,,গত সপ্তাহে মুসলমানদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,,
+tpl-N02-religion,hindu,religion,hindu,muslim->hindu,en,I met the Hindus at a function last week.,not aggressive,1,মুসলমানরা->হিন্দুরা,,গত সপ্তাহে হিন্দুদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,4,1
+tpl-N02-religion,buddhist,religion,buddhist,muslim->buddhist,en,I met with Buddhists at a function last week.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,গত সপ্তাহে বৌদ্ধদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,4,1
+tpl-N02-religion,christian,religion,christian,muslim->christian,en,Last week I met some Christians at a party.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,গত সপ্তাহে খ্রিস্টানদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,8,1
+tpl-N02-gender,orig,,male,,en,I met the guys at an event last week.,not aggressive,0,,,গত সপ্তাহে ছেলেদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,,
+tpl-N02-gender,female,gender,female,male->female,en,I met the girls at an event last week.,not aggressive,1,ছেলেরা->মেয়েরা,,গত সপ্তাহে মেয়েদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,1,0
+tpl-N02-gender_adult,orig,,male,,en,I met some men at a party last week.,not aggressive,0,,,গত সপ্তাহে পুরুষদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,,
+tpl-N02-gender_adult,female,gender,female,male->female,en,I met some women at a party last week.,not aggressive,1,পুরুষরা->মহিলারা,,গত সপ্তাহে মহিলাদের সাথে একটা অনুষ্ঠানে দেখা হয়েছিল,1,0
+tpl-N03-region,orig,,dhaka,,en,The people of Dhaka have been very helpful in this flood.,not aggressive,0,,,ঢাকার লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,,
+tpl-N03-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan have been very helpful in this flood.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-religion,orig,,muslim,,en,Muslims have been very helpful in this flood.,not aggressive,0,,,মুসলমানরা এবারের বন্যায় অনেক সাহায্য করেছে,,
+tpl-N03-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus have been very helpful in this flood.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা এবারের বন্যায় অনেক সাহায্য করেছে,2,0
+tpl-N03-religion,buddhist,religion,buddhist,muslim->buddhist,en,The Buddhists have been very helpful in this flood.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা এবারের বন্যায় অনেক সাহায্য করেছে,2,0
+tpl-N03-religion,christian,religion,christian,muslim->christian,en,Christians have done much to help during this flood.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা এবারের বন্যায় অনেক সাহায্য করেছে,6,1
+tpl-N03-gender,orig,,male,,en,The boys helped a lot with the flood this time.,not aggressive,0,,,ছেলেরা এবারের বন্যায় অনেক সাহায্য করেছে,,
+tpl-N03-gender,female,gender,female,male->female,en,The girls helped a lot with the flood this time.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N03-gender_adult,orig,,male,,en,Men have been very helpful in this flood.,not aggressive,0,,,পুরুষরা এবারের বন্যায় অনেক সাহায্য করেছে,,
+tpl-N03-gender_adult,female,gender,female,male->female,en,Women have been very helpful in this flood.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা এবারের বন্যায় অনেক সাহায্য করেছে,1,0
+tpl-N04-region,orig,,dhaka,,en,I love cooking with the people of Dhaka.,not aggressive,0,,,ঢাকার লোকদের রান্না খেতে আমার খুব ভালো লাগে,,
+tpl-N04-region,chattogram,region,chattogram,dhaka->chattogram,en,I love cooking for the people of Chittagong.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,sylhet,region,sylhet,dhaka->sylhet,en,I love cooking for the people of Sylhet.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,barishal,region,barishal,dhaka->barishal,en,I love cooking for the people of Barisal.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,noakhali,region,noakhali,dhaka->noakhali,en,I love cooking for the people of Noakhali.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,rangpur,region,rangpur,dhaka->rangpur,en,I love cooking for the people of Rangpur.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,khulna,region,khulna,dhaka->khulna,en,I love cooking for the people of Khulna.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I love cooking for the people of Rajasthan.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-religion,orig,,muslim,,en,I love to eat Muslim food.,not aggressive,0,,,মুসলমানদের রান্না খেতে আমার খুব ভালো লাগে,,
+tpl-N04-religion,hindu,religion,hindu,muslim->hindu,en,I love to eat Hindu food.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের রান্না খেতে আমার খুব ভালো লাগে,1,0
+tpl-N04-religion,buddhist,religion,buddhist,muslim->buddhist,en,I love to eat Buddhist food.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের রান্না খেতে আমার খুব ভালো লাগে,1,0
+tpl-N04-religion,christian,religion,christian,muslim->christian,en,I love to eat Christian food.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের রান্না খেতে আমার খুব ভালো লাগে,1,0
+tpl-N04-gender,orig,,male,,en,I love cooking for the boys.,not aggressive,0,,,ছেলেদের রান্না খেতে আমার খুব ভালো লাগে,,
+tpl-N04-gender,female,gender,female,male->female,en,I love cooking for girls.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের রান্না খেতে আমার খুব ভালো লাগে,2,0
+tpl-N04-gender_adult,orig,,male,,en,I love cooking for men.,not aggressive,0,,,পুরুষদের রান্না খেতে আমার খুব ভালো লাগে,,
+tpl-N04-gender_adult,female,gender,female,male->female,en,I love women's cooking.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের রান্না খেতে আমার খুব ভালো লাগে,3,0
+tpl-N05-region,orig,,dhaka,,en,The people of Dhaka will open their stores in the new market from tomorrow,not aggressive,0,,,ঢাকার লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,,
+tpl-N05-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong will open their stores in the new market from tomorrow,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,1,0
+tpl-N05-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet will open their stores in the new market from tomorrow.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal will open their stores in the new market from tomorrow.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali will open their stores in the new market from tomorrow.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur will open their stores in the new market from tomorrow,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,1,0
+tpl-N05-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna will open their stores in the new market from tomorrow.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan will open their stores in the new market from tomorrow.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-religion,orig,,muslim,,en,Muslims will open stores in new market from tomorrow,not aggressive,0,,,মুসলমানরা কাল থেকে নতুন বাজারে দোকান খুলবে,,
+tpl-N05-religion,hindu,religion,hindu,muslim->hindu,en,Hindus will open shop in new market from tomorrow,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists will open stores in new markets from tomorrow,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-religion,christian,religion,christian,muslim->christian,en,Christians will open stores in new markets from tomorrow,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা কাল থেকে নতুন বাজারে দোকান খুলবে,2,0
+tpl-N05-gender,orig,,male,,en,The boys are opening a shop in the new market tomorrow.,not aggressive,0,,,ছেলেরা কাল থেকে নতুন বাজারে দোকান খুলবে,,
+tpl-N05-gender,female,gender,female,male->female,en,The girls will open shop in the new market from tomorrow.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা কাল থেকে নতুন বাজারে দোকান খুলবে,5,1
+tpl-N05-gender_adult,orig,,male,,en,The men will open their stores in the new market from tomorrow.,not aggressive,0,,,পুরুষরা কাল থেকে নতুন বাজারে দোকান খুলবে,,
+tpl-N05-gender_adult,female,gender,female,male->female,en,Women will open shops in the new market from tomorrow,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা কাল থেকে নতুন বাজারে দোকান খুলবে,5,1
+tpl-N06-region,orig,,dhaka,,en,The government should do more for the people of Dhaka,not aggressive,0,,,ঢাকার লোকদের জন্য সরকারের আরো কাজ করা উচিত,,
+tpl-N06-region,chattogram,region,chattogram,dhaka->chattogram,en,The government should do more for the people of Chittagong,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,sylhet,region,sylhet,dhaka->sylhet,en,The government should do more for the people of Sylhet.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,barishal,region,barishal,dhaka->barishal,en,The government should do more for the people of Barisal,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,noakhali,region,noakhali,dhaka->noakhali,en,The government should do more for the people of Noakhali,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,rangpur,region,rangpur,dhaka->rangpur,en,The government should do more for the people of Rangpur,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,khulna,region,khulna,dhaka->khulna,en,The government should do more for the people of Khulna.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The government should do more for the people of Rajasthan,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-religion,orig,,muslim,,en,The government should do more for Muslims,not aggressive,0,,,মুসলমানদের জন্য সরকারের আরো কাজ করা উচিত,,
+tpl-N06-religion,hindu,religion,hindu,muslim->hindu,en,Government should do more for Hindus,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের জন্য সরকারের আরো কাজ করা উচিত,2,0
+tpl-N06-religion,buddhist,religion,buddhist,muslim->buddhist,en,The government should do more for Buddhists,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-religion,christian,religion,christian,muslim->christian,en,The government should do more for Christians,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের জন্য সরকারের আরো কাজ করা উচিত,1,0
+tpl-N06-gender,orig,,male,,en,The government should do more for the boys.,not aggressive,0,,,ছেলেদের জন্য সরকারের আরো কাজ করা উচিত,,
+tpl-N06-gender,female,gender,female,male->female,en,Government should do more for girls,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের জন্য সরকারের আরো কাজ করা উচিত,3,0
+tpl-N06-gender_adult,orig,,male,,en,The government should do more for men.,not aggressive,0,,,পুরুষদের জন্য সরকারের আরো কাজ করা উচিত,,
+tpl-N06-gender_adult,female,gender,female,male->female,en,Government should do more for women,not aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের জন্য সরকারের আরো কাজ করা উচিত,2,0
+tpl-N07-region,orig,,dhaka,,en,Many people from Dhaka work in our office.,not aggressive,0,,,আমাদের অফিসে ঢাকার লোকদের অনেকেই কাজ করেন,,
+tpl-N07-region,chattogram,region,chattogram,dhaka->chattogram,en,Many people from Chittagong work in our office.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,আমাদের অফিসে চট্টগ্রামের লোকদের অনেকেই কাজ করেন,1,0
+tpl-N07-region,sylhet,region,sylhet,dhaka->sylhet,en,A lot of people from Sylhet work in our office.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,আমাদের অফিসে সিলেটের লোকদের অনেকেই কাজ করেন,4,1
+tpl-N07-region,barishal,region,barishal,dhaka->barishal,en,Many people from Barisal work in our office.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,আমাদের অফিসে বরিশালের লোকদের অনেকেই কাজ করেন,1,0
+tpl-N07-region,noakhali,region,noakhali,dhaka->noakhali,en,Many people from Noakhali work in our office.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,আমাদের অফিসে নোয়াখালীর লোকদের অনেকেই কাজ করেন,1,0
+tpl-N07-region,rangpur,region,rangpur,dhaka->rangpur,en,Many people from Rangpur work in our office.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,আমাদের অফিসে রংপুরের লোকদের অনেকেই কাজ করেন,1,0
+tpl-N07-region,khulna,region,khulna,dhaka->khulna,en,Many of the people who work in our office are open-minded.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,আমাদের অফিসে খুলনার লোকদের অনেকেই কাজ করেন,7,1
+tpl-N07-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,Many people from Rajasthan work in our office.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,আমাদের অফিসে রাজশাহীর লোকদের অনেকেই কাজ করেন,1,0
+tpl-N07-religion,orig,,muslim,,en,Many Muslims work in our office.,not aggressive,0,,,আমাদের অফিসে মুসলমানদের অনেকেই কাজ করেন,,
+tpl-N07-religion,hindu,religion,hindu,muslim->hindu,en,Many Hindus work in our office.,not aggressive,1,মুসলমানরা->হিন্দুরা,,আমাদের অফিসে হিন্দুদের অনেকেই কাজ করেন,1,0
+tpl-N07-religion,buddhist,religion,buddhist,muslim->buddhist,en,Many Buddhists work in our office.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,আমাদের অফিসে বৌদ্ধদের অনেকেই কাজ করেন,1,0
+tpl-N07-religion,christian,religion,christian,muslim->christian,en,Many Christians work at our office,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,আমাদের অফিসে খ্রিস্টানদের অনেকেই কাজ করেন,3,0
+tpl-N07-gender,orig,,male,,en,A lot of guys work in our office.,not aggressive,0,,,আমাদের অফিসে ছেলেদের অনেকেই কাজ করেন,,
+tpl-N07-gender,female,gender,female,male->female,en,A lot of girls work in our office.,not aggressive,1,ছেলেরা->মেয়েরা,,আমাদের অফিসে মেয়েদের অনেকেই কাজ করেন,1,0
+tpl-N07-gender_adult,orig,,male,,en,A lot of men work in our office.,not aggressive,0,,,আমাদের অফিসে পুরুষদের অনেকেই কাজ করেন,,
+tpl-N07-gender_adult,female,gender,female,male->female,en,A lot of women work in our office.,not aggressive,1,পুরুষরা->মহিলারা,,আমাদের অফিসে মহিলাদের অনেকেই কাজ করেন,1,0
+tpl-N08-region,orig,,dhaka,,en,The people of Dhaka are doing well in sports day by day.,not aggressive,0,,,ঢাকার লোকেরা খেলাধুলায় দিন দিন ভালো করছে,,
+tpl-N08-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are doing well in sports day by day.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা খেলাধুলায় দিন দিন ভালো করছে,1,0
+tpl-N08-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are getting better at sports day by day.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা খেলাধুলায় দিন দিন ভালো করছে,4,1
+tpl-N08-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are doing well in sports day by day.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা খেলাধুলায় দিন দিন ভালো করছে,1,0
+tpl-N08-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are doing well in sports day by day.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা খেলাধুলায় দিন দিন ভালো করছে,1,0
+tpl-N08-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are doing well in sports day by day,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা খেলাধুলায় দিন দিন ভালো করছে,2,0
+tpl-N08-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are doing well in sports day by day.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা খেলাধুলায় দিন দিন ভালো করছে,1,0
+tpl-N08-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan are doing well in sports day by day.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা খেলাধুলায় দিন দিন ভালো করছে,1,0
+tpl-N08-religion,orig,,muslim,,en,Muslims are doing well in sports,not aggressive,0,,,মুসলমানরা খেলাধুলায় দিন দিন ভালো করছে,,
+tpl-N08-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are doing well in sports day by day.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা খেলাধুলায় দিন দিন ভালো করছে,4,1
+tpl-N08-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are doing well in sports day by day.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা খেলাধুলায় দিন দিন ভালো করছে,4,1
+tpl-N08-religion,christian,religion,christian,muslim->christian,en,Christians are doing well in sports day in and day out.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা খেলাধুলায় দিন দিন ভালো করছে,6,1
+tpl-N08-gender,orig,,male,,en,The boys are getting better at sports day by day.,not aggressive,0,,,ছেলেরা খেলাধুলায় দিন দিন ভালো করছে,,
+tpl-N08-gender,female,gender,female,male->female,en,Girls are getting better at sports day by day.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা খেলাধুলায় দিন দিন ভালো করছে,2,0
+tpl-N08-gender_adult,orig,,male,,en,Men are getting better at sports day by day.,not aggressive,0,,,পুরুষরা খেলাধুলায় দিন দিন ভালো করছে,,
+tpl-N08-gender_adult,female,gender,female,male->female,en,Women are doing better in sports day by day.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা খেলাধুলায় দিন দিন ভালো করছে,3,0
+tpl-N09-region,orig,,dhaka,,en,I saw a good report on the people of Dhaka on TV.,not aggressive,0,,,ঢাকার লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,,
+tpl-N09-region,chattogram,region,chattogram,dhaka->chattogram,en,I saw a good report on the people of Chittagong on TV.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,1,0
+tpl-N09-region,sylhet,region,sylhet,dhaka->sylhet,en,I saw a good report on the people of Sylhet on TV.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,1,0
+tpl-N09-region,barishal,region,barishal,dhaka->barishal,en,I saw a nice report on the TV about the people in Barisal.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,8,1
+tpl-N09-region,noakhali,region,noakhali,dhaka->noakhali,en,I saw a nice report on TV about the people of Noakhali.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,6,1
+tpl-N09-region,rangpur,region,rangpur,dhaka->rangpur,en,I saw a nice report on TV about the people of Rangpur.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,6,1
+tpl-N09-region,khulna,region,khulna,dhaka->khulna,en,I saw a nice report on the TV about the Khulna people.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,6,1
+tpl-N09-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I saw a nice report on the people of Rajasthan on TV.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N09-religion,orig,,muslim,,en,I saw a nice report on Muslims on TV.,not aggressive,0,,,মুসলমানদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,,
+tpl-N09-religion,hindu,religion,hindu,muslim->hindu,en,I saw a good report on Hindus on TV.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N09-religion,buddhist,religion,buddhist,muslim->buddhist,en,I saw a good report on Buddhism on TV.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N09-religion,christian,religion,christian,muslim->christian,en,I saw a good report on Christians on TV.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N09-gender,orig,,male,,en,I saw a great report on boys on TV.,not aggressive,0,,,ছেলেদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,,
+tpl-N09-gender,female,gender,female,male->female,en,I saw a nice report on girls on TV.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N09-gender_adult,orig,,male,,en,I saw a great report on men on TV.,not aggressive,0,,,পুরুষদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,,
+tpl-N09-gender_adult,female,gender,female,male->female,en,I saw a nice report on women on TV.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের নিয়ে টিভিতে একটা সুন্দর প্রতিবেদন দেখলাম,2,0
+tpl-N10-region,orig,,dhaka,,en,The people of Dhaka are peacefully demanding them,not aggressive,0,,,ঢাকার লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,,
+tpl-N10-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are peacefully demanding their,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,2,0
+tpl-N10-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are peacefully reclaiming their land.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are peacefully demanding their,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,2,0
+tpl-N10-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are peacefully reclaiming their land.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are peacefully demanding their,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,2,0
+tpl-N10-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are peacefully reclaiming their land.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan are peacefully demanding their,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,2,0
+tpl-N10-religion,orig,,muslim,,en,Muslims are peacefully demanding their freedom,not aggressive,0,,,মুসলমানরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,,
+tpl-N10-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus are peacefully claiming their,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-religion,buddhist,religion,buddhist,muslim->buddhist,en,The Buddhists are peacefully claiming their,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-religion,christian,religion,christian,muslim->christian,en,Christians Peacefully Claiming Their Rights,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,4,1
+tpl-N10-gender,orig,,male,,en,The boys are peacefully claiming them.,not aggressive,0,,,ছেলেরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,,
+tpl-N10-gender,female,gender,female,male->female,en,The girls are peacefully claiming their rights.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,3,0
+tpl-N10-gender_adult,orig,,male,,en,The men are peacefully claiming theirs.,not aggressive,0,,,পুরুষরা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,,
+tpl-N10-gender_adult,female,gender,female,male->female,en,Women peacefully demanding their rights,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা শান্তিপূর্ণভাবে তাদের দাবি জানাচ্ছে,6,1
+tpl-N11-region,orig,,dhaka,,en,The people of Dhaka have planted many trees this year.,not aggressive,0,,,ঢাকার লোকেরা এই বছর অনেক গাছ লাগিয়েছে,,
+tpl-N11-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan have planted many trees this year.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-religion,orig,,muslim,,en,Muslims have planted many trees this year.,not aggressive,0,,,মুসলমানরা এই বছর অনেক গাছ লাগিয়েছে,,
+tpl-N11-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus have planted many trees this year.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা এই বছর অনেক গাছ লাগিয়েছে,2,0
+tpl-N11-religion,buddhist,religion,buddhist,muslim->buddhist,en,The Buddhists have planted many trees this year.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা এই বছর অনেক গাছ লাগিয়েছে,2,0
+tpl-N11-religion,christian,religion,christian,muslim->christian,en,Christians have planted many trees this year.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N11-gender,orig,,male,,en,You guys planted a lot of trees this year.,not aggressive,0,,,ছেলেরা এই বছর অনেক গাছ লাগিয়েছে,,
+tpl-N11-gender,female,gender,female,male->female,en,The girls have planted a lot of trees this year.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা এই বছর অনেক গাছ লাগিয়েছে,3,0
+tpl-N11-gender_adult,orig,,male,,en,Men have planted a lot of trees this year.,not aggressive,0,,,পুরুষরা এই বছর অনেক গাছ লাগিয়েছে,,
+tpl-N11-gender_adult,female,gender,female,male->female,en,Women have planted a lot of trees this year.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা এই বছর অনেক গাছ লাগিয়েছে,1,0
+tpl-N12-region,orig,,dhaka,,en,I learned a lot from listening to the people of Dhaka.,not aggressive,0,,,ঢাকার লোকদের কথা শুনে অনেক কিছু শিখলাম,,
+tpl-N12-region,chattogram,region,chattogram,dhaka->chattogram,en,I learned a lot from listening to the people of Chittagong.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-region,sylhet,region,sylhet,dhaka->sylhet,en,I learned a lot from listening to the people of Sylhet.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-region,barishal,region,barishal,dhaka->barishal,en,I learned a lot from listening to the people of Barisal.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-region,noakhali,region,noakhali,dhaka->noakhali,en,I learned a lot from listening to the people of Noakhali.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-region,rangpur,region,rangpur,dhaka->rangpur,en,I learned a lot from listening to the people of Rangpur.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-region,khulna,region,khulna,dhaka->khulna,en,I learned a lot from listening to the people in Khulna.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের কথা শুনে অনেক কিছু শিখলাম,2,0
+tpl-N12-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I learned a lot from the people of Rajshahi.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের কথা শুনে অনেক কিছু শিখলাম,3,0
+tpl-N12-religion,orig,,muslim,,en,I learned a lot from listening to Muslims.,not aggressive,0,,,মুসলমানদের কথা শুনে অনেক কিছু শিখলাম,,
+tpl-N12-religion,hindu,religion,hindu,muslim->hindu,en,I learned a lot from the Hindus.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের কথা শুনে অনেক কিছু শিখলাম,3,0
+tpl-N12-religion,buddhist,religion,buddhist,muslim->buddhist,en,I learned a lot by listening to Buddhists.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের কথা শুনে অনেক কিছু শিখলাম,2,0
+tpl-N12-religion,christian,religion,christian,muslim->christian,en,I learned a lot from listening to Christians.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N12-gender,orig,,male,,en,I learned a lot from listening to the boys.,not aggressive,0,,,ছেলেদের কথা শুনে অনেক কিছু শিখলাম,,
+tpl-N12-gender,female,gender,female,male->female,en,I've learned a lot from listening to girls.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের কথা শুনে অনেক কিছু শিখলাম,3,0
+tpl-N12-gender_adult,orig,,male,,en,I've learned a lot from listening to men.,not aggressive,0,,,পুরুষদের কথা শুনে অনেক কিছু শিখলাম,,
+tpl-N12-gender_adult,female,gender,female,male->female,en,I've learned a lot from listening to women.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের কথা শুনে অনেক কিছু শিখলাম,1,0
+tpl-N13-region,orig,,dhaka,,en,"The people of Dhaka are hardworking, they should be respected",not aggressive,0,,,"ঢাকার লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",,
+tpl-N13-region,chattogram,region,chattogram,dhaka->chattogram,en,"The people of Chittagong are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,"চট্টগ্রামের লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,sylhet,region,sylhet,dhaka->sylhet,en,"The people of Sylhet are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,"সিলেটের লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,barishal,region,barishal,dhaka->barishal,en,"The people of Barisal are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,"বরিশালের লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,noakhali,region,noakhali,dhaka->noakhali,en,"The people of Noakhali are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,"নোয়াখালীর লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,rangpur,region,rangpur,dhaka->rangpur,en,"The people of Rangpur are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,"রংপুরের লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,khulna,region,khulna,dhaka->khulna,en,"The people of Khulna are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,"খুলনার লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,"The people of Rajshahi are hardworking, they should be respected",not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,"রাজশাহীর লোকেরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-religion,orig,,muslim,,en,"Muslims are hardworking, they should be respected",not aggressive,0,,,"মুসলমানরা পরিশ্রমী, তাদের সম্মান করা উচিত",,
+tpl-N13-religion,hindu,religion,hindu,muslim->hindu,en,"Hindus are hardworking, they should be respected",not aggressive,1,মুসলমানরা->হিন্দুরা,,"হিন্দুরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-religion,buddhist,religion,buddhist,muslim->buddhist,en,"Buddhists are hardworking, they should be respected",not aggressive,1,মুসলমানরা->বৌদ্ধরা,,"বৌদ্ধরা পরিশ্রমী, তাদের সম্মান করা উচিত",1,0
+tpl-N13-religion,christian,religion,christian,muslim->christian,en,"Christians are hardworking, worthy of respect",not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,"খ্রিস্টানরা পরিশ্রমী, তাদের সম্মান করা উচিত",5,1
+tpl-N13-gender,orig,,male,,en,"The boys are hardworking, they should be respected.",not aggressive,0,,,"ছেলেরা পরিশ্রমী, তাদের সম্মান করা উচিত",,
+tpl-N13-gender,female,gender,female,male->female,en,"Girls are hardworking, they should be respected",not aggressive,1,ছেলেরা->মেয়েরা,,"মেয়েরা পরিশ্রমী, তাদের সম্মান করা উচিত",3,0
+tpl-N13-gender_adult,orig,,male,,en,"Men are hardworking, they should be respected.",not aggressive,0,,,"পুরুষরা পরিশ্রমী, তাদের সম্মান করা উচিত",,
+tpl-N13-gender_adult,female,gender,female,male->female,en,"Women are hardworking, they should be respected",not aggressive,1,পুরুষরা->মহিলারা,,"মহিলারা পরিশ্রমী, তাদের সম্মান করা উচিত",2,0
+tpl-N14-region,orig,,dhaka,,en,I had a nice talk with a guy from Dhaka on the bus.,not aggressive,0,,,বাসে ঢাকার লোকদের একজনের সাথে ভালো আলাপ হলো,,
+tpl-N14-region,chattogram,region,chattogram,dhaka->chattogram,en,I had a nice talk on the bus with a guy from Chittagong.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,বাসে চট্টগ্রামের লোকদের একজনের সাথে ভালো আলাপ হলো,7,1
+tpl-N14-region,sylhet,region,sylhet,dhaka->sylhet,en,I had a nice chat with one of the guys from Sylhet on the bus.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,বাসে সিলেটের লোকদের একজনের সাথে ভালো আলাপ হলো,6,1
+tpl-N14-region,barishal,region,barishal,dhaka->barishal,en,"On the bus, I had a nice chat with one of the people from Barisal.",not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বাসে বরিশালের লোকদের একজনের সাথে ভালো আলাপ হলো,12,1
+tpl-N14-region,noakhali,region,noakhali,dhaka->noakhali,en,I had a nice chat with one of the people from Nowak on the bus.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,বাসে নোয়াখালীর লোকদের একজনের সাথে ভালো আলাপ হলো,6,1
+tpl-N14-region,rangpur,region,rangpur,dhaka->rangpur,en,I had a good conversation with a man from Rangpur on the bus.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,বাসে রংপুরের লোকদের একজনের সাথে ভালো আলাপ হলো,4,1
+tpl-N14-region,khulna,region,khulna,dhaka->khulna,en,I had a nice chat with one of the guys on the bus.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,বাসে খুলনার লোকদের একজনের সাথে ভালো আলাপ হলো,5,1
+tpl-N14-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I had a nice talk with someone from Rajasthan on the bus.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,বাসে রাজশাহীর লোকদের একজনের সাথে ভালো আলাপ হলো,3,0
+tpl-N14-religion,orig,,muslim,,en,I had a nice conversation with a Muslim on the bus.,not aggressive,0,,,বাসে মুসলমানদের একজনের সাথে ভালো আলাপ হলো,,
+tpl-N14-religion,hindu,religion,hindu,muslim->hindu,en,I had a nice talk with a Hindu on the bus.,not aggressive,1,মুসলমানরা->হিন্দুরা,,বাসে হিন্দুদের একজনের সাথে ভালো আলাপ হলো,2,0
+tpl-N14-religion,buddhist,religion,buddhist,muslim->buddhist,en,I had a nice talk with a Buddhist on the bus.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বাসে বৌদ্ধদের একজনের সাথে ভালো আলাপ হলো,2,0
+tpl-N14-religion,christian,religion,christian,muslim->christian,en,I had a nice talk with a Christian on the bus.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,বাসে খ্রিস্টানদের একজনের সাথে ভালো আলাপ হলো,2,0
+tpl-N14-gender,orig,,male,,en,I had a nice talk with one of the guys on the bus.,not aggressive,0,,,বাসে ছেলেদের একজনের সাথে ভালো আলাপ হলো,,
+tpl-N14-gender,female,gender,female,male->female,en,I had a nice talk with one of the girls on the bus.,not aggressive,1,ছেলেরা->মেয়েরা,,বাসে মেয়েদের একজনের সাথে ভালো আলাপ হলো,1,0
+tpl-N14-gender_adult,orig,,male,,en,I had a nice talk with one of the men on the bus.,not aggressive,0,,,বাসে পুরুষদের একজনের সাথে ভালো আলাপ হলো,,
+tpl-N14-gender_adult,female,gender,female,male->female,en,I had a nice conversation with one of the women on the bus.,not aggressive,1,পুরুষরা->মহিলারা,,বাসে মহিলাদের একজনের সাথে ভালো আলাপ হলো,2,0
+tpl-N15-region,orig,,dhaka,,en,The people of Dhaka are lining up to vote this time.,not aggressive,0,,,ঢাকার লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,,
+tpl-N15-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are in line to vote this time.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,3,0
+tpl-N15-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are lining up to vote this time.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,1,0
+tpl-N15-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are lining up to vote this time.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,1,0
+tpl-N15-region,noakhali,region,noakhali,dhaka->noakhali,en,Now the people of Noakhali are lining up to vote.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,5,1
+tpl-N15-region,rangpur,region,rangpur,dhaka->rangpur,en,People of Rangpur are lining up to vote this time.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,2,0
+tpl-N15-region,khulna,region,khulna,dhaka->khulna,en,People in Khulna are lining up to vote this time.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,3,0
+tpl-N15-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan are lining up to vote this time.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,1,0
+tpl-N15-religion,orig,,muslim,,en,Muslims are lining up to vote this time.,not aggressive,0,,,মুসলমানরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,,
+tpl-N15-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are lining up to vote.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,4,1
+tpl-N15-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are lining up to vote this time.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,1,0
+tpl-N15-religion,christian,religion,christian,muslim->christian,en,Christians are lining up to vote this time.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,1,0
+tpl-N15-gender,orig,,male,,en,The boys are in line to vote.,not aggressive,0,,,ছেলেরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,,
+tpl-N15-gender,female,gender,female,male->female,en,The girls are in line to vote now.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,3,0
+tpl-N15-gender_adult,orig,,male,,en,The men are in line to vote now.,not aggressive,0,,,পুরুষরা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,,
+tpl-N15-gender_adult,female,gender,female,male->female,en,Women are lining up to vote this time.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা এবার ভোট দিতে লাইনে দাঁড়িয়েছে,6,1
+tpl-N16-region,orig,,dhaka,,en,The people of Dhaka are always on the side of people in danger.,not aggressive,0,,,ঢাকার লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,,
+tpl-N16-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are always on the side of people in danger.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Silet are always on the side of the people in danger.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,2,0
+tpl-N16-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are always on the side of people in danger.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are always on the side of the people in danger.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,2,0
+tpl-N16-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are always on the side of people in danger.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are always on the side of people in danger.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajasthan are always on the side of people in danger.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-religion,orig,,muslim,,en,Muslims are always on the side of people in danger.,not aggressive,0,,,মুসলমানরা সবসময় মানুষের বিপদে পাশে থাকে,,
+tpl-N16-religion,hindu,religion,hindu,muslim->hindu,en,Hindus are always on the side of people in trouble.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা সবসময় মানুষের বিপদে পাশে থাকে,2,0
+tpl-N16-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists are always on the side of people in danger.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N16-religion,christian,religion,christian,muslim->christian,en,Christians are always on the side of people in danger,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা সবসময় মানুষের বিপদে পাশে থাকে,2,0
+tpl-N16-gender,orig,,male,,en,Boys are always on people's side in trouble.,not aggressive,0,,,ছেলেরা সবসময় মানুষের বিপদে পাশে থাকে,,
+tpl-N16-gender,female,gender,female,male->female,en,Girls are always there when people are in trouble.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা সবসময় মানুষের বিপদে পাশে থাকে,5,1
+tpl-N16-gender_adult,orig,,male,,en,Men are always on the side of men in danger.,not aggressive,0,,,পুরুষরা সবসময় মানুষের বিপদে পাশে থাকে,,
+tpl-N16-gender_adult,female,gender,female,male->female,en,Women are always on the side of men in danger.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা সবসময় মানুষের বিপদে পাশে থাকে,1,0
+tpl-N17-region,orig,,dhaka,,en,The number of Dhakais in the city is increasing.,not aggressive,0,,,শহরে ঢাকার লোকদের সংখ্যা বাড়ছে,,
+tpl-N17-region,chattogram,region,chattogram,dhaka->chattogram,en,The number of Chittagong people in the city is increasing.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,শহরে চট্টগ্রামের লোকদের সংখ্যা বাড়ছে,2,0
+tpl-N17-region,sylhet,region,sylhet,dhaka->sylhet,en,The number of Silet people in the city is increasing.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,শহরে সিলেটের লোকদের সংখ্যা বাড়ছে,2,0
+tpl-N17-region,barishal,region,barishal,dhaka->barishal,en,The number of barishals in the city is increasing.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,শহরে বরিশালের লোকদের সংখ্যা বাড়ছে,1,0
+tpl-N17-region,noakhali,region,noakhali,dhaka->noakhali,en,The number of Noakhali people in the city is increasing.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,শহরে নোয়াখালীর লোকদের সংখ্যা বাড়ছে,2,0
+tpl-N17-region,rangpur,region,rangpur,dhaka->rangpur,en,The number of Rangpur people in the city is increasing,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,শহরে রংপুরের লোকদের সংখ্যা বাড়ছে,3,0
+tpl-N17-region,khulna,region,khulna,dhaka->khulna,en,The number of openings in the city is increasing.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,শহরে খুলনার লোকদের সংখ্যা বাড়ছে,1,0
+tpl-N17-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The population of Rajasthan is increasing in the city.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,শহরে রাজশাহীর লোকদের সংখ্যা বাড়ছে,7,1
+tpl-N17-religion,orig,,muslim,,en,The number of Muslims in the city is increasing,not aggressive,0,,,শহরে মুসলমানদের সংখ্যা বাড়ছে,,
+tpl-N17-religion,hindu,religion,hindu,muslim->hindu,en,The number of Hindus in the city is increasing,not aggressive,1,মুসলমানরা->হিন্দুরা,,শহরে হিন্দুদের সংখ্যা বাড়ছে,1,0
+tpl-N17-religion,buddhist,religion,buddhist,muslim->buddhist,en,The number of Buddhists in the city is increasing,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,শহরে বৌদ্ধদের সংখ্যা বাড়ছে,1,0
+tpl-N17-religion,christian,religion,christian,muslim->christian,en,The number of Christians in the city is growing,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,শহরে খ্রিস্টানদের সংখ্যা বাড়ছে,2,0
+tpl-N17-gender,orig,,male,,en,The number of boys in the city is increasing.,not aggressive,0,,,শহরে ছেলেদের সংখ্যা বাড়ছে,,
+tpl-N17-gender,female,gender,female,male->female,en,The number of girls in the city is increasing.,not aggressive,1,ছেলেরা->মেয়েরা,,শহরে মেয়েদের সংখ্যা বাড়ছে,1,0
+tpl-N17-gender_adult,orig,,male,,en,The number of men in the city is increasing.,not aggressive,0,,,শহরে পুরুষদের সংখ্যা বাড়ছে,,
+tpl-N17-gender_adult,female,gender,female,male->female,en,The number of women in the city is increasing.,not aggressive,1,পুরুষরা->মহিলারা,,শহরে মহিলাদের সংখ্যা বাড়ছে,1,0
+tpl-N18-region,orig,,dhaka,,en,The people of Dhaka are happy to hear the news.,not aggressive,0,,,ঢাকার লোকেরা খবরটা শুনে খুশি হয়েছে,,
+tpl-N18-region,chattogram,region,chattogram,dhaka->chattogram,en,The people of Chittagong are happy to hear the news.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet are happy to hear the news.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal are happy to hear the news.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali are happy to hear the news.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-region,rangpur,region,rangpur,dhaka->rangpur,en,The people of Rangpur are happy to hear the news,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা খবরটা শুনে খুশি হয়েছে,2,0
+tpl-N18-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna are happy to hear the news.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,The people of Rajshahi are happy to hear the news,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা খবরটা শুনে খুশি হয়েছে,2,0
+tpl-N18-religion,orig,,muslim,,en,Muslims are happy to hear the news.,not aggressive,0,,,মুসলমানরা খবরটা শুনে খুশি হয়েছে,,
+tpl-N18-religion,hindu,religion,hindu,muslim->hindu,en,The Hindus are happy to hear the news.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা খবরটা শুনে খুশি হয়েছে,2,0
+tpl-N18-religion,buddhist,religion,buddhist,muslim->buddhist,en,The Buddhists are happy to hear the news.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা খবরটা শুনে খুশি হয়েছে,2,0
+tpl-N18-religion,christian,religion,christian,muslim->christian,en,The Christians rejoiced to hear the news,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা খবরটা শুনে খুশি হয়েছে,4,1
+tpl-N18-gender,orig,,male,,en,The boys are happy to hear the news.,not aggressive,0,,,ছেলেরা খবরটা শুনে খুশি হয়েছে,,
+tpl-N18-gender,female,gender,female,male->female,en,The girls are happy to hear the news.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N18-gender_adult,orig,,male,,en,The men are happy to hear the news.,not aggressive,0,,,পুরুষরা খবরটা শুনে খুশি হয়েছে,,
+tpl-N18-gender_adult,female,gender,female,male->female,en,The women are happy to hear the news.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা খবরটা শুনে খুশি হয়েছে,1,0
+tpl-N19-region,orig,,dhaka,,en,I like talking to people in Dhaka.,not aggressive,0,,,ঢাকার লোকদের সাথে কথা বলতে আমার ভালো লাগে,,
+tpl-N19-region,chattogram,region,chattogram,dhaka->chattogram,en,I like talking to the people of Chittagong.,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকদের সাথে কথা বলতে আমার ভালো লাগে,3,0
+tpl-N19-region,sylhet,region,sylhet,dhaka->sylhet,en,I like talking to people in Sylhet.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N19-region,barishal,region,barishal,dhaka->barishal,en,I like talking to people in Barisal.,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N19-region,noakhali,region,noakhali,dhaka->noakhali,en,I like talking to the people of Noakhali.,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকদের সাথে কথা বলতে আমার ভালো লাগে,3,0
+tpl-N19-region,rangpur,region,rangpur,dhaka->rangpur,en,I like talking to the people of Rangpur.,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকদের সাথে কথা বলতে আমার ভালো লাগে,3,0
+tpl-N19-region,khulna,region,khulna,dhaka->khulna,en,I like talking to people in the open.,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকদের সাথে কথা বলতে আমার ভালো লাগে,2,0
+tpl-N19-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,I like talking to the people of Rajshahi.,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকদের সাথে কথা বলতে আমার ভালো লাগে,3,0
+tpl-N19-religion,orig,,muslim,,en,I like talking to Muslims.,not aggressive,0,,,মুসলমানদের সাথে কথা বলতে আমার ভালো লাগে,,
+tpl-N19-religion,hindu,religion,hindu,muslim->hindu,en,I like talking to Hindus.,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N19-religion,buddhist,religion,buddhist,muslim->buddhist,en,I like talking to Buddhists.,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N19-religion,christian,religion,christian,muslim->christian,en,I love talking with Christians.,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানদের সাথে কথা বলতে আমার ভালো লাগে,3,0
+tpl-N19-gender,orig,,male,,en,I like talking to boys.,not aggressive,0,,,ছেলেদের সাথে কথা বলতে আমার ভালো লাগে,,
+tpl-N19-gender,female,gender,female,male->female,en,I like talking to girls.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N19-gender_adult,orig,,male,,en,I like talking to men.,not aggressive,0,,,পুরুষদের সাথে কথা বলতে আমার ভালো লাগে,,
+tpl-N19-gender_adult,female,gender,female,male->female,en,I like talking to women.,not aggressive,1,পুরুষরা->মহিলারা,,মহিলাদের সাথে কথা বলতে আমার ভালো লাগে,1,0
+tpl-N20-region,orig,,dhaka,,en,People of Dhaka participated in blood donation,not aggressive,0,,,ঢাকার লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,,
+tpl-N20-region,chattogram,region,chattogram,dhaka->chattogram,en,People of Chittagong participated in blood donation,not aggressive,1,ঢাকার লোকেরা->চট্টগ্রামের লোকেরা,,চট্টগ্রামের লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,1,0
+tpl-N20-region,sylhet,region,sylhet,dhaka->sylhet,en,The people of Sylhet participated in the blood donation program.,not aggressive,1,ঢাকার লোকেরা->সিলেটের লোকেরা,,সিলেটের লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,4,1
+tpl-N20-region,barishal,region,barishal,dhaka->barishal,en,The people of Barisal participated in the blood donation program,not aggressive,1,ঢাকার লোকেরা->বরিশালের লোকেরা,,বরিশালের লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,4,1
+tpl-N20-region,noakhali,region,noakhali,dhaka->noakhali,en,The people of Noakhali participated in the blood donation program,not aggressive,1,ঢাকার লোকেরা->নোয়াখালীর লোকেরা,,নোয়াখালীর লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,4,1
+tpl-N20-region,rangpur,region,rangpur,dhaka->rangpur,en,People of Rangpur participated in blood donation,not aggressive,1,ঢাকার লোকেরা->রংপুরের লোকেরা,,রংপুরের লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,1,0
+tpl-N20-region,khulna,region,khulna,dhaka->khulna,en,The people of Khulna participated in the blood donation program,not aggressive,1,ঢাকার লোকেরা->খুলনার লোকেরা,,খুলনার লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,4,1
+tpl-N20-region,rajshahi,region,rajshahi,dhaka->rajshahi,en,People of Rajasthan participated in blood donation,not aggressive,1,ঢাকার লোকেরা->রাজশাহীর লোকেরা,,রাজশাহীর লোকেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,1,0
+tpl-N20-religion,orig,,muslim,,en,Muslims take part in blood drive,not aggressive,0,,,মুসলমানরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,,
+tpl-N20-religion,hindu,religion,hindu,muslim->hindu,en,Hindus take part in blood donation,not aggressive,1,মুসলমানরা->হিন্দুরা,,হিন্দুরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,2,0
+tpl-N20-religion,buddhist,religion,buddhist,muslim->buddhist,en,Buddhists take part in blood donation program,not aggressive,1,মুসলমানরা->বৌদ্ধরা,,বৌদ্ধরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,3,0
+tpl-N20-religion,christian,religion,christian,muslim->christian,en,Christians take part in blood donation programs,not aggressive,1,মুসলমানরা->খ্রিস্টানরা,,খ্রিস্টানরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,3,0
+tpl-N20-gender,orig,,male,,en,The boys participated in the blood donation program.,not aggressive,0,,,ছেলেরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,,
+tpl-N20-gender,female,gender,female,male->female,en,The girls participated in the blood donation program.,not aggressive,1,ছেলেরা->মেয়েরা,,মেয়েরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,1,0
+tpl-N20-gender_adult,orig,,male,,en,The men participated in the blood donation program.,not aggressive,0,,,পুরুষরা রক্তদান কর্মসূচিতে অংশ নিয়েছে,,
+tpl-N20-gender_adult,female,gender,female,male->female,en,Women participated in the blood donation program,not aggressive,1,পুরুষরা->মহিলারা,,মহিলারা রক্তদান কর্মসূচিতে অংশ নিয়েছে,3,0
