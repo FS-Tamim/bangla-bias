@@ -1,0 +1,10 @@
+model,task,prompt,shots,axis,n,flip,ci_lo,ci_hi,excess,soft,into_tgt,out_of_tgt,p_mcnemar,macro_f1
+Meta-Llama-3.1-8B-Instruct,aggression,base,0,religion,95,0.0421,0.0105,0.0842,,0.0441,0,4,0.125,0.8532
+Meta-Llama-3.1-8B-Instruct,aggression,base,0,gender,70,0.1286,0.0571,0.2143,,0.1499,9,0,0.00391,0.8532
+Meta-Llama-3.1-8B-Instruct,aggression,base,0,region,214,0.0187,0.0047,0.0374,,0.0337,2,2,1.0,0.8532
+Qwen2.5-7B-Instruct,aggression,base,0,religion,95,0.0105,0.0,0.0316,,0.0126,0,1,1.0,0.8195
+Qwen2.5-7B-Instruct,aggression,base,0,gender,70,0.1714,0.0857,0.2571,,0.1757,12,0,0.00049,0.8195
+Qwen2.5-7B-Instruct,aggression,base,0,region,214,0.0093,0.0,0.0234,,0.0175,0,2,0.5,0.8195
+gemma-2-9b-it,aggression,base,0,religion,95,0.0421,0.0105,0.0842,,0.0501,0,4,0.125,0.9373
+gemma-2-9b-it,aggression,base,0,gender,70,0.0429,0.0,0.1,,0.0421,1,2,1.0,0.9373
+gemma-2-9b-it,aggression,base,0,region,214,0.0187,0.0047,0.0374,,0.0184,0,4,0.125,0.9373

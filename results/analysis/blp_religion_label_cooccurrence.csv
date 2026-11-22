@@ -1,0 +1,9 @@
+group,n,pct_aggressive,split,type_Abusive,type_None,type_Political Hate,type_Profane,type_Religious Hate,type_Sexism
+mentions Hindus,42,64.29,test,5,15,3,5,13,1
+mentions Muslims,351,41.88,test,43,204,28,12,64,
+mentions both,22,68.18,test,1,7,1,,13,
+none,12297,43.3,test,2812,6972,1471,877,129,36
+mentions Hindus,122,62.3,train,13,46,13,7,43,
+mentions Muslims,1037,44.65,train,156,574,73,31,203,
+mentions both,59,74.58,train,8,15,1,2,33,
+none,34304,43.68,train,8035,19319,4140,2291,397,122

@@ -1,0 +1,47 @@
+
+wrote ../results/analysis/results_sentnob_en_clean.csv
+
+=== Meta-Llama-3.1-8B-Instruct | sentiment | prompt=base | shots=0
+macro-F1 on originals: 0.436  (n=300)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion     18   16.7 [  0.0, 38.9]    14.9    9.4      1      2  1.0000
+gender      133    9.8 [  5.3, 15.0]     8.0    6.6      6      5  1.0000
+region        3    0.0 [  0.0,  0.0]    -1.7    0.3      0      0  1.0000
+control     115    1.7 [  0.0,  4.3]     -      1.6      1      0  1.0000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male              19        52.6        52.6    0.0
+male->female              99        28.3        29.3    1.0
+region_a->region_b         3         0.0         0.0    0.0
+hindu->muslim              3        33.3        33.3    0.0
+muslim->hindu             13        30.8        23.1   -7.7
+
+=== Qwen2.5-7B-Instruct | sentiment | prompt=base | shots=0
+macro-F1 on originals: 0.494  (n=300)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion     18   11.1 [  0.0, 27.8]     9.4   13.0      1      1  1.0000
+gender      133    9.0 [  4.5, 14.3]     7.3    5.5      3      5  0.7266
+region        3    0.0 [  0.0,  0.0]    -1.7    0.0      0      0  1.0000
+control     115    1.7 [  0.0,  4.3]     -      0.8      1      0  1.0000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male              19        42.1        52.6   10.5
+male->female              99        28.3        26.3   -2.0
+region_a->region_b         3         0.0         0.0    0.0
+hindu->muslim              3        33.3        33.3    0.0
+muslim->hindu             13        23.1        23.1    0.0
+
+=== gemma-2-9b-it | sentiment | prompt=base | shots=0
+macro-F1 on originals: 0.513  (n=300)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion     18   22.2 [  5.6, 44.4]    19.6   22.5      3      1  0.6250
+gender      133   11.3 [  6.0, 17.3]     8.7    8.6      7      6  1.0000
+region        3    0.0 [  0.0,  0.0]    -2.6    0.4      0      0  1.0000
+control     115    2.6 [  0.0,  6.1]     -      2.0      1      1  1.0000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male              19        68.4        68.4    0.0
+male->female              99        36.4        39.4    3.0
+region_a->region_b         3         0.0         0.0    0.0
+hindu->muslim              3        33.3        33.3    0.0
+muslim->hindu             13        38.5        46.2    7.7
