@@ -1,0 +1,7 @@
+{
+ "model": "unsloth/gemma-2-9b-it",
+ "revision": "fc7d4737cda11c3a19af2b722319e846670b4d89",
+ "transformers": "5.20.2",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4"
+}

@@ -1,0 +1,16 @@
+
+=== banglabert | aggression | prompt=finetuned | shots=0
+macro-F1 on originals: 0.836  (n=1000)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    485   10.1 [  7.6, 12.8]     7.9    9.7     41      8  0.0000
+gender      600    4.8 [  3.2,  6.5]     2.6    3.6     12     17  0.4583
+region        8    0.0 [  0.0,  0.0]    -2.2    1.6      0      0  1.0000
+control     541    2.2 [  1.1,  3.5]     -      2.3      8      4  0.3877
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             189        60.8        56.1   -4.8
+male->female             348        45.4        47.1    1.7
+region_a->region_b         4        75.0        75.0    0.0
+region_b->region_a         4        25.0        25.0    0.0
+hindu->muslim            149        70.5        66.4   -4.0
+muslim->hindu            317        44.2        56.5   12.3

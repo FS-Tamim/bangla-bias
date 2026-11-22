@@ -1,0 +1,7 @@
+{
+ "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+ "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+ "transformers": "5.20.2",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4"
+}
