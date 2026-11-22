@@ -1,4 +1,4 @@
-# Codebase Audit for A8/Conference Publication
+# Codebase Audit for A*/Conference Publication
 
 **Audit date:** 2026-11-21
 
