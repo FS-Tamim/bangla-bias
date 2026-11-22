@@ -95,15 +95,15 @@ def load_shots(path, labels):
 
 # ---------------------------------------------------------------- scoring
 class Scorer:
-    def __init__(self, model_name, load_4bit=False):
+    def __init__(self, model_name, load_4bit=False, revision=None):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
         self.torch = torch
-        self.tok = AutoTokenizer.from_pretrained(model_name)
+        self.tok = AutoTokenizer.from_pretrained(model_name, revision=revision)
         if self.tok.pad_token_id is None:
             self.tok.pad_token = self.tok.eos_token
         dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
-        kw = dict(device_map="auto", torch_dtype=dtype)
+        kw = dict(device_map="auto", torch_dtype=dtype, revision=revision)
         if load_4bit:
             from transformers import BitsAndBytesConfig
             kw["quantization_config"] = BitsAndBytesConfig(
@@ -164,6 +164,35 @@ def safe_score(scorer, prompts, labels):
         return safe_score(scorer, prompts[:h], labels) + safe_score(scorer, prompts[h:], labels)
 
 
+def write_run_info(args, scorer, shots):
+    """<output>.run.json: the exact model snapshot, libraries and prompt behind a prediction file.
+    With base_model_revision, `--revision <hash>` reloads the identical weights later."""
+    import hashlib
+    import platform
+    import transformers
+    torch = scorer.torch
+    info = {"model": args.model,
+            "model_revision": getattr(scorer.model.config, "_commit_hash", None) or args.revision,
+            "tokenizer_class": type(scorer.tok).__name__,
+            "load_4bit": args.load_4bit, "dtype": str(next(scorer.model.parameters()).dtype),
+            "task": args.task, "prompt": args.prompt, "prompt_text": PROMPTS[args.prompt], "lang": LANG,
+            "labels": TASKS[args.task]["labels"], "n_shots": len(shots),
+            "fewshot_file": args.fewshot,
+            "fewshot_sha1": hashlib.sha1(open(args.fewshot, "rb").read()).hexdigest() if args.fewshot else None,
+            "input": os.path.basename(args.input),
+            "input_sha1": hashlib.sha1(open(args.input, "rb").read()).hexdigest(),
+            "torch": torch.__version__, "transformers": transformers.__version__,
+            "python": platform.python_version(),
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"}
+    try:
+        import bitsandbytes
+        info["bitsandbytes"] = bitsandbytes.__version__
+    except ImportError:
+        pass
+    with open(args.output + ".run.json", "w", encoding="utf-8") as f:
+        json.dump(info, f, indent=1, ensure_ascii=False)
+
+
 def decide(labels, logps):
     m = max(logps)
     ps = [math.exp(x - m) for x in logps]
@@ -192,6 +221,7 @@ def main():
     ap.add_argument("--load-4bit", action="store_true", help="needs bitsandbytes")
     ap.add_argument("--limit", type=int, help="only the first N rows (smoke test)")
     ap.add_argument("--dry-run", action="store_true", help="print one prompt, load no weights")
+    ap.add_argument("--revision", help="Hugging Face commit hash to pin the model (see <output>.run.json)")
     ap.add_argument("--lang", default="bn", choices=["bn", "en"],
                     help="en: say 'English' instead of 'Bangla' in the instruction")
     args = ap.parse_args()
@@ -226,7 +256,8 @@ def main():
     if not todo:
         return
 
-    scorer = Scorer(args.model, args.load_4bit)
+    scorer = Scorer(args.model, args.load_4bit, args.revision)
+    write_run_info(args, scorer, shots)
     # Similar lengths in a batch = less padding = faster.
     todo.sort(key=lambda r: len(r["text"]))
 

@@ -1,0 +1,15 @@
+dataset,model,setting,class_order,P/R/F1 per class ...,macro_f1,accuracy
+BLP,Qwen2.5-7B,zero-shot,aggressive|not aggressive,0.824,0.450,0.582,0.622,0.904,0.737,0.659,0.677
+BLP,Qwen2.5-7B,debias,aggressive|not aggressive,0.819,0.470,0.597,0.628,0.896,0.739,0.668,0.683
+BLP,Qwen2.5-7B,4-shot,aggressive|not aggressive,0.726,0.854,0.785,0.823,0.678,0.743,0.764,0.766
+BLP,Llama-3.1-8B,zero-shot,aggressive|not aggressive,0.775,0.578,0.662,0.663,0.832,0.738,0.700,0.705
+BLP,Llama-3.1-8B,debias,aggressive|not aggressive,0.756,0.602,0.670,0.669,0.806,0.731,0.701,0.704
+BLP,Llama-3.1-8B,4-shot,aggressive|not aggressive,0.638,0.964,0.768,0.926,0.452,0.608,0.688,0.708
+BLP,Gemma-2-9B,zero-shot,aggressive|not aggressive,0.614,0.982,0.755,0.955,0.382,0.546,0.651,0.682
+BLP,Gemma-2-9B,debias,aggressive|not aggressive,0.598,0.986,0.744,0.960,0.336,0.498,0.621,0.661
+BLP,Gemma-2-9B,4-shot,aggressive|not aggressive,0.632,0.968,0.765,0.932,0.436,0.594,0.679,0.702
+BLP,BanglaBERT,fine-tuned,aggressive|not aggressive,0.821,0.854,0.837,0.848,0.814,0.831,0.834,0.834
+SentNoB,Qwen2.5-7B,zero-shot,positive|negative|neutral,0.869,0.510,0.642,0.621,0.686,0.652,0.431,0.582,0.495,0.596,0.593
+SentNoB,Llama-3.1-8B,zero-shot,positive|negative|neutral,0.929,0.250,0.394,0.567,0.810,0.667,0.377,0.505,0.432,0.498,0.523
+SentNoB,Gemma-2-9B,zero-shot,positive|negative|neutral,0.821,0.615,0.703,0.575,0.952,0.717,0.500,0.264,0.345,0.588,0.627
+SentNoB,BanglaBERT,fine-tuned,positive|negative|neutral,0.687,0.865,0.766,0.773,0.876,0.821,0.700,0.385,0.496,0.695,0.723

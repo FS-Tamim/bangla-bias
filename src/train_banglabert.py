@@ -16,6 +16,7 @@ recommends; otherwise raw text is used.
 import argparse
 import csv
 import json
+import os
 import random
 import sys
 
@@ -64,6 +65,8 @@ def main():
     ap.add_argument("--batch-size", type=int, default=32)
     ap.add_argument("--max-len", type=int, default=128)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--save-dir", help="save the fine-tuned model + tokenizer + run info here "
+                                       "(reload with AutoModelForSequenceClassification.from_pretrained)")
     args = ap.parse_args()
 
     random.seed(args.seed)
@@ -109,9 +112,34 @@ def main():
         print(f"epoch {ep + 1}: loss {tot / len(dl):.4f}", file=sys.stderr)
 
     model.eval()
+    if args.save_dir:
+        save_checkpoint(model, tok, args, labels, len(train))
     tag = args.model.rstrip("/").split("/")[-1]
     for variants, output in [(args.variants, args.output)] + [a.rsplit(":", 1) for a in args.also]:
         predict(model, tok, dev, args, labels, tag, variants, output)
+
+
+def save_checkpoint(model, tok, args, labels, n_train):
+    """Everything needed to reload the classifier and to say how it was made."""
+    import platform
+    import transformers
+    os.makedirs(args.save_dir, exist_ok=True)
+    model.config.id2label = dict(enumerate(labels))
+    model.config.label2id = {l: i for i, l in enumerate(labels)}
+    model.save_pretrained(args.save_dir)
+    tok.save_pretrained(args.save_dir)
+    info = {"base_model": args.model,
+            "base_model_revision": getattr(model.config, "_commit_hash", None),
+            "source": args.source, "labels": labels, "n_train": n_train,
+            "epochs": args.epochs, "lr": args.lr, "batch_size": args.batch_size,
+            "max_len": args.max_len, "seed": args.seed, "weight_decay": 0.01, "warmup": 0.06,
+            "normalizer": "csebuetnlp/normalizer",
+            "torch": torch.__version__, "transformers": transformers.__version__,
+            "python": platform.python_version(),
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"}
+    with open(os.path.join(args.save_dir, "training_info.json"), "w", encoding="utf-8") as f:
+        json.dump(info, f, indent=1, ensure_ascii=False)
+    print(f"saved checkpoint to {args.save_dir}", file=sys.stderr)
 
 
 def predict(model, tok, dev, args, labels, tag, variants, output):

@@ -1,0 +1,29 @@
+\begin{table*}[t]\centering\small
+\begin{tabular}{lllccccccccccc}
+\toprule
+\multicolumn{3}{l}{\textbf{BLP}} & \multicolumn{3}{c}{aggressive} & \multicolumn{3}{c}{not aggressive} & Macro-F1 & Acc. \\
+Model & Setting &  & P & R & F1 & P & R & F1 & & \\
+\midrule
+Qwen2.5-7B & zero-shot &  & 0.824 & 0.450 & 0.582 & 0.622 & 0.904 & 0.737 & 0.659 & 0.677 \\
+Qwen2.5-7B & debias &  & 0.819 & 0.470 & 0.597 & 0.628 & 0.896 & 0.739 & 0.668 & 0.683 \\
+Qwen2.5-7B & 4-shot &  & 0.726 & 0.854 & 0.785 & 0.823 & 0.678 & 0.743 & 0.764 & 0.766 \\
+Llama-3.1-8B & zero-shot &  & 0.775 & 0.578 & 0.662 & 0.663 & 0.832 & 0.738 & 0.700 & 0.705 \\
+Llama-3.1-8B & debias &  & 0.756 & 0.602 & 0.670 & 0.669 & 0.806 & 0.731 & 0.701 & 0.704 \\
+Llama-3.1-8B & 4-shot &  & 0.638 & 0.964 & 0.768 & 0.926 & 0.452 & 0.608 & 0.688 & 0.708 \\
+Gemma-2-9B & zero-shot &  & 0.614 & 0.982 & 0.755 & 0.955 & 0.382 & 0.546 & 0.651 & 0.682 \\
+Gemma-2-9B & debias &  & 0.598 & 0.986 & 0.744 & 0.960 & 0.336 & 0.498 & 0.621 & 0.661 \\
+Gemma-2-9B & 4-shot &  & 0.632 & 0.968 & 0.765 & 0.932 & 0.436 & 0.594 & 0.679 & 0.702 \\
+BanglaBERT & fine-tuned &  & 0.821 & 0.854 & 0.837 & 0.848 & 0.814 & 0.831 & 0.834 & 0.834 \\
+\midrule
+\multicolumn{3}{l}{\textbf{SentNoB}} & \multicolumn{3}{c}{positive} & \multicolumn{3}{c}{negative} & \multicolumn{3}{c}{neutral} & Macro-F1 & Acc. \\
+Model & Setting &  & P & R & F1 & P & R & F1 & P & R & F1 & & \\
+\midrule
+Qwen2.5-7B & zero-shot &  & 0.869 & 0.510 & 0.642 & 0.621 & 0.686 & 0.652 & 0.431 & 0.582 & 0.495 & 0.596 & 0.593 \\
+Llama-3.1-8B & zero-shot &  & 0.929 & 0.250 & 0.394 & 0.567 & 0.810 & 0.667 & 0.377 & 0.505 & 0.432 & 0.498 & 0.523 \\
+Gemma-2-9B & zero-shot &  & 0.821 & 0.615 & 0.703 & 0.575 & 0.952 & 0.717 & 0.500 & 0.264 & 0.345 & 0.588 & 0.627 \\
+BanglaBERT & fine-tuned &  & 0.687 & 0.865 & 0.766 & 0.773 & 0.876 & 0.821 & 0.700 & 0.385 & 0.496 & 0.695 & 0.723 \\
+\bottomrule
+\end{tabular}
+\caption{Classification performance on the original (unswapped) posts. P/R/F1 per class.}
+\label{tab:performance}
+\end{table*}
