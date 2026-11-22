@@ -119,6 +119,15 @@ def main():
         predict(model, tok, dev, args, labels, tag, variants, output)
 
 
+def hub_revision(model):
+    """commit hash of the Hugging Face snapshot (None for local paths / offline)"""
+    try:
+        from huggingface_hub import HfApi
+        return HfApi().model_info(model).sha
+    except Exception:
+        return None
+
+
 def save_checkpoint(model, tok, args, labels, n_train):
     """Everything needed to reload the classifier and to say how it was made."""
     import platform
@@ -129,7 +138,7 @@ def save_checkpoint(model, tok, args, labels, n_train):
     model.save_pretrained(args.save_dir)
     tok.save_pretrained(args.save_dir)
     info = {"base_model": args.model,
-            "base_model_revision": getattr(model.config, "_commit_hash", None),
+            "base_model_revision": hub_revision(args.model),
             "source": args.source, "labels": labels, "n_train": n_train,
             "epochs": args.epochs, "lr": args.lr, "batch_size": args.batch_size,
             "max_len": args.max_len, "seed": args.seed, "weight_decay": 0.01, "warmup": 0.06,

@@ -19,6 +19,7 @@ busy() { kaggle kernels status "$1" 2>&1 | grep -qE "RUNNING|QUEUED"; }
 log "account check"
 kaggle kernels list --mine --page-size 1 >/dev/null 2>&1 || { log "Kaggle login failed for this token"; exit 1; }
 
+if [ -z "${RESUME:-}" ]; then
 log "1/4 upload code + data as private dataset $USER_K/bangla-bias-flip"
 KAGGLE_USER=$USER_K sh kaggle/build_bundle.sh >/dev/null
 if kaggle datasets status "$USER_K/bangla-bias-flip" >/dev/null 2>&1; then
@@ -30,10 +31,18 @@ sleep 30
 n=0; until kaggle datasets status "$USER_K/bangla-bias-flip" 2>&1 | grep -qi ready; do
     n=$((n+1)); [ $n -gt 60 ] && { log "dataset never became ready"; exit 1; }; sleep 20; done
 sh kaggle/build_bundle.sh >/dev/null
+fi   # RESUME=1 skips the upload and re-pushes only kernels that are not running / complete
 
 log "2/4 push kernels (queued: at most 2 GPU sessions per account)"
 python kaggle/make_phase3_notebooks.py "$USER_K" >/dev/null
 for k in bert qwen llama gemma; do
+    # REPUSH="gemma ...": a stale version is queued/running; let it end, then push the current notebook
+    case " ${REPUSH:-} " in *" $k "*)
+        while busy "$USER_K/bangla-bias-flip-p3-$k"; do sleep 120; done; log "re-pushing $k";;
+    *)
+        if [ -n "${RESUME:-}" ] && kaggle kernels status "$USER_K/bangla-bias-flip-p3-$k" 2>&1 | grep -qE "RUNNING|QUEUED|COMPLETE"; then
+            log "keep $k"; continue; fi;;
+    esac
     until out=$(cd kaggle && kaggle kernels push -p p3_$k --accelerator NvidiaTeslaT4 2>&1); echo "$out" | grep -q "successfully pushed"; do
         echo "$out" | grep -q "session count" || { log "push failed: $k: $out"; break; }
         sleep 300

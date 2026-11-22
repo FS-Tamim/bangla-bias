@@ -49,10 +49,9 @@ open(f'{W}/env/pip_freeze.txt', 'w').write(subprocess.run([sys.executable, '-m',
 
 SNAPSHOT = r"""
 # exact model snapshot: reload later with --revision <commit>
-from transformers import AutoConfig
+from huggingface_hub import HfApi
 import transformers, torch
-cfg = AutoConfig.from_pretrained(MODEL)
-info = {'model': MODEL, 'revision': cfg._commit_hash, 'transformers': transformers.__version__,
+info = {'model': MODEL, 'revision': HfApi().model_info(MODEL).sha, 'transformers': transformers.__version__,
         'torch': torch.__version__, 'gpu': torch.cuda.get_device_name(0)}
 json.dump(info, open(f"{W}/env/{MODEL.split('/')[-1]}.json", 'w'), indent=1)
 print(info)

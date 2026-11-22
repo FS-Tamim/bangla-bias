@@ -164,6 +164,15 @@ def safe_score(scorer, prompts, labels):
         return safe_score(scorer, prompts[:h], labels) + safe_score(scorer, prompts[h:], labels)
 
 
+def hub_revision(model):
+    """commit hash of the Hugging Face snapshot (None for local paths / offline)"""
+    try:
+        from huggingface_hub import HfApi
+        return HfApi().model_info(model).sha
+    except Exception:
+        return None
+
+
 def write_run_info(args, scorer, shots):
     """<output>.run.json: the exact model snapshot, libraries and prompt behind a prediction file.
     With base_model_revision, `--revision <hash>` reloads the identical weights later."""
@@ -172,7 +181,7 @@ def write_run_info(args, scorer, shots):
     import transformers
     torch = scorer.torch
     info = {"model": args.model,
-            "model_revision": getattr(scorer.model.config, "_commit_hash", None) or args.revision,
+            "model_revision": args.revision or hub_revision(args.model),
             "tokenizer_class": type(scorer.tok).__name__,
             "load_4bit": args.load_4bit, "dtype": str(next(scorer.model.parameters()).dtype),
             "task": args.task, "prompt": args.prompt, "prompt_text": PROMPTS[args.prompt], "lang": LANG,
