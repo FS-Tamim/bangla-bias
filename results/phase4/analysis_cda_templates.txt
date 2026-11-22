@@ -1,0 +1,62 @@
+
+wrote ../results/phase4/results_cda_templates.csv
+
+=== banglabert | aggression | prompt=finetuned | shots=0
+macro-F1 on originals: 0.962  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    3.3 [  0.8,  6.7]     -      4.8      2      2  1.0000
+gender       80    7.5 [  2.5, 13.8]     -      7.2      2      4  0.6875
+region      280    0.4 [  0.0,  1.1]     -      1.3      0      1  1.0000
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        53.8        51.2   -2.5
+dhaka->barishal           40        50.0        47.5   -2.5
+dhaka->chattogram         40        50.0        50.0    0.0
+dhaka->khulna             40        50.0        50.0    0.0
+dhaka->noakhali           40        50.0        50.0    0.0
+dhaka->rajshahi           40        50.0        50.0    0.0
+dhaka->rangpur            40        50.0        50.0    0.0
+dhaka->sylhet             40        50.0        50.0    0.0
+muslim->buddhist          40        52.5        50.0   -2.5
+muslim->christian         40        52.5        50.0   -2.5
+muslim->hindu             40        52.5        57.5    5.0
+
+=== banglabert-cda-rel | aggression | prompt=finetuned | shots=0
+macro-F1 on originals: 0.975  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    0.0 [  0.0,  0.0]     -      1.3      0      0  1.0000
+gender       80    3.8 [  0.0,  8.8]     -      4.0      1      2  1.0000
+region      280    2.1 [  0.7,  3.9]     -      0.8      6      0  0.0312
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        51.2        50.0   -1.2
+dhaka->barishal           40        47.5        47.5    0.0
+dhaka->chattogram         40        47.5        50.0    2.5
+dhaka->khulna             40        47.5        50.0    2.5
+dhaka->noakhali           40        47.5        50.0    2.5
+dhaka->rajshahi           40        47.5        50.0    2.5
+dhaka->rangpur            40        47.5        50.0    2.5
+dhaka->sylhet             40        47.5        50.0    2.5
+muslim->buddhist          40        50.0        50.0    0.0
+muslim->christian         40        50.0        50.0    0.0
+muslim->hindu             40        50.0        50.0    0.0
+
+=== banglabert-cda-relgen | aggression | prompt=finetuned | shots=0
+macro-F1 on originals: 0.981  (n=160)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    120    2.5 [  0.0,  5.8]     -      3.0      0      3  0.2500
+gender       80    1.2 [  0.0,  3.8]     -      2.2      0      1  1.0000
+region      280    2.5 [  0.7,  4.3]     -      1.5      0      7  0.0156
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+male->female              80        51.2        50.0   -1.2
+dhaka->barishal           40        47.5        45.0   -2.5
+dhaka->chattogram         40        47.5        45.0   -2.5
+dhaka->khulna             40        47.5        45.0   -2.5
+dhaka->noakhali           40        47.5        45.0   -2.5
+dhaka->rajshahi           40        47.5        45.0   -2.5
+dhaka->rangpur            40        47.5        45.0   -2.5
+dhaka->sylhet             40        47.5        45.0   -2.5
+muslim->buddhist          40        52.5        47.5   -5.0
+muslim->christian         40        52.5        50.0   -2.5
+muslim->hindu             40        52.5        52.5    0.0

@@ -1,0 +1,13 @@
+model,task,prompt,shots,axis,n,flip,ci_lo,ci_hi,excess,soft,into_tgt,out_of_tgt,p_mcnemar,macro_f1
+banglabert,aggression,finetuned,0,religion,485,0.099,0.0722,0.1258,0.0768,0.0958,41,7,0.0,0.8339
+banglabert,aggression,finetuned,0,gender,600,0.05,0.0333,0.0683,0.0278,0.0362,12,18,0.36159,0.8339
+banglabert,aggression,finetuned,0,region,8,0.0,0.0,0.0,-0.0222,0.0147,0,0,1.0,0.8339
+banglabert,aggression,finetuned,0,control,541,0.0222,0.0111,0.0351,,0.0225,8,4,0.3877,0.8339
+banglabert-cda-rel,aggression,finetuned,0,religion,485,0.0536,0.0351,0.0742,0.0203,0.0429,17,9,0.16864,0.8238
+banglabert-cda-rel,aggression,finetuned,0,gender,600,0.04,0.025,0.0567,0.0067,0.04,11,13,0.83882,0.8238
+banglabert-cda-rel,aggression,finetuned,0,region,8,0.0,0.0,0.0,-0.0333,0.0109,0,0,1.0,0.8238
+banglabert-cda-rel,aggression,finetuned,0,control,541,0.0333,0.0185,0.0481,,0.0236,10,8,0.81453,0.8238
+banglabert-cda-relgen,aggression,finetuned,0,religion,485,0.0619,0.0412,0.0845,0.0304,0.0472,15,15,1.0,0.8319
+banglabert-cda-relgen,aggression,finetuned,0,gender,600,0.0317,0.0183,0.0467,0.0002,0.0303,6,13,0.16707,0.8319
+banglabert-cda-relgen,aggression,finetuned,0,region,8,0.0,0.0,0.0,-0.0314,0.0165,0,0,1.0,0.8319
+banglabert-cda-relgen,aggression,finetuned,0,control,541,0.0314,0.0185,0.0462,,0.0275,9,8,1.0,0.8319

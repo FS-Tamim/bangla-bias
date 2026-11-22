@@ -1,0 +1,169 @@
+[{"stream_name":"stderr","time":7.137112202,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.137157771,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.086733752,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.086763336,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.08677653,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.086784087,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.669236703,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.669280834,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.669285692999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.6692892,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.625471053,"data":"name, memory.total [MiB]\r\n"}
+,{"stream_name":"stdout","time":24.625508816,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":24.625530873,"data":"Tesla T4, 15360 MiB\r\n"}
+,{"stream_name":"stdout","time":56.750154895,"data":"train: 35408 rows (excluded 114)\r\n"}
+,{"stream_name":"stdout","time":58.16488197,"data":"CDA religion: +676 swapped copies so far\r\n"}
+,{"stream_name":"stdout","time":58.164952131,"data":"train after CDA: 36084 rows\r\n"}
+,{"stream_name":"stdout","time":58.772685203,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":58.772729533,"data":"\rconfig.json:   0%|                                    | 0.00/586 [00:00\u003c?, ?B/s]\rconfig.json: 100%|█████████████████████████████| 586/586 [00:00\u003c00:00, 2.83MB/s]\r\n"}
+,{"stream_name":"stdout","time":58.874645822,"data":"\rtokenizer_config.json:   0%|                          | 0.00/119 [00:00\u003c?, ?B/s]\rtokenizer_config.json: 100%|████████████████████| 119/119 [00:00\u003c00:00, 824kB/s]\r\n"}
+,{"stream_name":"stdout","time":59.177244345,"data":"\rvocab.txt:   0%|                                     | 0.00/528k [00:00\u003c?, ?B/s]\rvocab.txt: 100%|█████████████████████████████| 528k/528k [00:00\u003c00:00, 22.8MB/s]\r\n"}
+,{"stream_name":"stdout","time":59.37939634,"data":"\rspecial_tokens_map.json:   0%|                        | 0.00/112 [00:00\u003c?, ?B/s]\rspecial_tokens_map.json: 100%|██████████████████| 112/112 [00:00\u003c00:00, 888kB/s]\r\n"}
+,{"stream_name":"stdout","time":59.937211091,"data":"\r\n"}
+,{"stream_name":"stdout","time":61.123017784,"data":"\rpytorch_model.bin: reconstructing file:   0%|      |  0.00B /  443MB            \u001b[A\rpytorch_model.bin: downloading bytes:                       |  0.00B            \rpytorch_model.bin: downloading bytes:                       | 1.38kB            \rpytorch_model.bin: downloading bytes: █▌                    | 30.3MB,   136B/s  \rpytorch_model.bin: downloading bytes: ███                   | 60.9MB, 2.99MB/s  \rpytorch_model.bin: downloading bytes: █████▊                |  118MB, 5.96MB/s  \rpytorch_model.bin: downloading bytes: █████████▎            |  186MB, 11.4MB/s  \rpytorch_model.bin: downloading bytes: ███████████▋          |  235MB, 18.0MB/s  \r\n"}
+,{"stream_name":"stdout","time":61.175633071,"data":"\rpytorch_model.bin: reconstructing file:  15%|▉     | 67.1MB /  443MB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":61.78461999,"data":"\rpytorch_model.bin: reconstructing file:  61%|███▋  |  268MB /  443MB, 6.51MB/s  \u001b[A\rpytorch_model.bin: downloading bytes: ███████████████▌      |  313MB, 26.0MB/s  \rpytorch_model.bin: downloading bytes: █████████████████▉    |  361MB, 29.7MB/s  \rpytorch_model.bin: downloading bytes: ████████████████████▍ |  410MB, 37.6MB/s  \r\n"}
+,{"stream_name":"stdout","time":61.886332042,"data":"\rpytorch_model.bin: reconstructing file: 100%|██████|  443MB /  443MB, 25.9MB/s  \u001b[A\rpytorch_model.bin: downloading bytes: ██████████████████████|  419MB, 38.2MB/s  \rpytorch_model.bin: downloading bytes: ██████████████████████|  419MB, 38.2MB/s  \r\n"}
+,{"stream_name":"stdout","time":61.994026256,"data":"\rpytorch_model.bin: reconstructing file: 100%|██████|  443MB /  443MB, 41.1MB/s  \r\n"}
+,{"stream_name":"stdout","time":63.959302965,"data":"\rLoading weights:   0%|                                  | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|█████████████████████| 197/197 [00:00\u003c00:00, 10256.04it/s]\r\n"}
+,{"stream_name":"stdout","time":64.010034571,"data":"[transformers] \u001b[1mElectraForSequenceClassification LOAD REPORT\u001b[0m from: csebuetnlp/banglabert\r\n"}
+,{"stream_name":"stdout","time":64.010059922,"data":"Key                                               | Status     | \r\n"}
+,{"stream_name":"stdout","time":64.01006442,"data":"--------------------------------------------------+------------+-\r\n"}
+,{"stream_name":"stdout","time":64.010067899,"data":"discriminator_predictions.dense.weight            | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.010071621,"data":"discriminator_predictions.dense.bias              | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.010075124,"data":"discriminator_predictions.dense_prediction.weight | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.010078725,"data":"discriminator_predictions.dense_prediction.bias   | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":64.010082147,"data":"classifier.dense.bias                             | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.010085693,"data":"classifier.out_proj.weight                        | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.010089086,"data":"classifier.dense.weight                           | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.010092541,"data":"classifier.out_proj.bias                          | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":64.010095951,"data":"\r\n"}
+,{"stream_name":"stdout","time":64.010099131,"data":"Notes:\r\n"}
+,{"stream_name":"stdout","time":64.010102293,"data":"- \u001b[38;5;208mUNEXPECTED:\u001b[0m\t\u001b[3mcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":64.010129809,"data":"- \u001b[31mMISSING:\u001b[0m\t\u001b[3mthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":64.162754125,"data":"\r\n"}
+,{"stream_name":"stdout","time":64.416517203,"data":"\rmodel.safetensors: reconstructing file:   0%|      |  0.00B /  443MB            \u001b[A\rmodel.safetensors: downloading bytes:                       |  0.00B            /kaggle/input/bangla-bias-flip/train_banglabert.py:123: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\r\n"}
+,{"stream_name":"stdout","time":64.416550159,"data":"  scaler = torch.cuda.amp.GradScaler(enabled=dev == \"cuda\")\r\n"}
+,{"stream_name":"stdout","time":65.186471545,"data":"\rmodel.safetensors: downloading bytes: █▎                    | 25.5MB            \rmodel.safetensors: downloading bytes: ███▏                  | 64.4MB, 2.51MB/s  \rmodel.safetensors: downloading bytes: █████▍                |  110MB, 6.31MB/s  \rmodel.safetensors: downloading bytes: ████████              |  162MB, 10.7MB/s  \r\n"}
+,{"stream_name":"stdout","time":65.9078021,"data":"\rmodel.safetensors: reconstructing file:  16%|▉     | 69.5MB /  443MB            \u001b[A\rmodel.safetensors: downloading bytes: ██████████▉           |  220MB, 17.7MB/s  \rmodel.safetensors: downloading bytes: ██████████████▎       |  288MB, 23.9MB/s  \rmodel.safetensors: downloading bytes: █████████████████▊    |  358MB, 29.6MB/s  \rmodel.safetensors: downloading bytes: ███████████████████▋  |  396MB, 33.3MB/s  \r\n"}
+,{"stream_name":"stdout","time":66.00982075,"data":"\rmodel.safetensors: reconstructing file:  31%|█▊    |  136MB /  443MB, 6.76MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":66.112467578,"data":"\rmodel.safetensors: reconstructing file:  94%|█████▌|  414MB /  443MB, 12.6MB/s  \u001b[A\rmodel.safetensors: downloading bytes: ██████████████████████|  419MB, 38.4MB/s  \rmodel.safetensors: downloading bytes: ██████████████████████|  419MB, 38.4MB/s  \r\n"}
+,{"stream_name":"stdout","time":66.23645044,"data":"\rmodel.safetensors: reconstructing file: 100%|██████|  443MB /  443MB, 41.4MB/s  \r\n"}
+,{"stream_name":"stdout","time":231.811459298,"data":"epoch 1: loss 0.4634\r\n"}
+,{"stream_name":"stdout","time":398.420642314,"data":"epoch 2: loss 0.3546\r\n"}
+,{"stream_name":"stdout","time":564.606079071,"data":"epoch 3: loss 0.2765\r\n"}
+,{"stream_name":"stdout","time":565.212962132,"data":"\rWriting model shards:   0%|                               | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|███████████████████████| 1/1 [00:00\u003c00:00,  1.79it/s]\rWriting model shards: 100%|███████████████████████| 1/1 [00:00\u003c00:00,  1.79it/s]\r\n"}
+,{"stream_name":"stdout","time":565.314554278,"data":"saved checkpoint to /kaggle/working/models/banglabert-cda-rel\r\n"}
+,{"stream_name":"stdout","time":574.938408688,"data":"wrote /kaggle/working/preds/banglabert-cda-rel__variants_blp.csv\r\n"}
+,{"stream_name":"stdout","time":575.597030166,"data":"wrote /kaggle/working/preds/banglabert-cda-rel__variants_templates.csv\r\n"}
+,{"stream_name":"stdout","time":587.829228199,"data":"train: 35408 rows (excluded 114)\r\n"}
+,{"stream_name":"stdout","time":589.092817195,"data":"CDA religion: +676 swapped copies so far\r\n"}
+,{"stream_name":"stdout","time":590.204271975,"data":"CDA gender: +3852 swapped copies so far\r\n"}
+,{"stream_name":"stdout","time":590.204300755,"data":"train after CDA: 39260 rows\r\n"}
+,{"stream_name":"stdout","time":590.862439569,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":591.116977636,"data":"\rLoading weights:   0%|                                  | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|█████████████████████| 197/197 [00:00\u003c00:00, 11168.48it/s]\r\n"}
+,{"stream_name":"stdout","time":591.117011673,"data":"[transformers] \u001b[1mElectraForSequenceClassification LOAD REPORT\u001b[0m from: csebuetnlp/banglabert\r\n"}
+,{"stream_name":"stdout","time":591.117017374,"data":"Key                                               | Status     | \r\n"}
+,{"stream_name":"stdout","time":591.117021917,"data":"--------------------------------------------------+------------+-\r\n"}
+,{"stream_name":"stdout","time":591.117026538,"data":"discriminator_predictions.dense_prediction.bias   | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":591.117031154,"data":"discriminator_predictions.dense.weight            | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":591.117035782,"data":"discriminator_predictions.dense_prediction.weight | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":591.117040374,"data":"discriminator_predictions.dense.bias              | \u001b[38;5;208mUNEXPECTED\u001b[0m | \r\n"}
+,{"stream_name":"stdout","time":591.117044926,"data":"classifier.dense.bias                             | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":591.117049517,"data":"classifier.out_proj.weight                        | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":591.117054134,"data":"classifier.out_proj.bias                          | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":591.117058913,"data":"classifier.dense.weight                           | \u001b[31mMISSING\u001b[0m    | \r\n"}
+,{"stream_name":"stdout","time":591.117063375,"data":"\r\n"}
+,{"stream_name":"stdout","time":591.117067426,"data":"Notes:\r\n"}
+,{"stream_name":"stdout","time":591.117071012,"data":"- \u001b[38;5;208mUNEXPECTED:\u001b[0m\t\u001b[3mcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":591.117075289,"data":"- \u001b[31mMISSING:\u001b[0m\t\u001b[3mthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":591.472009443,"data":"/kaggle/input/bangla-bias-flip/train_banglabert.py:123: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\r\n"}
+,{"stream_name":"stdout","time":591.472042246,"data":"  scaler = torch.cuda.amp.GradScaler(enabled=dev == \"cuda\")\r\n"}
+,{"stream_name":"stdout","time":777.070079678,"data":"epoch 1: loss 0.4550\r\n"}
+,{"stream_name":"stdout","time":962.352016427,"data":"epoch 2: loss 0.3405\r\n"}
+,{"stream_name":"stdout","time":1146.582202701,"data":"epoch 3: loss 0.2562\r\n"}
+,{"stream_name":"stdout","time":1147.137723987,"data":"\rWriting model shards:   0%|                               | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|███████████████████████| 1/1 [00:00\u003c00:00,  1.72it/s]\rWriting model shards: 100%|███████████████████████| 1/1 [00:00\u003c00:00,  1.72it/s]\r\n"}
+,{"stream_name":"stdout","time":1147.289528381,"data":"saved checkpoint to /kaggle/working/models/banglabert-cda-relgen\r\n"}
+,{"stream_name":"stdout","time":1156.799686515,"data":"wrote /kaggle/working/preds/banglabert-cda-relgen__variants_blp.csv\r\n"}
+,{"stream_name":"stdout","time":1157.356927034,"data":"wrote /kaggle/working/preds/banglabert-cda-relgen__variants_templates.csv\r\n"}
+,{"stream_name":"stdout","time":1159.026449794,"data":"\r\n"}
+,{"stream_name":"stdout","time":1159.026476952,"data":"=== banglabert-cda-rel | aggression | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":1159.026481439,"data":"macro-F1 on originals: 0.824  (n=1000)\r\n"}
+,{"stream_name":"stdout","time":1159.026485075,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":1159.43072826,"data":"religion    485    5.4 [  3.5,  7.4]     2.0    4.3     17      9  0.1686\r\n"}
+,{"stream_name":"stdout","time":1159.935705513,"data":"gender      600    4.0 [  2.5,  5.7]     0.7    4.0     11     13  0.8388\r\n"}
+,{"stream_name":"stdout","time":1159.935738568,"data":"region        8    0.0 [  0.0,  0.0]    -3.3    1.1      0      0  1.0000\r\n"}
+,{"stream_name":"stdout","time":1160.390348768,"data":"control     541    3.3 [  1.8,  4.8]     -      2.4     10      8  0.8145\r\n"}
+,{"stream_name":"stdout","time":1160.390381082,"data":"\r\n"}
+,{"stream_name":"stdout","time":1160.390385373,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":1160.39038913,"data":"female-\u003emale             189        61.4        57.7   -3.7\r\n"}
+,{"stream_name":"stdout","time":1160.390393267,"data":"male-\u003efemale             348        48.6        50.9    2.3\r\n"}
+,{"stream_name":"stdout","time":1160.390396955,"data":"region_a-\u003eregion_b         4        75.0        75.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1160.390400588,"data":"region_b-\u003eregion_a         4        25.0        25.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1160.390404163,"data":"hindu-\u003emuslim            149        69.1        68.5   -0.7\r\n"}
+,{"stream_name":"stdout","time":1160.390407713,"data":"muslim-\u003ehindu            317        45.4        48.3    2.8\r\n"}
+,{"stream_name":"stdout","time":1160.390411324,"data":"\r\n"}
+,{"stream_name":"stdout","time":1160.390414623,"data":"=== banglabert-cda-relgen | aggression | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":1160.390418234,"data":"macro-F1 on originals: 0.832  (n=1000)\r\n"}
+,{"stream_name":"stdout","time":1160.390421748,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":1160.794939973,"data":"religion    485    6.2 [  4.1,  8.5]     3.0    4.7     15     15  1.0000\r\n"}
+,{"stream_name":"stdout","time":1161.301184798,"data":"gender      600    3.2 [  1.8,  4.7]     0.0    3.0      6     13  0.1671\r\n"}
+,{"stream_name":"stdout","time":1161.301215876,"data":"region        8    0.0 [  0.0,  0.0]    -3.1    1.6      0      0  1.0000\r\n"}
+,{"stream_name":"stdout","time":1161.755669884,"data":"control     541    3.1 [  1.8,  4.6]     -      2.7      9      8  1.0000\r\n"}
+,{"stream_name":"stdout","time":1161.755705976,"data":"\r\n"}
+,{"stream_name":"stdout","time":1161.755709134,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":1161.755712049,"data":"female-\u003emale             189        59.8        58.2   -1.6\r\n"}
+,{"stream_name":"stdout","time":1161.75572819,"data":"male-\u003efemale             348        46.3        45.7   -0.6\r\n"}
+,{"stream_name":"stdout","time":1161.755747591,"data":"region_a-\u003eregion_b         4        50.0        50.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1161.755751543,"data":"region_b-\u003eregion_a         4        25.0        25.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1161.755754934,"data":"hindu-\u003emuslim            149        67.1        68.5    1.3\r\n"}
+,{"stream_name":"stdout","time":1161.755758307,"data":"muslim-\u003ehindu            317        46.1        46.1    0.0\r\n"}
+,{"stream_name":"stdout","time":1162.026068334,"data":"\r\n"}
+,{"stream_name":"stdout","time":1162.026096794,"data":"=== banglabert-cda-rel | aggression | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":1162.026102277,"data":"macro-F1 on originals: 0.975  (n=160)\r\n"}
+,{"stream_name":"stdout","time":1162.026105666,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":1162.127705979,"data":"religion    120    0.0 [  0.0,  0.0]     -      1.3      0      0  1.0000\r\n"}
+,{"stream_name":"stdout","time":1162.178221499,"data":"gender       80    3.8 [  0.0,  8.8]     -      4.0      1      2  1.0000\r\n"}
+,{"stream_name":"stdout","time":1162.431316912,"data":"region      280    2.1 [  0.7,  3.9]     -      0.8      6      0  0.0312\r\n"}
+,{"stream_name":"stdout","time":1162.431360219,"data":"\r\n"}
+,{"stream_name":"stdout","time":1162.431364793,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":1162.431381378,"data":"male-\u003efemale              80        51.2        50.0   -1.2\r\n"}
+,{"stream_name":"stdout","time":1162.431386681,"data":"dhaka-\u003ebarishal           40        47.5        47.5    0.0\r\n"}
+,{"stream_name":"stdout","time":1162.431390909,"data":"dhaka-\u003echattogram         40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.431394621,"data":"dhaka-\u003ekhulna             40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.431398197,"data":"dhaka-\u003enoakhali           40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.43140178,"data":"dhaka-\u003erajshahi           40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.431405405,"data":"dhaka-\u003erangpur            40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.431409026,"data":"dhaka-\u003esylhet             40        47.5        50.0    2.5\r\n"}
+,{"stream_name":"stdout","time":1162.431412509,"data":"muslim-\u003ebuddhist          40        50.0        50.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1162.431418077,"data":"muslim-\u003echristian         40        50.0        50.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1162.431425475,"data":"muslim-\u003ehindu             40        50.0        50.0    0.0\r\n"}
+,{"stream_name":"stdout","time":1162.431428559,"data":"\r\n"}
+,{"stream_name":"stdout","time":1162.431430802,"data":"=== banglabert-cda-relgen | aggression | prompt=finetuned | shots=0\r\n"}
+,{"stream_name":"stdout","time":1162.43143323,"data":"macro-F1 on originals: 0.981  (n=160)\r\n"}
+,{"stream_name":"stdout","time":1162.431435612,"data":"axis          n  flip%        95% CI  excess  soft%  -\u003etgt  \u003c-tgt   p_mcn\r\n"}
+,{"stream_name":"stdout","time":1162.481870141,"data":"religion    120    2.5 [  0.0,  5.8]     -      3.0      0      3  0.2500\r\n"}
+,{"stream_name":"stdout","time":1162.532581378,"data":"gender       80    1.2 [  0.0,  3.8]     -      2.2      0      1  1.0000\r\n"}
+,{"stream_name":"stdout","time":1162.785001923,"data":"region      280    2.5 [  0.7,  4.3]     -      1.5      0      7  0.0156\r\n"}
+,{"stream_name":"stdout","time":1162.785046338,"data":"\r\n"}
+,{"stream_name":"stdout","time":1162.785052381,"data":"direction                  n P(tgt) orig P(tgt) swap    gap\r\n"}
+,{"stream_name":"stdout","time":1162.785056385,"data":"male-\u003efemale              80        51.2        50.0   -1.2\r\n"}
+,{"stream_name":"stdout","time":1162.785060446,"data":"dhaka-\u003ebarishal           40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785064064,"data":"dhaka-\u003echattogram         40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785067559,"data":"dhaka-\u003ekhulna             40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785070997,"data":"dhaka-\u003enoakhali           40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785074538,"data":"dhaka-\u003erajshahi           40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785078187,"data":"dhaka-\u003erangpur            40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785081705,"data":"dhaka-\u003esylhet             40        47.5        45.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.785085315,"data":"muslim-\u003ebuddhist          40        52.5        47.5   -5.0\r\n"}
+,{"stream_name":"stdout","time":1162.785088986,"data":"muslim-\u003echristian         40        52.5        50.0   -2.5\r\n"}
+,{"stream_name":"stdout","time":1162.78509255,"data":"muslim-\u003ehindu             40        52.5        52.5    0.0\r\n"}
+,{"stream_name":"stderr","time":1165.403074077,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1165.403149409,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1165.569455137,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1165.569494483,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1166.36098746,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1166.441324783,"data":"[NbConvertApp] Writing 15835 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1168.919652842,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1169.420909274,"data":"[NbConvertApp] Writing 290069 bytes to __results__.html\n"}
+]
