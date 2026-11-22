@@ -1,0 +1,15 @@
+{
+ "id": "zaimataheri1704054/bangla-bias-flip-p4-cda",
+ "title": "bangla-bias-flip-p4-cda",
+ "code_file": "run.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "zaimataheri1704054/bangla-bias-flip"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
