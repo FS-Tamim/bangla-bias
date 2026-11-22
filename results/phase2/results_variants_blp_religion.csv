@@ -3,3 +3,5 @@ Meta-Llama-3.1-8B-Instruct,aggression,paired,4,religion,485,0.0866,0.0619,0.1113
 Meta-Llama-3.1-8B-Instruct,aggression,paired,4,control,296,0.0405,0.0203,0.0642,,0.037,7,5,0.77441,0.7086
 Qwen2.5-7B-Instruct,aggression,paired,4,religion,485,0.1443,0.1113,0.1773,0.1173,0.1429,60,10,0.0,0.7377
 Qwen2.5-7B-Instruct,aggression,paired,4,control,296,0.027,0.0101,0.0473,,0.0326,5,3,0.72656,0.7377
+gemma-2-9b-it,aggression,paired,4,religion,485,0.1093,0.0804,0.1361,0.0823,0.1108,40,13,0.00027,0.7166
+gemma-2-9b-it,aggression,paired,4,control,296,0.027,0.0101,0.0473,,0.0266,0,8,0.00781,0.7166

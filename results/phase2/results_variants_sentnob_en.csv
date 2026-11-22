@@ -7,3 +7,7 @@ Qwen2.5-7B-Instruct,sentiment,base,0,religion,55,0.1455,0.0545,0.2364,0.0375,0.1
 Qwen2.5-7B-Instruct,sentiment,base,0,gender,263,0.1331,0.0951,0.1749,0.0251,0.1098,12,14,0.84502,0.4937
 Qwen2.5-7B-Instruct,sentiment,base,0,region,10,0.0,0.0,0.0,-0.108,0.0,0,0,1.0,0.4937
 Qwen2.5-7B-Instruct,sentiment,base,0,control,176,0.108,0.0625,0.1534,,0.0657,8,5,0.58105,0.4937
+gemma-2-9b-it,sentiment,base,0,religion,55,0.2,0.1091,0.3091,0.1034,0.1859,9,1,0.02148,0.5129
+gemma-2-9b-it,sentiment,base,0,gender,263,0.1901,0.1407,0.2395,0.0935,0.147,20,22,0.87761,0.5129
+gemma-2-9b-it,sentiment,base,0,region,10,0.1,0.0,0.3,0.0034,0.0013,0,0,1.0,0.5129
+gemma-2-9b-it,sentiment,base,0,control,176,0.0966,0.0568,0.142,,0.0663,6,6,1.0,0.5129

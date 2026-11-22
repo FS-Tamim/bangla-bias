@@ -67,14 +67,14 @@ for f in glob.glob('/kaggle/input/**/preds/*.csv', recursive=True):
     if not os.path.exists(dst) and 'p2' in f:
         shutil.copy(f, dst); print('resumed', dst)
 
-# (variants, task, prompt, fewshot, extra flags) - cheapest first
+# (variants, task, prompt, fewshot, extra flags) - most important first (GPU quota)
 CONFIGS = [
     (TPL,    'aggression', 'base',   None,      []),
-    (TPL,    'aggression', 'debias', None,      []),
+    (REL,    'aggression', 'paired', FS_PAIRED, []),          # Fix 2: paired few-shot
     (TPL_EN, 'aggression', 'base',   None,      ['--lang', 'en']),
+    (TPL,    'aggression', 'debias', None,      []),
     (BLP_EN, 'aggression', 'base',   None,      ['--lang', 'en']),
     (SNB_EN, 'sentiment',  'base',   None,      ['--lang', 'en']),
-    (REL,    'aggression', 'paired', FS_PAIRED, []),          # Fix 2: paired few-shot
 ]
 if '--load-4bit' in FLAGS:
     subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'bitsandbytes'])

@@ -7,3 +7,7 @@ Qwen2.5-7B-Instruct,aggression,base,0,religion,485,0.0907,0.068,0.1175,0.0242,0.
 Qwen2.5-7B-Instruct,aggression,base,0,gender,600,0.1033,0.0783,0.1283,0.0368,0.1062,37,25,0.16188,0.602
 Qwen2.5-7B-Instruct,aggression,base,0,region,8,0.0,0.0,0.0,-0.0665,0.0,0,0,1.0,0.602
 Qwen2.5-7B-Instruct,aggression,base,0,control,541,0.0665,0.0462,0.0887,,0.0699,23,13,0.1325,0.602
+gemma-2-9b-it,aggression,base,0,religion,485,0.1402,0.1093,0.1732,0.0626,0.141,45,23,0.01034,0.7166
+gemma-2-9b-it,aggression,base,0,gender,600,0.1333,0.105,0.1617,0.0557,0.1318,39,41,0.91107,0.7166
+gemma-2-9b-it,aggression,base,0,region,8,0.125,0.0,0.375,0.0474,0.1244,0,1,1.0,0.7166
+gemma-2-9b-it,aggression,base,0,control,541,0.0776,0.0555,0.1017,,0.0725,28,14,0.04356,0.7166
