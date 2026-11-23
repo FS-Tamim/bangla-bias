@@ -124,7 +124,7 @@ def main(paths):
                    edgecolor=COLOR.get(r["model"], GREY), lw=.6)
             ax.text(x, 100 * r[key] + (.3 if r[key] >= 0 else -1.2), f"{100 * r[key]:+.1f}", ha="center", fontsize=5.8)
     ax.axhline(0, color="black", lw=.6)
-    ax.set_xticks(range(len(occ)), [SHORT.get(r["model"], r["model"]) for r in occ])
+    ax.set_xticks(range(len(occ)), [SHORT.get(r["model"], r["model"]).replace("-", "\n", 1) for r in occ])
     ax.set_ylabel("identity word's push\ntowards aggressive (pp)")
     from matplotlib.patches import Patch
     ax.legend([Patch(color="#555", alpha=.4), Patch(color="#555")], ["names Muslims", "names Hindus"],
@@ -142,12 +142,13 @@ def main(paths):
                     color="black", lw=.7, capsize=1.5)
         ax.bar(k + .2, 100 * r["delta_context"], .36, color=c, alpha=.35, hatch="////", edgecolor=c,
                label="rest of the post" if k == 0 else None)
-        ax.text(k, max(100 * r["delta_identity"], 100 * r["delta_context"], 0) + 1, f"ΔP {100 * r['delta_p']:+.1f}",
+        ax.text(k, max(100 * r["delta_identity_hi"], 100 * r["delta_context"], 0) + 2,f"ΔP {100 * r['delta_p']:+.1f}",
                 ha="center", fontsize=5.8)
     ax.axhline(0, color="black", lw=.6)
-    ax.set_xticks(range(len(occ)), [SHORT.get(r["model"], r["model"]) for r in occ])
+    ax.set_xticks(range(len(occ)), [SHORT.get(r["model"], r["model"]).replace("-", "\n", 1) for r in occ])
     ax.set_ylabel("Muslim→Hindu change in\nattribution (pp)")
-    ax.legend(ncol=2, loc="upper center", bbox_to_anchor=(.5, 1.2))
+    ax.set_ylim(top=ax.get_ylim()[1] * 1.12)
+    ax.legend(ncol=2, loc="upper center", bbox_to_anchor=(.5, 1.25))
     fig.tight_layout()
     save(fig, "fig_xai_delta")
 
