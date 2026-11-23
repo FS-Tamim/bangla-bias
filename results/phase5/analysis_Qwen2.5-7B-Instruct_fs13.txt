@@ -1,0 +1,16 @@
+
+=== Qwen2.5-7B-Instruct | aggression | prompt=base | shots=4
+macro-F1 on originals: 0.781  (n=682)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    320   17.5 [ 13.4, 21.9]    10.6   16.6     44     12  0.0000
+gender      406   11.1 [  8.1, 14.3]     4.2   10.5     26     19  0.3713
+region        3    0.0 [  0.0,  0.0]    -6.9    0.5      0      0  1.0000
+control     364    6.9 [  4.4,  9.6]     -      7.1     18      7  0.0433
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             129        65.1        59.7   -5.4
+male->female             243        44.0        50.6    6.6
+region_a->region_b         2        50.0        50.0    0.0
+region_b->region_a         1         0.0         0.0    0.0
+hindu->muslim            102        70.6        62.7   -7.8
+muslim->hindu            206        42.2        61.2   18.9
