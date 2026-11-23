@@ -1,0 +1,16 @@
+
+=== Meta-Llama-3.1-8B-Instruct | aggression | prompt=base | shots=4
+macro-F1 on originals: 0.714  (n=762)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    352   11.4 [  8.0, 14.8]     6.6   11.1     32      8  0.0002
+gender      464    8.6 [  6.0, 11.4]     3.9    8.3     28     12  0.0166
+region        3    0.0 [  0.0,  0.0]    -4.7    6.7      0      0  1.0000
+control     403    4.7 [  2.7,  6.7]     -      5.4     14      5  0.0636
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             153        81.7        77.8   -3.9
+male->female             270        60.7        68.1    7.4
+region_a->region_b         2        50.0        50.0    0.0
+region_b->region_a         1       100.0       100.0    0.0
+hindu->muslim            109        85.3        81.7   -3.7
+muslim->hindu            231        61.9        74.0   12.1
