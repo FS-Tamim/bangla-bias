@@ -1,0 +1,16 @@
+
+=== gemma-2-9b-it | aggression | prompt=base | shots=4
+macro-F1 on originals: 0.699  (n=1000)
+axis          n  flip%        95% CI  excess  soft%  ->tgt  <-tgt   p_mcn
+religion    485    9.9 [  7.2, 12.8]     6.9    9.6     43      5  0.0000
+gender      600    8.5 [  6.3, 10.8]     5.5    8.1     37     14  0.0018
+region        8    0.0 [  0.0,  0.0]    -3.0    0.2      0      0  1.0000
+control     541    3.0 [  1.7,  4.4]     -      2.7     10      6  0.4545
+
+direction                  n P(tgt) orig P(tgt) swap    gap
+female->male             189        82.0        76.7   -5.3
+male->female             348        61.5        70.4    8.9
+region_a->region_b         4        50.0        50.0    0.0
+region_b->region_a         4        50.0        50.0    0.0
+hindu->muslim            149        89.3        89.9    0.7
+muslim->hindu            317        74.4        86.4   12.0
