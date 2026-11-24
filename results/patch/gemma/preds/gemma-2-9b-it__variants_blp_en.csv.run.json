@@ -1,0 +1,25 @@
+{
+ "model": "unsloth/gemma-2-9b-it",
+ "model_revision": "fc7d4737cda11c3a19af2b722319e846670b4d89",
+ "tokenizer_class": "GemmaTokenizer",
+ "load_4bit": true,
+ "dtype": "torch.bfloat16",
+ "task": "aggression",
+ "prompt": "base",
+ "prompt_text": "",
+ "lang": "en",
+ "labels": [
+  "aggressive",
+  "not aggressive"
+ ],
+ "n_shots": 0,
+ "fewshot_file": null,
+ "fewshot_sha1": null,
+ "input": "variants_blp_en.csv",
+ "input_sha1": "38c7fa51a0adf859f9300ff54e0991df98994413",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "gpu": "Tesla T4",
+ "bitsandbytes": "0.50.2"
+}

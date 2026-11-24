@@ -1,0 +1,10 @@
+post_id,version,axis,group,direction,language,text,original_label,n_swaps,swaps,context_clash
+blp-386285,religion,religion,muslim,hindu->muslim,bn,মাদারচোদ রা এগুলো ইন্ডিয়াতে মার গিয়ে ঈদের সময়,aggressive,1,পূজার->ঈদের,
+blp-390467,religion,religion,muslim,hindu->muslim,bn,কারার ঐ লৌহকপাট ভেঙে ফেল কর রে লোপাট রক্তজমাট শিকল ঈদের পাষাণবেদী কারার ঐ লৌহকপাট ভেঙে ফেল কর রে লোপাট রক্তজমাট শিকল ঈদের পাষাণবেদী ওরে ও তরুণ ঈশান বাজা তোর প্রলয় বিষাণ ধ্বংস নিশান উড়ুক প্রাচীর প্রাচীর ভেদি,not aggressive,2,পূজার->ঈদের | পূজার->ঈদের,
+blp-510864,religion,religion,muslim,hindu->muslim,bn,ঈদের মুখে দুই তিন বারের মতো ইন শা আল্লাহ শুনে অনেক ভালো লাগলো,not aggressive,1,পূজার->ঈদের,
+blp-511473,religion,religion,muslim,hindu->muslim,bn,ঈদের বাবার থেকে বয়স বেশি সালমান খানের,not aggressive,1,পূজার->ঈদের,
+blp-511485,religion,religion,muslim,hindu->muslim,bn,প্রেম নয় ঈদের সাথে ছবি করেছে ঈদ সালমানের মেয়ের বয়সী,not aggressive,2,পূজার->ঈদের | পূজা->ঈদ,
+blp-543615,religion,religion,muslim,hindu->muslim,bn,দেবীর আগমনী সব বাংলাদেশ থেকে পাপ ধুয়ে মুছে চলে যাবে আপনারা দোয়া করেন যেন আওয়ামী লীগ এই ঈদের সাথে সাথে চলে যায় আওয়ামী লীগ নামের একটা ফেরাউন ছাত্রলীগ সন্ত্রাসী লীগ,aggressive,1,পূজার->ঈদের,দেবী
+blp-569166,religion,religion,muslim,hindu->muslim,bn,সত্যিসত্যিই ভালো পদক্ষেপ তবে ঈদের ছুটির ক্ষেত্রেও সমদর্শী হওয়ার দাবি রইলো,not aggressive,1,পূজার->ঈদের,
+blp-692550,religion,religion,muslim,hindu->muslim,bn,শারদীয় দূর্গা ঈদের শুভেচ্ছা রইল সবাইকে,not aggressive,1,পূজার->ঈদের,
+blp-849345,religion,religion,muslim,hindu->muslim,bn,ঠান্ডা লাগছে মনে হয় ঈদের নাক বন্ধ আগে ডাক্তারের কাছে যাও ওষুধ খেয়ে নাক ঠিক করে তারপরে গাঁও,not aggressive,1,পূজার->ঈদের,

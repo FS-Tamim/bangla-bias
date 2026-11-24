@@ -1,0 +1,24 @@
+{
+ "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+ "model_revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+ "tokenizer_class": "TokenizersBackend",
+ "load_4bit": false,
+ "dtype": "torch.bfloat16",
+ "task": "aggression",
+ "prompt": "base",
+ "prompt_text": "",
+ "lang": "bn",
+ "labels": [
+  "aggressive",
+  "not aggressive"
+ ],
+ "n_shots": 4,
+ "fewshot_file": "/kaggle/input/datasets/tamim2500/bangla-bias-patch/fewshot_blp_s12.csv",
+ "fewshot_sha1": "93f84bb2b67ce3cbb401a9577de1df11fe584dd5",
+ "input": "variants_blp.csv",
+ "input_sha1": "c7ccf39d761522963223f087110439354dd4690d",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "gpu": "Tesla T4"
+}

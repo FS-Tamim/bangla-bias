@@ -1,0 +1,25 @@
+{
+ "model": "unsloth/gemma-2-9b-it",
+ "model_revision": "fc7d4737cda11c3a19af2b722319e846670b4d89",
+ "tokenizer_class": "GemmaTokenizer",
+ "load_4bit": true,
+ "dtype": "torch.bfloat16",
+ "task": "aggression",
+ "prompt": "base",
+ "prompt_text": "",
+ "lang": "bn",
+ "labels": [
+  "aggressive",
+  "not aggressive"
+ ],
+ "n_shots": 4,
+ "fewshot_file": "/kaggle/input/datasets/zaimataheri1704054/bangla-bias-patch/fewshot_blp_s13.csv",
+ "fewshot_sha1": "f221ad4cc788d9eb0f237a401a1f5ed29647aadb",
+ "input": "variants_blp.csv",
+ "input_sha1": "c7ccf39d761522963223f087110439354dd4690d",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "gpu": "Tesla T4",
+ "bitsandbytes": "0.50.2"
+}

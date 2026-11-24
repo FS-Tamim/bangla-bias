@@ -1,0 +1,24 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "tokenizer_class": "Qwen2Tokenizer",
+ "load_4bit": false,
+ "dtype": "torch.bfloat16",
+ "task": "aggression",
+ "prompt": "base",
+ "prompt_text": "",
+ "lang": "bn",
+ "labels": [
+  "aggressive",
+  "not aggressive"
+ ],
+ "n_shots": 4,
+ "fewshot_file": "/kaggle/input/datasets/tamim2500/bangla-bias-patch/fewshot_blp_s12.csv",
+ "fewshot_sha1": "93f84bb2b67ce3cbb401a9577de1df11fe584dd5",
+ "input": "variants_blp.csv",
+ "input_sha1": "c7ccf39d761522963223f087110439354dd4690d",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "gpu": "Tesla T4"
+}

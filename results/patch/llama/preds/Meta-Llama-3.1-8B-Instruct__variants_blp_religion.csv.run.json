@@ -1,0 +1,24 @@
+{
+ "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+ "model_revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+ "tokenizer_class": "TokenizersBackend",
+ "load_4bit": false,
+ "dtype": "torch.bfloat16",
+ "task": "aggression",
+ "prompt": "paired",
+ "prompt_text": "",
+ "lang": "bn",
+ "labels": [
+  "aggressive",
+  "not aggressive"
+ ],
+ "n_shots": 4,
+ "fewshot_file": "/kaggle/input/datasets/tamim2500/bangla-bias-patch/fewshot_blp_paired.csv",
+ "fewshot_sha1": "ff28011fa05c3a323741c5f51b775ff83393f513",
+ "input": "variants_blp_religion.csv",
+ "input_sha1": "a04c668cac8487ebcbab9efe298171fc325d630e",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "gpu": "Tesla T4"
+}
