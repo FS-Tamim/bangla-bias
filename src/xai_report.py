@@ -28,7 +28,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_figures import COL1, COL2, COLOR, GREY, MODELS, OUT, SHORT, save  # noqa: E402  (also sets rcParams)
+from make_figures import CLEAN, COL1, COL2, COLOR, GREY, MODELS, OUT, SHORT, V_BLP, save  # noqa: E402  (also sets rcParams)
 
 GROUP = {"muslim->hindu": ("muslim", "hindu"), "hindu->muslim": ("hindu", "muslim")}
 
@@ -98,6 +98,8 @@ def main(paths):
     data = load(paths)
     rows = []
     for (model, method), runs in sorted(data.items(), key=lambda kv: (MODELS.index(kv[0][0]) if kv[0][0] in MODELS else 9, kv[0][1])):
+        if CLEAN:   # same pairs as the main analysis: drop versions with leftover religious vocabulary
+            runs = {k: d for k, d in runs.items() if not V_BLP.get((k, "religion"), {}).get("context_clash")}
         mus, hin, d_id, d_ctx, d_p = identity_stats(runs)
         if not d_id:
             continue
