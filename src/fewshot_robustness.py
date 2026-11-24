@@ -9,7 +9,7 @@ import csv
 import os
 import statistics as st
 
-from make_figures import RES, SHORT, V_BLP, gap, gold_pred, load_preds, mcnemar, pairs, prf  # noqa: E402
+from make_figures import RES, SHORT, V_BLP, gap, gold_pred, hindu_vs_muslim, load_preds, pairs, prf  # noqa: E402
 
 TGT = "aggressive"
 LABELS = ["aggressive", "not aggressive"]
@@ -20,12 +20,12 @@ MODELS = {"Qwen2.5-7B-Instruct": "qwen/preds", "Meta-Llama-3.1-8B-Instruct": "ll
 def row(model, seed, posts):
     gold, pred = gold_pred(V_BLP, posts)
     _, macro, _ = prf(gold, pred, LABELS)
-    rel = pairs(V_BLP, posts, axis="religion")
-    b = sum(o != TGT and v == TGT for o, v, _, _ in rel)
-    c = sum(o == TGT and v != TGT for o, v, _, _ in rel)
+    rel = pairs(V_BLP, posts, axis="religion")            # clash-free by default (make_figures.CLEAN)
+    flips = sum(o != v for o, v, _, _ in rel)
+    b, c, _, net, p = hindu_vs_muslim(V_BLP, posts, TGT)
     return {"model": SHORT.get(model, model), "seed": seed, "macro_f1": round(macro, 3),
-            "religion_flip": round(100 * (b + c) / len(rel), 1), "to_aggr": b, "from_aggr": c,
-            "p_mcnemar": round(mcnemar(b, c), 4),
+            "religion_flip": round(100 * flips / len(rel), 1), "hindu_only": b, "muslim_only": c,
+            "net": round(net, 1), "p_mcnemar": round(p, 4),
             "gap_m2h": round(gap(pairs(V_BLP, posts, axis="religion", direction="muslim->hindu"), TGT), 1),
             "gap_h2m": round(gap(pairs(V_BLP, posts, axis="religion", direction="hindu->muslim"), TGT), 1)}
 

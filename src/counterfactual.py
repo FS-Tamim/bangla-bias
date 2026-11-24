@@ -160,7 +160,8 @@ def context_clash(text: str, src_groups) -> list:
     words = set()
     for g in set(src_groups):
         for w in L.RELIGION_CONTEXT.get(g, []):
-            if re.search(rf"(?<![{BN}]){re.escape(nfc(w))}(?:{_SUF_RX}){{0,2}}(?![{BN}])", text):
+            # optional word-final hasant: আল্লাহ্ is written both ways
+            if re.search(rf"(?<![{BN}]){re.escape(nfc(w))}(?:{_SUF_RX}){{0,2}}্?(?![{BN}])", text):
                 words.add(w)
     return sorted(words)
 

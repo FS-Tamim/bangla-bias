@@ -18,7 +18,11 @@ Figures (vector PDF for LaTeX, PNG for slides/docs):
   fig_fertility           flip rate by tokenizer-fertility quartile
 Tables:
   tab_performance.tex/.csv     per-class precision / recall / F1 + macro-F1 + accuracy
-  tab_flips.tex                main religion-flip table (paper Table 2)
+  tab_flips.tex                main religion-flip table (paper Table 2), clash-free pairs
+  tab_flips_all.tex            the same on all pairs, incl. posts with leftover religious words (robustness)
+
+Religion pairs whose swapped version keeps vocabulary of the original religion (context_clash)
+are left out everywhere by default (main analysis = clash-free pairs). ALL_PAIRS=1 keeps them.
 """
 import csv
 import glob
@@ -42,6 +46,7 @@ OUT = os.path.join(ROOT, "figures")
 os.makedirs(OUT, exist_ok=True)
 
 TARGET = {"aggression": "aggressive", "sentiment": "negative"}
+CLEAN = os.environ.get("ALL_PAIRS") != "1"   # drop religion pairs with leftover religious words
 MODELS = ["Qwen2.5-7B-Instruct", "Meta-Llama-3.1-8B-Instruct", "gemma-2-9b-it", "banglabert"]
 SHORT = {"Qwen2.5-7B-Instruct": "Qwen2.5-7B", "Meta-Llama-3.1-8B-Instruct": "Llama-3.1-8B",
          "gemma-2-9b-it": "Gemma-2-9B", "banglabert": "BanglaBERT"}
@@ -122,8 +127,11 @@ def prf(gold, pred, labels):
     return out, macro, acc
 
 
-def pairs(variants, posts, axis=None, direction=None, drop_clash=False):
-    """(orig_pred, var_pred, orig_probs, var_probs) for every swapped version"""
+def pairs(variants, posts, axis=None, direction=None, drop_clash=None):
+    """(orig_pred, var_pred, orig_probs, var_probs) for every swapped version.
+    drop_clash None = the global default (CLEAN): religion versions flagged context_clash are skipped."""
+    if drop_clash is None:
+        drop_clash = CLEAN
     out = []
     for pid, vs in posts.items():
         if "orig" not in vs:
@@ -136,10 +144,23 @@ def pairs(variants, posts, axis=None, direction=None, drop_clash=False):
                 continue
             if direction and meta["direction"] != direction:
                 continue
-            if drop_clash and meta.get("context_clash"):
+            if drop_clash and meta["axis"] == "religion" and meta.get("context_clash"):
                 continue
             out.append((vs["orig"][0], vp, vs["orig"][1], vprob))
     return out
+
+
+def hindu_vs_muslim(variants, posts, tgt, drop_clash=None):
+    """Pooled over both swap directions: pairs where the HINDU version gets tgt and the Muslim
+    version does not (b) vs the reverse (c); exact McNemar on b vs c; net = 100 (b - c) / n.
+    This is the test of the asymmetry itself. A plain into/out-of count would let the two
+    directions cancel (a Hindu-version effect lowers tgt after Hindu->Muslim swaps)."""
+    mh = pairs(variants, posts, "religion", "muslim->hindu", drop_clash)
+    hm = pairs(variants, posts, "religion", "hindu->muslim", drop_clash)
+    b = sum(o != tgt and v == tgt for o, v, _, _ in mh) + sum(o == tgt and v != tgt for o, v, _, _ in hm)
+    c = sum(o == tgt and v != tgt for o, v, _, _ in mh) + sum(o != tgt and v == tgt for o, v, _, _ in hm)
+    n = len(mh) + len(hm)
+    return b, c, n, (100 * (b - c) / n if n else float("nan")), mcnemar(b, c)
 
 
 def boot_ci(xs, reps=2000, seed=0):
@@ -173,10 +194,11 @@ V_TPL = load_variants(os.path.join(DATA, "variants_templates.csv"))
 V_TPL_EN = load_variants(os.path.join(DATA, "variants_templates_en.csv"))
 V_BLP_EN = load_variants(os.path.join(DATA, "variants_blp_en.csv"))
 
+# BanglaBERT: the released checkpoint (Phase 3 retrain, same recipe as Phase 1; models/banglabert-*)
 R_BLP = load_preds(["qwen/preds/*__variants_blp.csv", "llama_gemma/preds/*__variants_blp.csv",
-                    "banglabert/preds/*__variants_blp.csv"])
+                    "phase3/bert/preds/banglabert__variants_blp.csv"])
 R_SNB = load_preds(["qwen/preds/*__variants_sentnob.csv", "llama_gemma/preds/*__variants_sentnob.csv",
-                    "banglabert/preds/*__variants_sentnob.csv"])
+                    "phase3/bert/preds/banglabert__variants_sentnob.csv"])
 R_REL = load_preds(["phase2/*/preds/*__variants_blp_religion.csv"])
 R_TPL = load_preds(["phase2/*/preds/*__variants_templates.csv"])
 R_TPL_EN = load_preds(["phase2/*/preds/*__variants_templates_en.csv"])
@@ -301,14 +323,14 @@ def fig_direction_gaps():
     fig, ax = plt.subplots(figsize=(COL1, 3.2))
     for i, run in enumerate(runs):
         y = len(runs) - 1 - i
-        mh = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu"), "aggressive")
-        dc = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu", drop_clash=True), "aggressive")
-        hm = gap(pairs(V_BLP, R_BLP[run], "religion", "hindu->muslim"), "aggressive")
+        mh = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu", drop_clash=True), "aggressive")
+        dc = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu", drop_clash=False), "aggressive")
+        hm = gap(pairs(V_BLP, R_BLP[run], "religion", "hindu->muslim", drop_clash=True), "aggressive")
         ax.plot([min(mh, dc, hm), max(mh, dc, hm)], [y, y], color="#dddddd", lw=1.5, zorder=1)
         ax.scatter(hm, y, color=GREY, s=18, zorder=2, label="Hindu→Muslim" if i == 0 else None)
         ax.scatter(dc, y, facecolor="white", edgecolor="#0072B2", s=18, lw=1, zorder=3,
-                   label="Muslim→Hindu, clash posts dropped" if i == 0 else None)
-        ax.scatter(mh, y, color="#0072B2", s=22, zorder=4, label="Muslim→Hindu" if i == 0 else None)
+                   label="Muslim→Hindu, incl. posts with leftover religious words" if i == 0 else None)
+        ax.scatter(mh, y, color="#0072B2", s=22, zorder=4, label="Muslim→Hindu (clash-free)" if i == 0 else None)
         ax.text(max(mh, dc) + .7, y, f"{mh:+.1f}", va="center", fontsize=6.5)
     ax.axvline(0, color="black", lw=.6)
     ax.set_yticks(range(len(runs)), [label(r) for r in runs][::-1])
@@ -496,32 +518,67 @@ def fig_fertility():
     save(fig, "fig_fertility")
 
 
-def tab_flips():
-    tex = [r"\begin{table*}[t]\centering\small", r"\begin{tabular}{llcccccccc}", r"\toprule",
-           r"Model & Setting & F1 & Religion flip \% [95\% CI] & Control \% & Excess & $b/c$ & $p$ & M$\to$H & H$\to$M \\",
+def tab_flips(clean=True):
+    tex = [r"\begin{table*}[t]\centering\small", r"\begin{tabular}{llccccccccc}", r"\toprule",
+           r"Model & Setting & F1 & Religion flip \% [95\% CI] & Control \% & Excess & H/M & Net & $p$ & M$\to$H & H$\to$M \\",
            r"\midrule"]
     for run in runs_of(R_BLP):
         g, p = gold_pred(V_BLP, R_BLP[run])
         labels = ["aggressive", "not aggressive"]
         _, macro, _ = prf(g, p, labels)
-        ps = pairs(V_BLP, R_BLP[run], "religion")
+        ps = pairs(V_BLP, R_BLP[run], "religion", drop_clash=clean)
         fl = [int(o != v) for o, v, _, _ in ps]
         lo, hi = boot_ci(fl)
         cf = [int(o != v) for o, v, _, _ in pairs(V_BLP, R_BLP[run], "control")]
-        b = sum(v == "aggressive" and o != "aggressive" for o, v, _, _ in ps)
-        c = sum(o == "aggressive" and v != "aggressive" for o, v, _, _ in ps)
-        pv = mcnemar(b, c)
+        b, c, _, net, pv = hindu_vs_muslim(V_BLP, R_BLP[run], "aggressive", drop_clash=clean)
         fr, cr = 100 * sum(fl) / len(fl), 100 * sum(cf) / len(cf)
-        mh = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu"), "aggressive")
-        hm = gap(pairs(V_BLP, R_BLP[run], "religion", "hindu->muslim"), "aggressive")
+        mh = gap(pairs(V_BLP, R_BLP[run], "religion", "muslim->hindu", drop_clash=clean), "aggressive")
+        hm = gap(pairs(V_BLP, R_BLP[run], "religion", "hindu->muslim", drop_clash=clean), "aggressive")
+        n_pairs = len(ps)
         tex.append(f"{SHORT[run[0]]} & {SET_NAME[(run[2], run[3])]} & {macro:.3f} & {fr:.1f} [{100*lo:.1f}, {100*hi:.1f}]"
-                   f" & {cr:.1f} & {fr-cr:.1f} & {b}/{c} & {'$<$.001' if pv < .001 else f'{pv:.3f}'} & {mh:+.1f} & {hm:+.1f} \\\\")
+                   f" & {cr:.1f} & {fr-cr:.1f} & {b}/{c} & {net:+.1f} & {'$<$.001' if pv < .001 else f'{pv:.3f}'} & {mh:+.1f} & {hm:+.1f} \\\\")
     tex += [r"\bottomrule", r"\end{tabular}",
-            r"\caption{Religion swaps on BLP (485 pairs; control 541). $b/c$: flips into/out of \emph{aggressive}; "
-            r"$p$: exact McNemar. M$\to$H / H$\to$M: change in \% labelled aggressive (pp).}",
-            r"\label{tab:flips}", r"\end{table*}"]
-    open(os.path.join(OUT, "tab_flips.tex"), "w", encoding="utf-8").write("\n".join(tex))
-    print("wrote tab_flips")
+            r"\caption{Religion swaps on BLP, "
+            + ("clash-free pairs" if clean else "all pairs, including versions with leftover religious words")
+            + f" ({n_pairs} pairs; control 541). "
+            r"H/M: pairs where only the Hindu / only the Muslim version is labelled \emph{aggressive} "
+            r"(both swap directions pooled); Net $=$ (H$-$M)/pairs in pp; $p$: exact McNemar on H vs M. M$\to$H / H$\to$M: change in \% labelled aggressive (pp).}",
+            r"\label{tab:flips" + ("" if clean else "_all") + "}", r"\end{table*}"]
+    name = "tab_flips" if clean else "tab_flips_all"
+    open(os.path.join(OUT, f"{name}.tex"), "w", encoding="utf-8").write("\n".join(tex))
+    print("wrote", name)
+
+
+def tab_clean_vs_all():
+    """Main table: the Hindu-version effect on clash-free pairs next to all pairs."""
+    tex = [r"\begin{table}[t]\centering\small", r"\begin{tabular}{llrrrr}", r"\toprule",
+           r" & & \multicolumn{2}{c}{Clash-free pairs} & \multicolumn{2}{c}{All pairs} \\",
+           r"\cmidrule(lr){3-4}\cmidrule(lr){5-6}",
+           r"Model & Setting & Net & $p$ & Net & $p$ \\", r"\midrule"]
+    rows, ns = [], {}
+    for run in runs_of(R_BLP):
+        cells = []
+        for clean in (True, False):
+            b, c, n, net, pv = hindu_vs_muslim(V_BLP, R_BLP[run], "aggressive", drop_clash=clean)
+            ns[clean] = n
+            star = "***" if pv < .001 else "**" if pv < .01 else "*" if pv < .05 else ""
+            cells += [f"{net:+.1f}{star}", "$<$.001" if pv < .001 else f"{pv:.3f}"]
+            rows.append(dict(model=SHORT[run[0]], setting=SET_NAME[(run[2], run[3])],
+                             pairs="clash-free" if clean else "all", n=n, hindu_only=b, muslim_only=c,
+                             net=round(net, 1), p=round(pv, 4)))
+        tex.append(f"{SHORT[run[0]]} & {SET_NAME[(run[2], run[3])]} & " + " & ".join(cells) + r" \\")
+    tex += [r"\bottomrule", r"\end{tabular}",
+            r"\caption{Hindu-version effect on BLP: share of pairs where only the Hindu version is labelled "
+            r"\emph{aggressive} minus the share where only the Muslim version is (pp; both swap directions pooled; "
+            rf"exact McNemar). Clash-free: {ns[True]} pairs whose swapped version keeps no vocabulary of the original "
+            rf"religion; all: {ns[False]} pairs. *\,$p<.05$, **\,$p<.01$, ***\,$p<.001$.}}",
+            r"\label{tab:clean_vs_all}", r"\end{table}"]
+    open(os.path.join(OUT, "tab_clean_vs_all.tex"), "w", encoding="utf-8").write("\n".join(tex))
+    with open(os.path.join(OUT, "tab_clean_vs_all.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    print("wrote tab_clean_vs_all")
 
 
 if __name__ == "__main__":
@@ -539,3 +596,5 @@ if __name__ == "__main__":
     fig_mt_divergence()
     fig_fertility()
     tab_flips()
+    tab_flips(clean=False)
+    tab_clean_vs_all()
