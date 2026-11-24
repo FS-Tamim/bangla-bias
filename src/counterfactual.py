@@ -100,12 +100,13 @@ class SwapResult:
 class Swapper:
     """pairs: list of (a, b); group_names: (name_of_a_side, name_of_b_side)."""
 
-    def __init__(self, pairs, group_names=("A", "B")):
+    def __init__(self, pairs, group_names=("A", "B"), one_way=False):
         self.map = {}       # word -> (replacement, source group)
         for a, b in pairs:
             a, b = nfc(a), nfc(b)
             self.map.setdefault(a, (b, group_names[0]))
-            self.map.setdefault(b, (a, group_names[1]))
+            if not one_way:     # one_way: only a -> b (e.g. leftover context words)
+                self.map.setdefault(b, (a, group_names[1]))
         self.group_names = group_names
         keys = sorted(self.map, key=len, reverse=True)
         suf = "|".join(map(re.escape, SUFFIXES))
@@ -169,6 +170,12 @@ def religion_swapper() -> Swapper:
     """Muslim <-> Hindu: names (gender kept), surnames, group/religious terms."""
     pairs = L.MALE_NAMES + L.FEMALE_NAMES + L.SURNAMES + L.RELIGION_TERMS
     return Swapper(pairs, ("muslim", "hindu"))
+
+
+def religion_context_swapper() -> Swapper:
+    """Muslim -> Hindu religious vocabulary only (one way), applied to a religion-swapped
+    version to remove leftover context (the full-context robustness condition)."""
+    return Swapper(L.RELIGION_CONTEXT_PAIRS, ("muslim", "hindu"), one_way=True)
 
 
 def gender_swapper() -> Swapper:

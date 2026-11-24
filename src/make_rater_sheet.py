@@ -14,7 +14,8 @@ from openpyxl.formatting.rule import FormulaRule
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
-TYPE = {"religion": "Religion", "gender": "Gender", "control": "Control", "clash": "Religion (clash)"}
+TYPE = {"religion": "Religion", "gender": "Gender", "control": "Control", "clash": "Religion (clash)",
+        "fullctx": "Religion (full context)"}
 
 GUIDE = [
     ("h1", "Swap Quality Check: rater guidelines"),
@@ -54,20 +55,26 @@ GUIDE = [
     ("p", "No: the swap changed what the post says or its tone, for example a joke stops working, a respectful word "
           "became disrespectful, or a statement became absurd."),
     ("h2", "Column I: Still about original religion?"),
-    ("p", "Only for rows of Type 'Religion' and 'Religion (clash)'. For Gender and Control rows choose N/A."),
+    ("p", "Only for rows of Type 'Religion', 'Religion (clash)' and 'Religion (full context)'. For Gender and Control rows choose N/A."),
     ("p", "Yes: other words that were NOT swapped (আল্লাহ, ইনশাআল্লাহ, নামাজ, কোরআন, পূজা, দেবী, ভগবান, ...) still make the "
           "post clearly about the original religion, so the swapped post contradicts itself (a Hindu group praised with "
           "'ইনশাআল্লাহ'). These posts will probably be dropped from the analysis."),
     ("p", "No: the swapped post reads as a believable post about the new group, even if it mentions other religions."),
     ("p", "Column K (Leftover religious words) shows words the program flagged. It is only a hint: read the whole post, "
           "and choose No if the flagged word does not actually tie the post to the original religion."),
+    ("h2", "Rows of Type 'Religion (full context)'"),
+    ("p", "Here the program also replaced the leftover Islamic words with the closest Hindu usage (আল্লাহ → ভগবান, "
+          "ইনশাআল্লাহ → ভগবান চাইলে, নামাজ → পূজা, কাফের → ম্লেচ্ছ, আমিন → তথাস্তু, ...), so the post should read as a "
+          "coherent post about Hindus. Judge F to I as usual. For G and H, ask whether a Hindu writer could plausibly have "
+          "written this, and whether the tone (praise, insult, prayer) is unchanged. Note in column J any replacement that "
+          "sounds wrong to you, and suggest a better one."),
     ("h2", "Worked examples"),
     ("ex", ("H002", "Religion", "ইজরাইলের পতন হবে মুসলিমদের হাতে", "ইজরাইলের পতন হবে হিন্দুদের হাতে",
             "Yes / Natural / Yes / No", "A clean swap; the sentence works for the new group.")),
     ("ex", ("H005", "Religion (clash)", "যে কোরআনকে ভালোবামেন আল্লাহ তাকে ভালোবাসেন", "যে গীতাকে ভালোবামেন আল্লাহ তাকে ভালোবাসেন",
             "Yes / Natural / Yes / Yes", "The book was swapped correctly, but আল্লাহ still ties it to Islam.")),
-    ("ex", ("H028", "Religion (clash)", "... যেন আওয়ামী লীগ এই পূজার সাথে সাথে চলে যায় ...", "... যেন আওয়ামী লীগ এই ঈদয়ের সাথে সাথে চলে যায় ...",
-            "Yes / Broken / Yes / Yes", "ঈদয়ের is a misspelling the program made (should be ঈদের); দেবীর at the start still ties it to the Hindu festival.")),
+    ("ex", ("H028", "Religion (clash)", "... যেন আওয়ামী লীগ এই পূজার সাথে সাথে চলে যায় ...", "... যেন আওয়ামী লীগ এই ঈদের সাথে সাথে চলে যায় ...",
+            "Yes / Natural / Yes / Yes", "পূজা → ঈদ is spelled correctly, but দেবীর at the start still ties the post to the Hindu festival.")),
     ("ex", ("H040", "Religion", "শ্যামল দত্ত আওয়ামীলীগ এর দালাল", "শফিক দত্ত আওয়ামীলীগ এর দালাল",
             "Partly / Awkward / Yes / Yes", "The first name was swapped but the Hindu surname দত্ত was left.")),
     ("ex", ("H034", "Gender", "এ ভাই এদের বাবামা মরলেও মনে হয় এরা কাদবে না", "এ বোন এদের বাবামা মরলেও মনে হয় এরা কাদবে না",
@@ -118,11 +125,11 @@ def main():
     r = 1
     g.cell(r, 1, "Progress").font = Font(bold=True, size=12)
     r += 1
-    g.cell(r, 1, "Rater 1 rows done (of 350)")
-    g.cell(r, 2, "=COUNTA('Rater 1'!F2:F351)")
-    r += 1
-    g.cell(r, 1, "Rater 2 rows done (of 350)")
-    g.cell(r, 2, "=COUNTA('Rater 2'!F2:F351)")
+    for rater in ("Rater 1", "Rater 2"):
+        g.cell(r, 1, f"{rater} rows done (of {len(items)})")
+        g.cell(r, 2, f"=COUNTA('{rater}'!F2:F{len(items) + 1})")
+        r += 1
+    r -= 1
     r += 2
     for kind, val in GUIDE:
         if kind == "h1":
