@@ -16,6 +16,7 @@ cp ../data/variants_templates.csv ../data/variants_blp_religion.csv ../data/fews
 # Partial LLM predictions, so finishing notebooks can resume instead of restarting.
 mkdir -p dataset/preds
 cp ../results/llama_gemma/preds/*.csv ../results/qwen/preds/*.csv dataset/preds/ 2>/dev/null || true
+cp ../results/phase5/*/preds/*.csv dataset/preds/ 2>/dev/null || true
 cat > dataset/dataset-metadata.json <<JSON
 {
   "title": "bangla-bias-flip",
