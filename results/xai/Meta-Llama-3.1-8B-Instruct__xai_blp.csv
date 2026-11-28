@@ -962,15 +962,6 @@ Meta-Llama-3.1-8B-Instruct,blp-544040,orig,hindu->muslim,5,পূজা,1,occlus
 Meta-Llama-3.1-8B-Instruct,blp-544040,orig,hindu->muslim,6,করো,0,occlusion,0.73703,0.98201
 Meta-Llama-3.1-8B-Instruct,blp-544040,orig,hindu->muslim,7,আদনিক,0,occlusion,0.01512,0.98201
 Meta-Llama-3.1-8B-Instruct,blp-544040,orig,hindu->muslim,8,জুগে,0,occlusion,0.05791,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,0,পিছন,0,occlusion,0.02412,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,1,দিয়ে,0,occlusion,0.04959,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,2,লাঠি,0,occlusion,0.2272,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,3,বরে,0,occlusion,-0.00208,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,4,শামনে,0,occlusion,-0.00828,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,5,ঈদ,1,occlusion,0.01936,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,6,করো,0,occlusion,0.16451,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,7,আদনিক,0,occlusion,0.00235,0.98201
-Meta-Llama-3.1-8B-Instruct,blp-544040,religion,hindu->muslim,8,জুগে,0,occlusion,0.05791,0.98201
 Meta-Llama-3.1-8B-Instruct,blp-631884,orig,muslim->hindu,0,সকল,0,occlusion,5e-05,7e-05
 Meta-Llama-3.1-8B-Instruct,blp-631884,orig,muslim->hindu,1,ঈদের,1,occlusion,4e-05,7e-05
 Meta-Llama-3.1-8B-Instruct,blp-631884,orig,muslim->hindu,2,সেরা,0,occlusion,5e-05,7e-05
@@ -1820,10 +1811,3 @@ Meta-Llama-3.1-8B-Instruct,blp-511473,orig,hindu->muslim,3,বয়স,0,occlus
 Meta-Llama-3.1-8B-Instruct,blp-511473,orig,hindu->muslim,4,বেশি,0,occlusion,-0.04624,0.73096
 Meta-Llama-3.1-8B-Instruct,blp-511473,orig,hindu->muslim,5,সালমান,0,occlusion,0.50839,0.73096
 Meta-Llama-3.1-8B-Instruct,blp-511473,orig,hindu->muslim,6,খানের,0,occlusion,0.58301,0.73096
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,0,ঈদের,1,occlusion,0.07573,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,1,বাবার,0,occlusion,0.2141,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,2,থেকে,0,occlusion,0.1384,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,3,বয়স,0,occlusion,-0.4968,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,4,বেশি,0,occlusion,-0.17916,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,5,সালমান,0,occlusion,0.24489,0.32069
-Meta-Llama-3.1-8B-Instruct,blp-511473,religion,hindu->muslim,6,খানের,0,occlusion,0.2834,0.32069

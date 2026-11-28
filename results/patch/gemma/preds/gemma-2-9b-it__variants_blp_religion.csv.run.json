@@ -16,7 +16,7 @@
  "fewshot_file": "/kaggle/input/datasets/zaimataheri1704054/bangla-bias-patch/fewshot_blp_paired.csv",
  "fewshot_sha1": "ff28011fa05c3a323741c5f51b775ff83393f513",
  "input": "variants_blp_religion.csv",
- "input_sha1": "a04c668cac8487ebcbab9efe298171fc325d630e",
+ "input_sha1": "29cd38f3c3ba986fe348ab06d1746cc8077263f3",
  "torch": "2.11.0+cu130",
  "transformers": "5.20.2",
  "python": "3.13.16",

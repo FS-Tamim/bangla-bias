@@ -28,7 +28,9 @@ for j in $JOBS; do
     case " $done_users " in *" $u "*) ;; *)
         log "upload patch data ($u)"; upload kaggle/patch_dataset "$u" bangla-bias-patch || { log "upload failed $u"; exit 1; }
         done_users="$done_users $u";; esac
-    if [ "$k" = bert ]; then
+    if [ "$k" = bert ] && kaggle datasets status "$u/bangla-bias-ckpt" 2>&1 | grep -qi ready; then
+        log "checkpoints already on Kaggle ($u), not re-uploading"; acc=""
+    elif [ "$k" = bert ]; then
         rm -rf kaggle/ckpt_dataset; mkdir -p kaggle/ckpt_dataset
         cp -r models/banglabert-blp models/banglabert-cda-rel models/banglabert-cda-relgen kaggle/ckpt_dataset/
         log "upload BanglaBERT checkpoints ($u, ~1.3 GB)"; upload kaggle/ckpt_dataset "$u" bangla-bias-ckpt || { log "ckpt upload failed"; exit 1; }

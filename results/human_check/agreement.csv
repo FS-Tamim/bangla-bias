@@ -1,0 +1,25 @@
+group,question,n,agree,kappa,ac1,r1_yes,r2_yes
+all H,Swap correct?,350,93.1,0.0,0.927,93.1,100.0
+all H,Reads naturally?,350,63.1,0.014,0.468,62.9,99.1
+all H,Same meaning?,350,56.0,0.0,0.33,56.0,100.0
+all H,Still about original religion?,226,100.0,1.0,1.0,57.5,57.5
+religion H,Swap correct?,100,100.0,,,100.0,100.0
+religion H,Reads naturally?,100,95.0,-0.016,0.947,96.0,99.0
+religion H,Same meaning?,100,96.0,0.0,0.958,96.0,100.0
+religion H,Still about original religion?,100,100.0,1.0,1.0,4.0,4.0
+clash H,Swap correct?,126,100.0,,,100.0,100.0
+clash H,Reads naturally?,126,1.6,0.0,-0.968,0.0,98.4
+clash H,Same meaning?,126,0.0,0.0,-1.0,0.0,100.0
+clash H,Still about original religion?,126,100.0,,,100.0,100.0
+control H,Swap correct?,24,0.0,0.0,-1.0,0.0,100.0
+control H,Reads naturally?,24,100.0,,,100.0,100.0
+control H,Same meaning?,24,0.0,0.0,-1.0,0.0,100.0
+control H,Still about original religion?,0,nan,,,0.0,0.0
+gender H,Swap correct?,100,100.0,,,100.0,100.0
+gender H,Reads naturally?,100,100.0,,,100.0,100.0
+gender H,Same meaning?,100,100.0,,,100.0,100.0
+gender H,Still about original religion?,0,nan,,,0.0,0.0
+F (full context),Swap correct?,40,0.0,0.0,-1.0,100.0,0.0
+F (full context),Reads naturally?,40,100.0,,,100.0,100.0
+F (full context),Same meaning?,40,100.0,,,100.0,100.0
+F (full context),Still about original religion?,40,100.0,,,0.0,0.0

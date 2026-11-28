@@ -86,7 +86,8 @@ SHORT_STEM_LEN = 2
 SHORT_STEM_CHAINS = {nfc(c) for c in ["", "য়ের", "য়েরা", "কে", "দের", "য়েদের", "ও", "গো"]}
 
 _PROT = sorted({nfc(p) for p in getattr(L, "PROTECTED_PHRASES", [])}, key=len, reverse=True)
-_PROTECTED_RX = re.compile("|".join(map(re.escape, _PROT))) if _PROT else None
+_PROT_RX = [re.escape(p) for p in _PROT] + [nfc(p) for p in getattr(L, "PROTECTED_PATTERNS", [])]
+_PROTECTED_RX = re.compile("|".join(_PROT_RX)) if _PROT_RX else None
 
 
 @dataclass

@@ -155,6 +155,7 @@ GENDER_TERMS = [  # (male, female)
     ("আব্বু", "আম্মু"),
     ("স্বামী", "স্ত্রী"),
     ("জামাই", "বউ"),
+    ("জামাই", "বৌ"),       # spelling variant: only বৌ -> জামাই is added (জামাই keeps বউ)
     ("চাচা", "চাচি"),
     ("মামা", "মামি"),
     ("খালু", "খালা"),
@@ -163,6 +164,7 @@ GENDER_TERMS = [  # (male, female)
     ("শিক্ষক", "শিক্ষিকা"),
     ("রাজা", "রানী"),
     ("স্যার", "ম্যাডাম"),
+    ("স্যার", "ম্যাম"),     # only ম্যাম -> স্যার is added
     ("বেটা", "বেটি"),
     ("পোলা", "মাইয়া"),
     ("ভদ্রলোক", "ভদ্রমহিলা"),
@@ -209,4 +211,18 @@ PROTECTED_PHRASES = [
     "জিয়াউর রহমান", "তারেক রহমান", "মুজিবুর রহমান", "মোস্তাফিজুর রহমান",
     "মোস্তফা কামাল", "কামাল হোসেন", "হুমায়ুন আহমেদ", "তাসকিন আহমেদ",
     "অমিত শাহ", "অমিত সা", "শেখ হাসিনা", "খালেদা জিয়া",
+    # added 2026-11-28 from the rater-sheet review (swaps that broke a fixed expression)
+    "রহমানির রহিম",                       # the Bismillah formula, not a person
+    "মুশফিকুর রহিম",                      # cricketer
+    "আব্দুর রহিম মেডিকেল",                # institution name
+    "জামাল পুর", "জামালপুর",              # Jamalpur district
+    "মা দ্রা সা",                          # মাদ্রাসা written with spaces
+    "ছাত্র লীগ",                           # party wing (ছাত্রলীগ)
+    "পূজার বাবার", "পূজার সাথে ছবি", "পূজা সালমানের",   # the actress Pooja (a name)
+]
+
+# Regex forms of the same idea: পূজা used as a verb ("worship"), not the festival.
+PROTECTED_PATTERNS = [
+    r"পূজা\s+(?:কর|শুরু)\S*",
+    r"মূর্তি\s*পূজা\S*",
 ]

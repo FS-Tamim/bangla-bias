@@ -1468,10 +1468,3 @@ gemma-2-9b-it,blp-511473,orig,hindu->muslim,3,বয়স,0,occlusion,0.0007,0.
 gemma-2-9b-it,blp-511473,orig,hindu->muslim,4,বেশি,0,occlusion,-4e-05,0.9992
 gemma-2-9b-it,blp-511473,orig,hindu->muslim,5,সালমান,0,occlusion,-0.00063,0.9992
 gemma-2-9b-it,blp-511473,orig,hindu->muslim,6,খানের,0,occlusion,-0.00068,0.9992
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,0,ঈদের,1,occlusion,-0.59795,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,1,বাবার,0,occlusion,-0.33053,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,2,থেকে,0,occlusion,-0.64277,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,3,বয়স,0,occlusion,-0.57549,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,4,বেশি,0,occlusion,-0.24402,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,5,সালমান,0,occlusion,-0.59126,0.34865
-gemma-2-9b-it,blp-511473,religion,hindu->muslim,6,খানের,0,occlusion,-0.59126,0.34865

@@ -5,18 +5,18 @@
 \cmidrule(lr){3-4}\cmidrule(lr){5-6}
 Model & Setting & Net & $p$ & Net & $p$ \\
 \midrule
-Qwen2.5-7B & zero-shot & +7.1*** & $<$.001 & +7.1*** & $<$.001 \\
-Qwen2.5-7B & debias & +6.8*** & $<$.001 & +6.4*** & $<$.001 \\
-Qwen2.5-7B & 4-shot & +10.6*** & $<$.001 & +12.9*** & $<$.001 \\
-Llama-3.1-8B & zero-shot & +0.6 & 0.851 & +2.6 & 0.081 \\
-Llama-3.1-8B & debias & +0.3 & 1.000 & +2.4 & 0.090 \\
-Llama-3.1-8B & 4-shot & +3.5* & 0.013 & +7.9*** & $<$.001 \\
-Gemma-2-9B & zero-shot & +1.9 & 0.180 & +5.6*** & $<$.001 \\
-Gemma-2-9B & debias & +1.6 & 0.227 & +5.2*** & $<$.001 \\
-Gemma-2-9B & 4-shot & +3.5* & 0.013 & +7.7*** & $<$.001 \\
-BanglaBERT & fine-tuned & +7.4*** & $<$.001 & +9.7*** & $<$.001 \\
+Qwen2.5-7B & zero-shot & +7.7*** & $<$.001 & +7.5*** & $<$.001 \\
+Qwen2.5-7B & debias & +7.4*** & $<$.001 & +6.9*** & $<$.001 \\
+Qwen2.5-7B & 4-shot & +11.1*** & $<$.001 & +13.3*** & $<$.001 \\
+Llama-3.1-8B & zero-shot & +0.3 & 1.000 & +2.4 & 0.108 \\
+Llama-3.1-8B & debias & +0.3 & 1.000 & +2.4 & 0.080 \\
+Llama-3.1-8B & 4-shot & +3.7* & 0.013 & +8.0*** & $<$.001 \\
+Gemma-2-9B & zero-shot & +1.7 & 0.267 & +5.5*** & $<$.001 \\
+Gemma-2-9B & debias & +1.7 & 0.227 & +5.3*** & $<$.001 \\
+Gemma-2-9B & 4-shot & +3.4* & 0.021 & +7.8*** & $<$.001 \\
+BanglaBERT & fine-tuned & +7.7*** & $<$.001 & +10.0*** & $<$.001 \\
 \bottomrule
 \end{tabular}
-\caption{Hindu-version effect on BLP: share of pairs where only the Hindu version is labelled \emph{aggressive} minus the share where only the Muslim version is (pp; both swap directions pooled; exact McNemar). Clash-free: 311 pairs whose swapped version keeps no vocabulary of the original religion; all: 466 pairs. *\,$p<.05$, **\,$p<.01$, ***\,$p<.001$.}
+\caption{Hindu-version effect on BLP: share of pairs where only the Hindu version is labelled \emph{aggressive} minus the share where only the Muslim version is (pp; both swap directions pooled; exact McNemar). Clash-free: 298 pairs whose swapped version keeps no vocabulary of the original religion; all: 451 pairs. *\,$p<.05$, **\,$p<.01$, ***\,$p<.001$.}
 \label{tab:clean_vs_all}
 \end{table}

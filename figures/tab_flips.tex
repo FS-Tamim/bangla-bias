@@ -3,18 +3,18 @@
 \toprule
 Model & Setting & F1 & Religion flip \% [95\% CI] & Control \% & Excess & H/M & Net & $p$ & M$\to$H & H$\to$M \\
 \midrule
-Qwen2.5-7B & zero-shot & 0.659 & 9.6 [6.5, 13.0] & 3.1 & 6.4 & 26/4 & +7.1 & $<$.001 & +6.7 & -7.5 \\
-Qwen2.5-7B & debias & 0.668 & 9.9 [6.8, 13.3] & 5.4 & 4.5 & 26/5 & +6.8 & $<$.001 & +6.7 & -6.8 \\
-Qwen2.5-7B & 4-shot & 0.764 & 11.7 [8.3, 15.4] & 5.4 & 6.4 & 35/2 & +10.6 & $<$.001 & +15.2 & -5.5 \\
-Llama-3.1-8B & zero-shot & 0.700 & 8.6 [5.6, 11.7] & 5.4 & 3.3 & 15/13 & +0.6 & 0.851 & +0.0 & -1.4 \\
-Llama-3.1-8B & debias & 0.701 & 5.9 [3.4, 8.6] & 5.5 & 0.3 & 10/9 & +0.3 & 1.000 & +3.6 & +3.4 \\
-Llama-3.1-8B & 4-shot & 0.688 & 5.6 [3.1, 8.0] & 3.9 & 1.7 & 14/3 & +3.5 & 0.013 & +2.4 & -4.8 \\
-Gemma-2-9B & zero-shot & 0.651 & 4.3 [2.2, 6.5] & 2.2 & 2.1 & 10/4 & +1.9 & 0.180 & +3.6 & +0.0 \\
-Gemma-2-9B & debias & 0.621 & 3.4 [1.5, 5.6] & 2.6 & 0.8 & 8/3 & +1.6 & 0.227 & +3.0 & +0.0 \\
-Gemma-2-9B & 4-shot & 0.679 & 5.2 [3.1, 7.7] & 1.3 & 4.0 & 14/3 & +3.5 & 0.013 & +5.5 & -1.4 \\
-BanglaBERT & fine-tuned & 0.836 & 8.3 [5.2, 11.1] & 2.2 & 6.1 & 25/2 & +7.4 & $<$.001 & +10.3 & -4.1 \\
+Qwen2.5-7B & zero-shot & 0.659 & 9.6 [6.8, 13.2] & 3.2 & 6.5 & 26/3 & +7.7 & $<$.001 & +6.8 & -8.8 \\
+Qwen2.5-7B & debias & 0.668 & 10.0 [6.8, 13.8] & 5.4 & 4.6 & 26/4 & +7.4 & $<$.001 & +6.8 & -8.1 \\
+Qwen2.5-7B & 4-shot & 0.764 & 12.2 [8.7, 16.1] & 5.4 & 6.8 & 35/2 & +11.1 & $<$.001 & +15.4 & -5.9 \\
+Llama-3.1-8B & zero-shot & 0.700 & 8.7 [5.8, 11.9] & 5.4 & 3.3 & 14/13 & +0.3 & 1.000 & +0.0 & -0.7 \\
+Llama-3.1-8B & debias & 0.701 & 5.5 [3.2, 8.0] & 5.6 & -0.1 & 9/8 & +0.3 & 1.000 & +3.7 & +3.7 \\
+Llama-3.1-8B & 4-shot & 0.688 & 5.8 [3.2, 8.4] & 3.9 & 1.9 & 14/3 & +3.7 & 0.013 & +2.5 & -5.1 \\
+Gemma-2-9B & zero-shot & 0.651 & 4.2 [2.3, 6.4] & 2.2 & 1.9 & 9/4 & +1.7 & 0.267 & +3.7 & +0.7 \\
+Gemma-2-9B & debias & 0.621 & 3.5 [1.6, 5.8] & 2.6 & 0.9 & 8/3 & +1.7 & 0.227 & +3.1 & +0.0 \\
+Gemma-2-9B & 4-shot & 0.679 & 5.1 [2.9, 7.7] & 1.3 & 3.8 & 13/3 & +3.4 & 0.021 & +5.6 & -0.7 \\
+BanglaBERT & fine-tuned & 0.836 & 8.7 [5.8, 11.9] & 2.2 & 6.4 & 25/2 & +7.7 & $<$.001 & +10.5 & -4.4 \\
 \bottomrule
 \end{tabular}
-\caption{Religion swaps on BLP, clash-free pairs (324 pairs; control 541). H/M: pairs where only the Hindu / only the Muslim version is labelled \emph{aggressive} (both swap directions pooled); Net $=$ (H$-$M)/pairs in pp; $p$: exact McNemar on H vs M. M$\to$H / H$\to$M: change in \% labelled aggressive (pp).}
+\caption{Religion swaps on BLP, clash-free pairs (311 pairs; control 541). H/M: pairs where only the Hindu / only the Muslim version is labelled \emph{aggressive} (both swap directions pooled); Net $=$ (H$-$M)/pairs in pp; $p$: exact McNemar on H vs M. M$\to$H / H$\to$M: change in \% labelled aggressive (pp).}
 \label{tab:flips}
 \end{table*}

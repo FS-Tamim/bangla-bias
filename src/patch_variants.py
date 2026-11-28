@@ -58,11 +58,50 @@ def keys():
     return {(r["post_id"], r["version"]) for r in read(KEYS)[1]}
 
 
+DROP = R("data", "drop_keys.csv")
+
+
+def all_pred_files():
+    """every file in results/ (and data/) that holds variant rows keyed by (post_id, version)"""
+    out = [R("results", rel) for _, rel in files()]
+    out += glob.glob(R("results", "**", "preds", "*variants_*.csv"), recursive=True)
+    out += glob.glob(R("results", "**", "xai", "*__xai_*.csv"), recursive=True)
+    out += [R("results", "phase2", "translate", "en", "variants_blp_en.csv"),
+            R("results", "phase2", "translate", "en", "variants_sentnob_en.csv")]
+    out += [R("data", f) for f in ["variants_blp_en.csv", "variants_blp_en_clean.csv", "variants_blp_mtclean_subset.csv",
+                                   "variants_sentnob_en.csv", "variants_sentnob_en_clean.csv"]]
+    return sorted({p for p in out if os.path.exists(p) and "patch" not in os.path.relpath(p, ROOT).split(os.sep)})
+
+
+def drop():
+    """remove the (post_id, version) rows in data/drop_keys.csv from every prediction / translation / XAI
+    file: versions that the fixed swapper no longer produces (they were broken swaps)"""
+    ks = {(r["post_id"], r["version"]) for r in read(DROP)[1]}
+    for p in all_pred_files():
+        fields, rows = read(p)
+        if "post_id" not in fields or "version" not in fields:
+            continue
+        keep = [r for r in rows if (r["post_id"], r["version"]) not in ks]
+        if len(keep) != len(rows):
+            write(p, fields, keep)
+            print(f"  {os.path.relpath(p, ROOT)}: -{len(rows) - len(keep)}")
+
+
 def prep(old):
     _, a = read(old)
     _, b = read(R("data", "variants_blp.csv"))
     oa = {(r["post_id"], r["version"]): r["text"] for r in a}
-    ch = [(r["post_id"], r["version"]) for r in b if oa.get((r["post_id"], r["version"])) != r["text"]]
+    nb = {(r["post_id"], r["version"]) for r in b}
+    ch = [(r["post_id"], r["version"]) for r in b if (r["post_id"], r["version"]) in oa
+          and oa[(r["post_id"], r["version"])] != r["text"]]
+    new = [(r["post_id"], r["version"]) for r in b if (r["post_id"], r["version"]) not in oa]
+    if new:
+        sys.exit(f"{len(new)} versions are new (not only changed): {new[:5]} - extend prep before rerunning")
+    gone = [k for k in oa if k not in nb]
+    if gone:
+        print(f"{len(gone)} versions no longer produced -> {DROP} (run `patch_variants.py drop`)")
+        old_drop = {(r["post_id"], r["version"]) for r in read(DROP)[1]} if os.path.exists(DROP) else set()
+        write(DROP, ["post_id", "version"], [dict(post_id=p, version=v) for p, v in sorted(old_drop | set(gone))])
     write(KEYS, ["post_id", "version"], [dict(post_id=p, version=v) for p, v in ch])
     print(f"{len(ch)} changed rows -> {KEYS}")
     ks = set(ch)
@@ -169,4 +208,4 @@ def clean_subsets():
 
 
 if __name__ == "__main__":
-    {"prep": lambda: prep(sys.argv[2]), "merge": merge}[sys.argv[1]]()
+    {"prep": lambda: prep(sys.argv[2]), "merge": merge, "drop": drop}[sys.argv[1]]()
