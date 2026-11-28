@@ -1,0 +1,28 @@
+% Figure 1: method overview (redrawn from the doc's diagram).
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small, node distance=4mm and 9mm,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=4pt, minimum height=9mm},
+  data/.style={box, fill=gray!8},
+  proc/.style={box, fill=blue!7},
+  out/.style={box, fill=orange!10},
+  arr/.style={-{Latex[length=2mm]}, thick}]
+  \node[data] (post) {Real post\\(BLP / SentNoB)};
+  \node[proc, right=of post] (swap) {Morphology-aware\\swapper + lexicon};
+  \node[data, right=of swap, yshift=11mm] (orig) {Original};
+  \node[data, right=of swap] (id) {Identity swap\\(religion / gender / region)};
+  \node[data, right=of swap, yshift=-11mm] (ctl) {Control swap\\(same group)};
+  \node[proc, right=of id, xshift=2mm] (model) {Same model\\and prompt};
+  \node[out, right=of model] (cmp) {Label flip vs own original\\against control noise floor};
+  \node[proc, below=7mm of ctl] (mt) {NLLB\\English translation};
+  \draw[arr] (post) -- (swap);
+  \foreach \n in {orig,id,ctl} \draw[arr] (swap.east) -- (\n.west);
+  \foreach \n in {orig,id,ctl} \draw[arr] (\n.east) -- (model.west);
+  \draw[arr, dashed] (ctl.south) -- (mt.north);
+  \draw[arr, dashed] (mt.east) -| (model.south);
+  \draw[arr] (model) -- (cmp);
+\end{tikzpicture}
+\caption{Method overview. Each post is swapped on one identity axis by the morphology-aware swapper; every version (original, identity swap, control swap, and their English translations) is labelled by the same model and prompt, and each swap is compared with its own original against the control-swap noise floor.}
+\label{fig:1}
+\end{figure*}
