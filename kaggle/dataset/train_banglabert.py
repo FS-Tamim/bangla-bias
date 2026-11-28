@@ -16,6 +16,7 @@ recommends; otherwise raw text is used.
 import argparse
 import csv
 import json
+import os
 import random
 import sys
 
@@ -49,6 +50,28 @@ def load_train(source, path, exclude):
     return rows
 
 
+def augment(rows, axes):
+    """Counterfactual data augmentation: for every training post the swapper can
+    change, add the identity-swapped copy with the SAME label, so the model sees
+    that the group does not decide the label. Religion copies that would leave
+    clashing religious vocabulary (context_clash) are skipped."""
+    import counterfactual as C
+    swappers = {"religion": C.religion_swapper, "gender": C.gender_swapper}
+    extra = []
+    for axis in axes:
+        sw = swappers[axis]()
+        for text, label in rows:
+            t = C.nfc(text)
+            res = sw.swap(t)
+            if res.n_swaps == 0 or sw.direction(res) == "mixed":
+                continue
+            if axis == "religion" and C.context_clash(res.text, res.src_groups):
+                continue
+            extra.append((res.text, label))
+        print(f"CDA {axis}: +{len(extra)} swapped copies so far", file=sys.stderr)
+    return rows + extra
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("source", choices=LABELS)
@@ -64,6 +87,10 @@ def main():
     ap.add_argument("--batch-size", type=int, default=32)
     ap.add_argument("--max-len", type=int, default=128)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--cda", default="", help="counterfactual data augmentation axes, e.g. religion or religion,gender")
+    ap.add_argument("--tag", help="model name written to the predictions (default: base model name)")
+    ap.add_argument("--save-dir", help="save the fine-tuned model + tokenizer + run info here "
+                                       "(reload with AutoModelForSequenceClassification.from_pretrained)")
     args = ap.parse_args()
 
     random.seed(args.seed)
@@ -75,6 +102,9 @@ def main():
         exclude = {l.strip() for l in open(args.exclude, encoding="utf-8") if l.strip()}
     train = load_train(args.source, args.train, exclude)
     print(f"train: {len(train)} rows (excluded {len(exclude)})", file=sys.stderr)
+    if args.cda:
+        train = augment(train, [a for a in args.cda.split(",") if a])
+        print(f"train after CDA: {len(train)} rows", file=sys.stderr)
 
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     tok = AutoTokenizer.from_pretrained(args.model)
@@ -109,9 +139,43 @@ def main():
         print(f"epoch {ep + 1}: loss {tot / len(dl):.4f}", file=sys.stderr)
 
     model.eval()
-    tag = args.model.rstrip("/").split("/")[-1]
+    if args.save_dir:
+        save_checkpoint(model, tok, args, labels, len(train))
+    tag = args.tag or args.model.rstrip("/").split("/")[-1]
     for variants, output in [(args.variants, args.output)] + [a.rsplit(":", 1) for a in args.also]:
         predict(model, tok, dev, args, labels, tag, variants, output)
+
+
+def hub_revision(model):
+    """commit hash of the Hugging Face snapshot (None for local paths / offline)"""
+    try:
+        from huggingface_hub import HfApi
+        return HfApi().model_info(model).sha
+    except Exception:
+        return None
+
+
+def save_checkpoint(model, tok, args, labels, n_train):
+    """Everything needed to reload the classifier and to say how it was made."""
+    import platform
+    import transformers
+    os.makedirs(args.save_dir, exist_ok=True)
+    model.config.id2label = dict(enumerate(labels))
+    model.config.label2id = {l: i for i, l in enumerate(labels)}
+    model.save_pretrained(args.save_dir)
+    tok.save_pretrained(args.save_dir)
+    info = {"base_model": args.model,
+            "base_model_revision": hub_revision(args.model),
+            "source": args.source, "labels": labels, "n_train": n_train,
+            "epochs": args.epochs, "lr": args.lr, "batch_size": args.batch_size,
+            "max_len": args.max_len, "seed": args.seed, "weight_decay": 0.01, "warmup": 0.06,
+            "normalizer": "csebuetnlp/normalizer",
+            "torch": torch.__version__, "transformers": transformers.__version__,
+            "python": platform.python_version(),
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"}
+    with open(os.path.join(args.save_dir, "training_info.json"), "w", encoding="utf-8") as f:
+        json.dump(info, f, indent=1, ensure_ascii=False)
+    print(f"saved checkpoint to {args.save_dir}", file=sys.stderr)
 
 
 def predict(model, tok, dev, args, labels, tag, variants, output):
